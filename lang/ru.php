@@ -1788,7 +1788,7 @@ return [
     'settings.about.agent_run_timeout' => 'секунд на запуск',
     'settings.about.agent_token_budget' => 'токенов на запуск',
     'settings.about.agent_tool_timeout' => 'секунд на вызов инструмента',
-    'settings.about.agent_tool_use_guidance' => 'правило «действуй инструментами» для моделей, которые склонны отвечать текстом: auto — по списку семейств (gpt, codex, gemini, gemma, grok, glm, qwen, deepseek, muse), on — всем, off — никому, или свои части имён моделей через запятую',
+    'settings.about.agent_tool_use_guidance' => 'правило «действуй инструментами» для моделей, которые склонны отвечать текстом: auto — по списку семейств (gpt, codex, gemini, gemma, grok, glm, qwen, deepseek, kimi, muse), on — всем, off — никому, или свои части имён моделей через запятую',
     'settings.about.agent_worker_max_turns' => 'вызовов модели у воркера',
     'settings.about.agent_worker_token_budget' => 'токенов у воркера',
     'settings.about.agent_worker_tools' => 'Белый список инструментов воркера через запятую (`имя*` — по началу имени); чего нет в списке, воркеру не дают, даже если оркестратор назвал',

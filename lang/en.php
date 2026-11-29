@@ -1786,7 +1786,7 @@ return [
     'settings.about.agent_run_timeout' => 'seconds per run',
     'settings.about.agent_token_budget' => 'tokens per run',
     'settings.about.agent_tool_timeout' => 'seconds per tool call',
-    'settings.about.agent_tool_use_guidance' => 'the rule to act through tools for models that tend to answer in prose: auto — by the list of families (gpt, codex, gemini, gemma, grok, glm, qwen, deepseek, muse), on — every model, off — none, or your own parts of model names, comma-separated',
+    'settings.about.agent_tool_use_guidance' => 'the rule to act through tools for models that tend to answer in prose: auto — by the list of families (gpt, codex, gemini, gemma, grok, glm, qwen, deepseek, kimi, muse), on — every model, off — none, or your own parts of model names, comma-separated',
     'settings.about.agent_worker_max_turns' => 'model calls per worker',
     'settings.about.agent_worker_token_budget' => 'tokens per worker',
     'settings.about.agent_worker_tools' => 'The white list of worker tools, comma-separated (`name*` for a prefix); a tool not on it is not given to a worker even if the orchestrator names it',

@@ -1786,7 +1786,7 @@ return [
     'settings.about.agent_run_timeout' => '每次运行的秒数',
     'settings.about.agent_token_budget' => '每次运行的令牌数',
     'settings.about.agent_tool_timeout' => '每次工具调用的秒数',
-    'settings.about.agent_tool_use_guidance' => '针对倾向于用文字作答的模型的“通过工具行动”规则：auto —— 按系列列表（gpt、codex、gemini、gemma、grok、glm、qwen、deepseek、muse），on —— 所有模型，off —— 无，或填写你自己的模型名称片段，以逗号分隔',
+    'settings.about.agent_tool_use_guidance' => '针对倾向于用文字作答的模型的“通过工具行动”规则：auto —— 按系列列表（gpt、codex、gemini、gemma、grok、glm、qwen、deepseek、kimi、muse），on —— 所有模型，off —— 无，或填写你自己的模型名称片段，以逗号分隔',
     'settings.about.agent_worker_max_turns' => '每个工作者的模型调用次数',
     'settings.about.agent_worker_token_budget' => '每个工作者的令牌数',
     'settings.about.agent_worker_tools' => '工作者工具的白名单，以逗号分隔（`name*` 表示前缀）；不在名单中的工具即使编排者指名也不会交给工作者',
