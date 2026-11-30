@@ -9,6 +9,10 @@ declare(strict_types=1);
 return [
     // agent
     'agent.agent_loop.actions_note' => '[System note, not the user\'s words: in the answer above the agent really did — %s]',
+    'agent.model_change.note' => '[System note, not words of the user: the model of the conversation changed — %s → %s (%s). The answers above this note came from the former model, and you see them in full; you are %s now, and when you name your model, name this one.]',
+    'agent.model_change.role' => 'the owner changed the model of the role %s',
+    'agent.model_change.lists' => 'the former model is in no list of the categories any more',
+    'agent.model_change.failed' => 'the former model did not answer, a fallback one did',
     'agent.agent_loop.continue_note' => 'The answer was cut off at the length limit. Continue exactly from the cut-off point, with no repetition and no preamble.',
     'agent.agent_loop.deystvie_ne_vypolneno' => ' Action not performed.',
     'agent.agent_loop.deystvie_trebuet_podtverzhdeniya_vladelt' => 'The action needs the owner\'s approval, and it cannot be requested right now. Not performed.',

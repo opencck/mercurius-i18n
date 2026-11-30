@@ -10,6 +10,10 @@ declare(strict_types=1);
 return [
     // agent
     'agent.agent_loop.actions_note' => '[系统备注，并非用户的话：在上面的回答中，智能体确实执行了：%s]',
+    'agent.model_change.note' => '[系统备注，不是用户的话：对话的模型已更换——%s → %s（%s）。此备注之上的回答来自之前的模型，你能完整看到它们；现在回答的是你——%s，说起自己的模型时请说这个。]',
+    'agent.model_change.role' => '所有者更换了角色 %s 的模型',
+    'agent.model_change.lists' => '之前的模型已不在任何类别列表中',
+    'agent.model_change.failed' => '之前的模型没有回答，由备用模型回答',
     'agent.agent_loop.continue_note' => '回答因长度限制被截断。请从截断处继续，不要重复，也不要写开场白。',
     'agent.agent_loop.deystvie_ne_vypolneno' => ' 操作未执行。',
     'agent.agent_loop.deystvie_trebuet_podtverzhdeniya_vladelt' => '该操作需要所有者批准，但目前无法发起请求。未执行。',
