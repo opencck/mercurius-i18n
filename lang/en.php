@@ -525,6 +525,7 @@ return [
     'quota.head' => 'What is left on the subscriptions and keys:',
     'quota.balance' => 'balance $%.2f',
     'quota.key_limit' => 'limit of the key: $%.2f left of $%.2f (%d%% used)%s',
+    'quota.key_usage' => 'key without a limit, $%.2f spent',
     'quota.window' => 'window %s: %d%%%s',
     'quota.credits' => 'credits $%.2f',
     'quota.not_reported' => 'the provider does not tell what is left',

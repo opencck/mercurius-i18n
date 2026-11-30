@@ -526,6 +526,7 @@ return [
     'quota.head' => '订阅与密钥的剩余额度：',
     'quota.balance' => '余额 $%.2f',
     'quota.key_limit' => '密钥限额：剩余 $%.2f / $%.2f（已用 %d%%）%s',
+    'quota.key_usage' => '密钥无限额，已花费 $%.2f',
     'quota.window' => '窗口 %s：%d%%%s',
     'quota.credits' => '点数 $%.2f',
     'quota.not_reported' => '提供方不提供剩余额度',

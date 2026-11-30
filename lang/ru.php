@@ -526,6 +526,7 @@ return [
     'quota.head' => 'Остатки подписок и ключей:',
     'quota.balance' => 'баланс $%.2f',
     'quota.key_limit' => 'лимит ключа: осталось $%.2f из $%.2f (использовано %d%%)%s',
+    'quota.key_usage' => 'ключ без лимита, потрачено $%.2f',
     'quota.window' => 'окно %s: %d%%%s',
     'quota.credits' => 'кредиты $%.2f',
     'quota.not_reported' => 'провайдер остаток не сообщает',
