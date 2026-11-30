@@ -511,6 +511,7 @@ return [
     'delegation.delegate_task_tool.todo' => 'id пункта твоего плана, который делает эта часть',
     'delegation.delegate_task_tool.verify_needs_output' => 'Для части с проверкой (verify) укажи output или output_schema: проверяющему нужно знать, какой ответ просили.',
     'delegation.delegate_task_tool.vmesto_role_otsenki_1_10' => 'Вместо role: оценки 1–10, что нужно от модели; код подберёт самую дешёвую подходящую. Цена ошибки поднимает планку',
+    'delegation.delegate_task_tool.reasoning_effort' => 'Сколько части думать: low — простое и быстрое, high/max — трудное (расчёты, план, проверка). Без поля — усилие её роли в этом контексте. Модель, которая усилия не принимает, его не получит',
     'delegation.delegate_task_tool.vypolnit_v_fone_otvet_pridet' => 'Выполнить в фоне: ответ придёт отдельным сообщением',
     'delegation.delegate_task_tool.zadachi_zakonchatsya_seychas_ego_ne' => 'задачи закончатся. Сейчас его не жди: скажи владельцу, что работа идёт в фоне.',
     'delegation.output_contract.block' => 'КОНТРАКТ ОТВЕТА (проверяется программой): последний ответ — только JSON, подходящий под эту JSON Schema, без текста до и после, без блока кода. Иначе — ход на исправление, а затем ответ уйдёт непроверенным.',

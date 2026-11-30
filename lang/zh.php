@@ -511,6 +511,7 @@ return [
     'delegation.delegate_task_tool.todo' => '本部分完成的计划条目 id',
     'delegation.delegate_task_tool.verify_needs_output' => '带 verify 的部分需要 output 或 output_schema：验证者必须知道被要求的是什么样的回答。',
     'delegation.delegate_task_tool.vmesto_role_otsenki_1_10' => '代替 role：对模型所需特性的 1–10 评分；代码会选出最便宜的合适模型。出错的代价会抬高门槛',
+    'delegation.delegate_task_tool.reasoning_effort' => '这部分要思考多深：low——简单快速，high/max——困难（计算、规划、核查）。不填——用其角色在此上下文中的强度。不支持强度的模型不会收到它',
     'delegation.delegate_task_tool.vypolnit_v_fone_otvet_pridet' => '在后台运行：回答会作为单独的消息发来',
     'delegation.delegate_task_tool.zadachi_zakonchatsya_seychas_ego_ne' => '任务完成。现在不要等待：告诉所有者工作正在后台进行。',
     'delegation.output_contract.block' => '输出契约（机器校验）：你的最终回答只能是符合此 JSON Schema 的 JSON，前后不得有文字，不要代码围栏。否则会有一个修正回合，之后回答将不经校验继续。',

@@ -510,6 +510,7 @@ return [
     'delegation.delegate_task_tool.todo' => 'the id of your plan item this part does',
     'delegation.delegate_task_tool.verify_needs_output' => 'A part with verify needs output or output_schema: the verifier has to know what answer was asked for.',
     'delegation.delegate_task_tool.vmesto_role_otsenki_1_10' => 'Instead of role: 1–10 ratings of what is needed from the model; the code picks the cheapest suitable one. The cost of a mistake raises the bar',
+    'delegation.delegate_task_tool.reasoning_effort' => 'How hard the part thinks: low — simple and quick, high/max — hard (calculations, a plan, a check). Without it — the effort of its role in this context. A model that takes no effort does not get it',
     'delegation.delegate_task_tool.vypolnit_v_fone_otvet_pridet' => 'Run in the background: the answer will arrive as a separate message',
     'delegation.delegate_task_tool.zadachi_zakonchatsya_seychas_ego_ne' => 'tasks finish. Don\'t wait for it now: tell the owner the work is in progress in the background.',
     'delegation.output_contract.block' => 'OUTPUT CONTRACT (machine-validated): your final answer is only the JSON that matches this JSON Schema, no text before or after it, no code fence. Otherwise a correction turn, then the answer goes on unvalidated.',
