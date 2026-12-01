@@ -2743,6 +2743,7 @@ return [
     'tool.skill_save.no_project' => '这里没有项目：此聊天或话题未绑定项目，也没有指定项目（project）。',
     'tool.skill_save.no_project_write' => '这里有项目「%s」，但你所服务的参与者「%s」没有在其中写入的权限：项目的技能只能由项目所有者和具有 write 级别的成员写入。请把技能保存给该参与者（where=mine），或请项目所有者向其共享项目（project_edit，share）。',
     'tool.skill_save.not_text' => '技能文件应为“路径 → 文本”对象。',
+    'tool.skill_save.secret_file' => '技能未保存：「%s」中似乎有跨越多行的机密（密钥、数据块）——请删除它；机密只按名称提及。',
     'tool.skill_save.secret_line' => '技能未保存：“%s”第 %d 行看起来像密钥（值已隐藏）：%s — 请改写这一行，不要在“密码:”“令牌:”之类后面写值；密钥只用名称指代。',
     'tool.skill_save.path' => '工作目录中技能草稿的文件夹（例如 skills/vite），含 SKILL.md 和文件：技能整体从那里读取，不再传 description、body 和 files。已用 write_file 写好的技能这样保存——不要在参数里重新发送它的文件',
     'tool.skill_save.path_or_text' => '要么用 path（从文件夹保存技能），要么用 description、body 和 files——不能同时使用。',

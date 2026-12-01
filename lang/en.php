@@ -2743,6 +2743,7 @@ return [
     'tool.skill_save.no_project' => 'There is no project here: this chat or topic is not bound to a project, and no project is named (project).',
     'tool.skill_save.no_project_write' => 'The project «%s» is here, but the participant «%s» you work for may not write in it: the skills of a project are written by its owner and members with the write level. Save the skill to the participant (where=mine) or ask the owner of the project to share it (project_edit, share).',
     'tool.skill_save.not_text' => 'Skill files are an object "path → text".',
+    'tool.skill_save.secret_file' => 'Skill not saved: «%s» looks like it holds a secret spread over several lines (a key, a block of data) — remove it; name secrets only by their name.',
     'tool.skill_save.secret_line' => 'Skill not saved: in "%s", line %d looks like a secret (the value is hidden): %s — rewrite this line without a value after "password:", "token:" and the like; name secrets only by their name.',
     'tool.skill_save.path' => 'A draft folder of the skill in the working folder (for example skills/vite) with SKILL.md and files: the skill is taken from there whole, description, body and files are not sent. Save a skill already written with write_file this way — do not send its files again in the arguments',
     'tool.skill_save.path_or_text' => 'Either path (a skill from a folder) or description, body and files — not both.',
