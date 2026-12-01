@@ -2064,7 +2064,7 @@ return [
     'tool.browser.dialogs' => "页面对话框（已自动关闭）：\n",
     'tool.browser.elementy_ref_dlya_click_i' => "\n\n元素（用于 click 和 type 的 ref）：\n",
     'tool.browser.kept' => ' 已保存在沙盒中：%s — 可通过 send_message 和 files 发送给任何人。',
-    'tool.browser.download_about' => ' download——把页面下载的文件（点击「下载」后）或用此页面登录状态获取的 url 文件放进沙箱；save_as 为存放位置。',
+    'tool.browser.download_about' => ' download——把页面下载的文件（点击「下载」后）或用此页面登录状态获取的 url 文件放进沙箱；save_as 为存放位置。 type 不带 ref 时输入到光标所在的字段：字段没有编号时，先在截图上点击字段内的一点。',
     'tool.browser.downloaded' => '文件已下载到沙箱：%s（%s MB，%s）。可以像沙箱中的任何文件一样发送。',
     'tool.browser.save_as_bad' => 'save_as 是沙箱内的路径，不能含「..」，也不能以「/」开头。',
     'tool.browser.save_as' => 'download：文件放在沙箱中的位置（例如 video/out.mp4）；不填则为 downloads/<文件名>',

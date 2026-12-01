@@ -2064,7 +2064,7 @@ return [
     'tool.browser.dialogs' => "Dialogs of the page (dismissed automatically):\n",
     'tool.browser.elementy_ref_dlya_click_i' => "\n\nElements (ref for click and type):\n",
     'tool.browser.kept' => ' Kept in the sandbox: %s — it can be sent on to anyone with send_message and files.',
-    'tool.browser.download_about' => ' download: take the file the page downloaded (after pressing «Download»), or a file at url with the sign-in of this page, into the sandbox; save_as is where to put it.',
+    'tool.browser.download_about' => ' download: take the file the page downloaded (after pressing «Download»), or a file at url with the sign-in of this page, into the sandbox; save_as is where to put it. type without ref types into the field the cursor stands in: first click a point of the screenshot inside the field when it has no number.',
     'tool.browser.downloaded' => 'The file is downloaded into the sandbox: %s (%s MB, %s). It can be sent like any file of the sandbox.',
     'tool.browser.save_as_bad' => 'save_as is a path inside the sandbox, without «..» and without a leading «/».',
     'tool.browser.save_as' => 'download: where to put the file in the sandbox (for example video/out.mp4); without it, downloads/<file name>',
