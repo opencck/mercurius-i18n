@@ -1246,6 +1246,7 @@ return [
     'peer.peer_network.sosed_ili_ego_token_udaleny' => '邻居或其令牌已被删除。',
     'peer.peer_network.sosed_ne_vernul_nomer_zadachi' => '邻居没有返回任务编号。',
     'peer.peer_network.soseda_net' => '没有邻居 "%s"。',
+    'peer.peer_rename.taken' => '名称“%s”已被另一个代理使用。',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => '邻居（由我连接到它们）：',
     'peer.peer_network.task_ended' => '任务 #%d 已结束（%s）。',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => '邻居的名片中没有 ECDSA P-256 密钥——它不是 Mercurius，或是旧版本。',

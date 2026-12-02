@@ -1246,6 +1246,7 @@ return [
     'peer.peer_network.sosed_ili_ego_token_udaleny' => 'Сосед или его токен удалены.',
     'peer.peer_network.sosed_ne_vernul_nomer_zadachi' => 'Сосед не вернул номер задачи.',
     'peer.peer_network.soseda_net' => 'Соседа «%s» нет.',
+    'peer.peer_rename.taken' => 'Имя «%s» занято другим агентом.',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => 'Соседи (я подключаюсь к ним):',
     'peer.peer_network.task_ended' => 'Задача #%d уже закончилась (%s).',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => 'В карточке соседа нет ключа ECDSA P-256 — это не Меркурий или старая версия.',
