@@ -1284,6 +1284,8 @@ return [
     'peer.models.no_link' => 'нет связи с соседом',
     'peer.models.none_given' => 'сосед не даёт ни одной модели',
     'peer.models.loop_pause' => 'петля: вызов вернулся к агенту, через которого уже прошёл',
+    'peer.models.no_access_pause' => 'у соседа нет доступа к провайдеру',
+    'peer.models.plan_pause' => 'план соседа не включает эту модель',
     'peer.models.no_space' => 'На диске соседа нет места для этого файла.',
     'settings.about.a2a_model_files_max' => 'наибольший файл вызова отданных соседям моделей, байт: 0 — без предела, пусто — 2 ГБ',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => 'Соседи (я подключаюсь к ним):',

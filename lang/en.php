@@ -1283,6 +1283,8 @@ return [
     'peer.models.no_link' => 'no connection with the neighbour',
     'peer.models.none_given' => 'the neighbour gives no models',
     'peer.models.loop_pause' => 'a loop: the call came back to an agent it already passed',
+    'peer.models.no_access_pause' => 'the neighbour has no access to its provider',
+    'peer.models.plan_pause' => 'the neighbour\'s plan does not include the model',
     'peer.models.no_space' => 'There is no room on the disk of the neighbour for this file.',
     'settings.about.a2a_model_files_max' => 'the largest file of a call to the models given to neighbours, bytes: 0 — no limit, empty — 2 GB',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => 'Neighbors (I connect to them):',
