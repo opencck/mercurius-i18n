@@ -1284,6 +1284,8 @@ return [
     'peer.models.no_link' => 'нет связи с соседом',
     'peer.models.none_given' => 'сосед не даёт ни одной модели',
     'peer.models.loop_pause' => 'петля: вызов вернулся к агенту, через которого уже прошёл',
+    'peer.models.no_space' => 'На диске соседа нет места для этого файла.',
+    'settings.about.a2a_model_files_max' => 'наибольший файл вызова отданных соседям моделей, байт: 0 — без предела, пусто — 2 ГБ',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => 'Соседи (я подключаюсь к ним):',
     'peer.peer_network.task_ended' => 'Задача #%d уже закончилась (%s).',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => 'В карточке соседа нет ключа ECDSA P-256 — это не Меркурий или старая версия.',

@@ -1284,6 +1284,8 @@ return [
     'peer.models.no_link' => '与邻居没有连接',
     'peer.models.none_given' => '邻居未提供任何模型',
     'peer.models.loop_pause' => '循环：调用回到了已经经过的代理',
+    'peer.models.no_space' => '邻居的磁盘没有足够空间存放此文件。',
+    'settings.about.a2a_model_files_max' => '提供给邻居的模型调用文件的最大大小（字节）：0 — 不限，空 — 2 GB',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => '邻居（由我连接到它们）：',
     'peer.peer_network.task_ended' => '任务 #%d 已结束（%s）。',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => '邻居的名片中没有 ECDSA P-256 密钥——它不是 Mercurius，或是旧版本。',
