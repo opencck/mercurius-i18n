@@ -1252,6 +1252,7 @@ return [
     'peer.model_shares.alias_taken' => 'The alias "%s" is taken by the model %s.',
     'peer.model_shares.bad_period' => 'The period "%s" is not known; the periods are %s.',
     'peer.model_shares.bad_limit' => 'A limit is a sum in dollars or a number of tokens, not below zero.',
+    'peer.model_ledger.limit' => 'The limit of models given to you here is used up for this period.',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => 'Neighbors (I connect to them):',
     'peer.peer_network.task_ended' => 'Task #%d has ended already (%s).',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => 'The neighbor\'s card has no ECDSA P-256 key — it is not Mercurius or it is an old version.',

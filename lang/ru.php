@@ -1253,6 +1253,7 @@ return [
     'peer.model_shares.alias_taken' => 'Псевдоним «%s» занят моделью %s.',
     'peer.model_shares.bad_period' => 'Период «%s» неизвестен; периоды: %s.',
     'peer.model_shares.bad_limit' => 'Предел — сумма в долларах или число токенов, не меньше нуля.',
+    'peer.model_ledger.limit' => 'Предел моделей, отданных тебе здесь, на этот период исчерпан.',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => 'Соседи (я подключаюсь к ним):',
     'peer.peer_network.task_ended' => 'Задача #%d уже закончилась (%s).',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => 'В карточке соседа нет ключа ECDSA P-256 — это не Меркурий или старая версия.',

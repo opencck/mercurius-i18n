@@ -1253,6 +1253,7 @@ return [
     'peer.model_shares.alias_taken' => '别名“%s”已被模型 %s 使用。',
     'peer.model_shares.bad_period' => '未知的周期“%s”；可用周期：%s。',
     'peer.model_shares.bad_limit' => '限额是美元金额或令牌数量，不能小于零。',
+    'peer.model_ledger.limit' => '此处分配给你的模型额度在本周期内已用完。',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => '邻居（由我连接到它们）：',
     'peer.peer_network.task_ended' => '任务 #%d 已结束（%s）。',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => '邻居的名片中没有 ECDSA P-256 密钥——它不是 Mercurius，或是旧版本。',
