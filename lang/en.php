@@ -2334,6 +2334,7 @@ return [
     'tool.media_make.model' => 'a model of the list of the category; none — the first',
     'tool.media_make.name' => 'the name of the file in latin letters, without an extension',
     'tool.media_make.empty' => 'Nothing to make: the text is empty.',
+    'tool.media_make.voice_used' => 'Said in the voice %s — tell the user this one, not the one asked for: the model may not have the voice named.',
     'tool.media_make.saved' => 'Saved: %s (model %s, %d bytes). To send — send_file.',
     'tool.media_make.failed' => 'It did not work: %s',
     'tool.improvement_propose.about' => 'Propose an improvement of yourself to the owner, only from facts (traces, errors, spend, refusals). kind: prompt — a new version of the notes to the system prompt (the full text of all rules; the evaluation set checks it before it is on); setting — a value of a setting (key is its name); idea — anything else (code, tools, rights) for whoever develops Mercurius. You change nothing yourself: the owner decides on a card.',

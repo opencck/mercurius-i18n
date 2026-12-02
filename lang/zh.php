@@ -2334,6 +2334,7 @@ return [
     'tool.media_make.model' => '类别列表中的模型；未指定——第一个',
     'tool.media_make.name' => '文件名（拉丁字母，不带扩展名）',
     'tool.media_make.empty' => '无事可做：文本为空。',
+    'tool.media_make.voice_used' => '使用的声音是 %s——告诉用户这个声音，而不是所要求的那个：模型可能没有所指定的声音。',
     'tool.media_make.saved' => '已保存：%s（模型 %s，%d 字节）。发送——send_file。',
     'tool.media_make.failed' => '未成功：%s',
     'tool.improvement_propose.about' => '仅根据事实（轨迹、错误、花费、拒绝）向所有者提出对你自身的改进建议。kind：prompt — 系统提示词备注的新版本（所有规则的完整文本；启用前会由评估集检查）；setting — 某项设置的值（key 为其名称）；idea — 其他任何内容（代码、工具、权限），供开发 Mercurius 的人参考。你自己不会更改任何内容：由所有者通过卡片决定。',
