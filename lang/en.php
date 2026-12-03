@@ -1016,6 +1016,7 @@ return [
     'model.lists.by_subscription' => '%s is paid by the token, and the subscription has: %s. If the owner named the model without a provider, they most likely meant the subscription — replace the model with that one or ask them.',
     'model.lists.no_action' => 'There is no action %s: list, add, remove or set.',
     'model.lists.no_category' => 'There is no category %s. There are: %s.',
+    'model.lists.from_neighbours' => '(empty, but the neighbours gave models of this kind: %s — put the one you need into the category: model_list add)',
     'model.lists.owner_only' => 'Only the owner changes the lists of models: ask them to say so themselves.',
     'model.lists.mcp_unknown' => 'Not saved: the providers of MCP have no model %s. The providers of MCP: %s (their models — model_list with action catalog).',
     'model.lists.mcp_kind' => 'Not saved: %s is a model of the kind %s and does not go into the category %s. Its kind fits the categories: %s.',

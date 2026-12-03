@@ -1017,6 +1017,7 @@ return [
     'model.lists.by_subscription' => '%s 按令牌计费，而订阅中有：%s。如果所有者说模型时没有指明提供商，他很可能指的是订阅——请把模型换成订阅中的那个，或向他确认。',
     'model.lists.no_action' => '没有操作 %s：list、add、remove 或 set。',
     'model.lists.no_category' => '没有类别 %s。现有：%s。',
+    'model.lists.from_neighbours' => '（为空，但邻居提供了此类模型：%s — 把需要的放进类别：model_list add）',
     'model.lists.owner_only' => '模型列表只有主人能修改：请让主人亲自说明。',
     'model.lists.mcp_unknown' => '未保存：MCP 提供方中没有模型 %s。MCP 提供方：%s（其模型——model_list，action 为 catalog）。',
     'model.lists.mcp_kind' => '未保存：%s 是 %s 类型的模型，不能放入类别 %s。它的类型适合以下类别：%s。',
