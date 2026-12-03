@@ -972,6 +972,7 @@ return [
     'media.mcp.only_mcp' => '%s: this category is made by the models of OpenRouter (openrouter:author/model) and of providers of MCP (mcp-<entry>:<model>).',
     'media.models.no_answer' => 'the model did not answer: ',
     'media.models.no_endpoint' => 'no address %s in MEDIA_ENDPOINTS',
+    'media.models.provider_no_kind' => 'the provider %s has no API of the kind %s in the form of OpenAI; this kind is given by: %s',
     'media.models.no_key' => '%s is not set',
     'media.models.none' => 'no models are set',
     'media.prefs.bad_kind' => 'A kind is one of: %s.',

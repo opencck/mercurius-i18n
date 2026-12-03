@@ -973,6 +973,7 @@ return [
     'media.mcp.only_mcp' => '%s：此类别由 OpenRouter 的模型（openrouter:作者/模型）和 MCP 提供方的模型（mcp-<条目>:<模型>）生成。',
     'media.models.no_answer' => '模型未答复：',
     'media.models.no_endpoint' => 'MEDIA_ENDPOINTS 中没有地址 %s',
+    'media.models.provider_no_kind' => '提供方 %s 没有 OpenAI 形式的 %s 类 API；提供此类的有：%s',
     'media.models.no_key' => '%s 未设置',
     'media.models.none' => '未设置模型',
     'media.prefs.bad_kind' => '类型为以下之一：%s。',

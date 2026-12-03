@@ -973,6 +973,7 @@ return [
     'media.mcp.only_mcp' => '%s: эту категорию делают модели OpenRouter (openrouter:автор/модель) и провайдеров MCP (mcp-<запись>:<модель>).',
     'media.models.no_answer' => 'модель не ответила: ',
     'media.models.no_endpoint' => 'нет адреса %s в MEDIA_ENDPOINTS',
+    'media.models.provider_no_kind' => 'у провайдера %s нет API вида %s в форме OpenAI; этот вид дают: %s',
     'media.models.no_key' => 'не задан %s',
     'media.models.none' => 'модели не назначены',
     'media.prefs.bad_kind' => 'Вид — один из: %s.',
