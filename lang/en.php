@@ -3183,4 +3183,7 @@ return [
     'mcp_login.error.paused' => 'Too many tries from this address: wait a quarter of an hour.',
     'mcp_login.error.too_large' => 'The request is too large.',
     'mcp_login.error.bad_request' => 'The request is not understood.',
+    'self.mcp_http' => "\n\nThe entrance for clients of MCP over HTTP (Claude in the browser and others): %s — Streamable HTTP with OAuth. The client signs in on a page with the A2A token and a P-256 key of an agent, made in the browser or read from a PEM file; a key not let in waits for the owner like a knocking agent, /peer revoke drops its tokens. The tools are those of the bridge mcp/a2a with the rights of that agent; files by path are not taken there.",
+    'self.mcp_http_off' => "\n\nThe entrance /mcp for clients of MCP over HTTP is off: MCP_HTTP=on in .env turns it on (it needs APP_URL and A2A_TOKEN).",
+    'peer.a2a_server.via_mcp' => 'it came through the entrance /mcp',
 ];

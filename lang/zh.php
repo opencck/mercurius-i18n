@@ -3183,4 +3183,7 @@ return [
     'mcp_login.error.paused' => '此地址尝试次数过多：请等待一刻钟。',
     'mcp_login.error.too_large' => '请求过大。',
     'mcp_login.error.bad_request' => '无法理解该请求。',
+    'self.mcp_http' => "\n\n供 MCP 客户端通过 HTTP 接入的入口（浏览器中的 Claude 等）：%s — 带 OAuth 的 Streamable HTTP。客户端在页面上用 A2A 令牌和代理的 P-256 密钥登录，密钥可在浏览器中生成或从 PEM 文件读取；未获准的密钥会像敲门的代理一样等待所有者，/peer revoke 会作废其令牌。工具与 mcp/a2a 桥相同，权限为该代理的权限；该入口不接受按路径的文件。",
+    'self.mcp_http_off' => "\n\n供 MCP 客户端通过 HTTP 接入的入口 /mcp 已关闭：在 .env 中设置 MCP_HTTP=on 即可开启（需要 APP_URL 和 A2A_TOKEN）。",
+    'peer.a2a_server.via_mcp' => '它通过入口 /mcp 而来',
 ];
