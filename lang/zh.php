@@ -1205,6 +1205,7 @@ return [
     'peer.agent_requests.restored' => '密钥 %2$s 原本属于代理 %1$s（已吊销）——它可以再次连接，角色 %3$s，权限与之前相同。没有新建参与者。',
     'peer.agent_requests.user' => '用户',
     'peer.agent_requests.ws' => '通过 WebSocket',
+    'peer.ask.marker' => '[ask %s] 网络代理在此处提出的问题：请在这里回答，提问的代理也会收到答案。',
     'peer.peer_network.adres_soseda_https' => '邻居地址为 https://…',
     'peer.peer_network.agent_mozhet_podklyuchatsya_rol_prava' => '代理 "%s"（%s）可以连接，角色 %s。默认权限是没有任何工具：如需授予，请让我修改它的策略。',
     'peer.peer_network.agent_zadacha' => "📨 代理 \"%s\"，任务 #%d（%s），%s：\n\n%s",

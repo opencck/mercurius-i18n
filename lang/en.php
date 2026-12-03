@@ -1204,6 +1204,7 @@ return [
     'peer.agent_requests.restored' => 'The key %2$s already belonged to the agent %1$s (revoked) — it may connect again, role %3$s, its rights as before. No new participant was made.',
     'peer.agent_requests.user' => 'User',
     'peer.agent_requests.ws' => 'over WebSocket',
+    'peer.ask.marker' => '[ask %s] A question of an agent of the network in this place: answer here, the asking agent gets the answer too.',
     'peer.peer_network.adres_soseda_https' => 'The neighbor address is https://…',
     'peer.peer_network.agent_mozhet_podklyuchatsya_rol_prava' => 'The agent "%s" (%s) can connect, role %s. Default permissions are no tools: to grant some, ask me to change its policy.',
     'peer.peer_network.agent_zadacha' => "📨 Agent \"%s\", task #%d (%s), %s:\n\n%s",

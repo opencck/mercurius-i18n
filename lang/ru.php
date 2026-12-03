@@ -1205,6 +1205,7 @@ return [
     'peer.agent_requests.restored' => 'Ключ %2$s уже был у агента %1$s (отозван) — он снова может подключаться, роль %3$s, права прежние. Нового участника не создано.',
     'peer.agent_requests.user' => 'Пользователь',
     'peer.agent_requests.ws' => 'по WebSocket',
+    'peer.ask.marker' => '[ask %s] Вопрос агента сети в этом месте: ответь здесь, ответ получит и спросивший агент.',
     'peer.peer_network.adres_soseda_https' => 'Адрес соседа — https://…',
     'peer.peer_network.agent_mozhet_podklyuchatsya_rol_prava' => 'Агент «%s» (%s) может подключаться, роль %s. Права по умолчанию — без инструментов: выдать — попросите меня изменить его политику.',
     'peer.peer_network.agent_zadacha' => "📨 Агент «%s», задача #%d (%s), %s:\n\n%s",
