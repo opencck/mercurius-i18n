@@ -1294,6 +1294,8 @@ return [
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => '邻居的名片中没有 ECDSA P-256 密钥——它不是 Mercurius，或是旧版本。',
     'peer.peer_network.vladelets_ne_nayden' => '未找到所有者。',
     'peer.peer_network.vopros' => '问题',
+    'peer.post.header' => "🤖 代理「%s」：\n\n",
+    'peer.post.note' => '[系统备注，不是用户的发言：网络代理「%s」在此处写道：「%s」。这里的每个人都已看到。]',
     'peer.project_channels.no_project' => '此代理的项目中没有项目 "%s"（列表见 ListProjects 方法）。',
     'peer.streams.empty' => '没有代理拥有地点流。',
     'peer.streams.given' => '已将流交给代理 %s：%s（#%d）。订阅后，它将以外部数据形式收到此地点的人类消息、回答和任务报告。',

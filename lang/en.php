@@ -1293,6 +1293,8 @@ return [
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => 'The neighbor\'s card has no ECDSA P-256 key — it is not Mercurius or it is an old version.',
     'peer.peer_network.vladelets_ne_nayden' => 'Owner not found.',
     'peer.peer_network.vopros' => 'question',
+    'peer.post.header' => "🤖 Agent «%s»:\n\n",
+    'peer.post.note' => '[A note of the system, not a line of the user: the agent of the network «%s» wrote here: «%s». Everyone here already sees it.]',
     'peer.project_channels.no_project' => 'There is no project "%s" among the projects of this agent (the list is the ListProjects method).',
     'peer.streams.empty' => 'No agent has a stream of a place.',
     'peer.streams.given' => 'The agent %s was given the stream: %s (#%d). Once subscribed it gets what people write, the answers and the reports of jobs of this place as outside data.',

@@ -1294,6 +1294,8 @@ return [
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => 'В карточке соседа нет ключа ECDSA P-256 — это не Меркурий или старая версия.',
     'peer.peer_network.vladelets_ne_nayden' => 'Владелец не найден.',
     'peer.peer_network.vopros' => 'вопрос',
+    'peer.post.header' => "🤖 Агент «%s»:\n\n",
+    'peer.post.note' => '[Служебная заметка системы, не реплика пользователя: агент сети «%s» написал сюда: «%s». Это уже видно всем здесь.]',
     'peer.project_channels.no_project' => 'Проекта «%s» нет среди проектов этого агента (список — метод ListProjects).',
     'peer.streams.empty' => 'Потоков мест у агентов нет.',
     'peer.streams.given' => 'Агенту %s дан поток: %s (#%d). Подпишется — будет получать сообщения людей, ответы и итоги заданий этого места как внешние данные.',
