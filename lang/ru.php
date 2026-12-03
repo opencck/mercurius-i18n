@@ -1302,12 +1302,15 @@ return [
     'peer.streams.no_agent' => 'Агент сети «%s» не найден (#номер или имя).',
     'peer.streams.none' => 'Такого потока нет.',
     'peer.streams.owner_only' => 'Потоками мест для агентов управляет владелец агента.',
+    'peer.streams.read_only' => 'только чтение',
     'peer.streams.taken' => 'Поток отозван у %s: %s. Идущая подписка закрыта.',
     'peer.streams.title_chat' => 'чат %s',
     'peer.streams.title_private' => 'личка владельца',
     'peer.streams.title_project' => 'проект «%s»',
     'peer.streams.title_topic' => 'тема %s/%s',
-    'peer.streams.usage' => '/stream give <агент> — в чате, теме или в своей личке с ботом: дать агенту сети поток этого места (он подписывается методом SubscribeStream по WebSocket и получает PlaceEvent); /stream take <агент> — там же отозвать; /streams — список; /stream remove <номер> — отозвать откуда угодно.',
+    'peer.streams.usage' => '/stream give <агент> — в чате, теме или в своей личке с ботом: дать агенту сети поток этого места (он подписывается методом SubscribeStream по WebSocket и получает PlaceEvent); /stream take <агент> — там же отозвать; /streams — список; /stream remove <номер> — отозвать откуда угодно; /stream give <агент> read — поток только для чтения; /stream write <номер> on|off — разрешить или запретить агенту писать и спрашивать в месте.',
+    'peer.streams.write_off' => 'Агент %s больше не пишет в место:',
+    'peer.streams.write_on' => 'Агент %s может писать и спрашивать в месте:',
 
     // project
     'project.archive.export_usage' => 'Формат: /project export <проект> <пароль> — архив проекта придёт файлом (в нём нет значений секретов, паролей ящиков и профилей браузера).',

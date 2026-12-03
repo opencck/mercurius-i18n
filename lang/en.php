@@ -1301,12 +1301,15 @@ return [
     'peer.streams.no_agent' => 'No agent of the network «%s» (#id or name).',
     'peer.streams.none' => 'There is no such stream.',
     'peer.streams.owner_only' => 'The owner of the agent manages the streams of places for agents.',
+    'peer.streams.read_only' => 'read only',
     'peer.streams.taken' => 'The stream was taken back from %s: %s. The subscription is closed.',
     'peer.streams.title_chat' => 'the chat %s',
     'peer.streams.title_private' => 'the owner\'s private chat',
     'peer.streams.title_project' => 'the project «%s»',
     'peer.streams.title_topic' => 'the topic %s/%s',
-    'peer.streams.usage' => '/stream give <agent> — in a chat, a topic or your private chat with the bot: give an agent of the network the stream of this place (it subscribes with SubscribeStream over WebSocket and gets PlaceEvent); /stream take <agent> — take it back there; /streams — the list; /stream remove <id> — take back from anywhere.',
+    'peer.streams.usage' => '/stream give <agent> — in a chat, a topic or your private chat with the bot: give an agent of the network the stream of this place (it subscribes with SubscribeStream over WebSocket and gets PlaceEvent); /stream take <agent> — take it back there; /streams — the list; /stream remove <id> — take back from anywhere; /stream give <agent> read — a stream for reading only; /stream write <id> on|off — let the agent write and ask in the place or stop it.',
+    'peer.streams.write_off' => 'The agent %s no longer writes in the place:',
+    'peer.streams.write_on' => 'The agent %s may write and ask in the place:',
 
     // project
     'project.archive.export_usage' => 'Format: /project export <project> <password> — the archive of the project comes as a file (it holds no values of secrets, passwords of mailboxes or browser profiles).',

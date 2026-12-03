@@ -1302,12 +1302,15 @@ return [
     'peer.streams.no_agent' => '未找到网络代理「%s」（#编号或名称）。',
     'peer.streams.none' => '没有这个流。',
     'peer.streams.owner_only' => '地点流由代理所有者管理。',
+    'peer.streams.read_only' => '只读',
     'peer.streams.taken' => '已从 %s 收回流：%s。订阅已关闭。',
     'peer.streams.title_chat' => '聊天 %s',
     'peer.streams.title_private' => '所有者的私聊',
     'peer.streams.title_project' => '项目「%s」',
     'peer.streams.title_topic' => '话题 %s/%s',
-    'peer.streams.usage' => '/stream give <代理> —— 在聊天、话题或你与机器人的私聊中：将此地点的流交给网络代理（它通过 WebSocket 用 SubscribeStream 订阅并收到 PlaceEvent）；/stream take <代理> —— 在同一处收回；/streams —— 列表；/stream remove <编号> —— 在任何地方收回。',
+    'peer.streams.usage' => '/stream give <代理> —— 在聊天、话题或你与机器人的私聊中：将此地点的流交给网络代理（它通过 WebSocket 用 SubscribeStream 订阅并收到 PlaceEvent）；/stream take <代理> —— 在同一处收回；/streams —— 列表；/stream remove <编号> —— 在任何地方收回；/stream give <代理> read —— 只读流；/stream write <编号> on|off —— 允许或禁止代理在该地点发言和提问。',
+    'peer.streams.write_off' => '代理 %s 不再在该地点发言：',
+    'peer.streams.write_on' => '代理 %s 可以在该地点发言和提问：',
 
     // project
     'project.archive.export_usage' => '格式：/project export <项目> <密码> —— 项目归档将以文件发送（其中不含密钥值、邮箱密码和浏览器配置）。',
