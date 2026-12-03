@@ -1728,6 +1728,7 @@ return [
     'peer.models_admin.help' => ' Models for neighbours: /peer models [name|role:<role>]; /peer give <name|role:<role>> <provider|provider:model>; /peer take <name|role:<role>> <what>; /peer alias <provider:model> <alias|->; /peer limit <name|role:<role>> usd=… tokens=… period=day|week|month (or -); /peer rename <name> <new name>; /peer usage <neighbour> [day|week|month].',
     'peer.models_admin.no_network' => 'This agent gives no models to neighbours: the network of agents is off.',
     'peer.models_admin.given' => 'Given to %s: %s.',
+    'peer.models_admin.pays_module' => 'This is a module of this host (%s): its calls cost no money, only the limit of tokens /peer limit holds them.',
     'peer.models_admin.pays_key' => 'You pay with the key of %s; set a limit: /peer limit.',
     'peer.models_admin.pays_subscription' => 'This is the subscription %s: calls of neighbours use its window and may go against its terms; only a limit of tokens holds them.',
     'peer.models_admin.pays_neighbour' => 'The neighbour who gave these models pays (%s).',

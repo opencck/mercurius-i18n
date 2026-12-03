@@ -1728,6 +1728,7 @@ return [
     'peer.models_admin.help' => ' 给邻居的模型：/peer models [名称|role:<角色>]；/peer give <名称|role:<角色>> <提供方|提供方:模型>；/peer take <名称|role:<角色>> <对象>；/peer alias <提供方:模型> <别名|->；/peer limit <名称|role:<角色>> usd=… tokens=… period=day|week|month（或 -）；/peer rename <名称> <新名称>；/peer usage <邻居> [day|week|month]。',
     'peer.models_admin.no_network' => '此智能体不向邻居提供模型：智能体网络已关闭。',
     'peer.models_admin.given' => '已提供给 %s：%s。',
+    'peer.models_admin.pays_module' => '这是本机的模块（%s）：调用不花钱，只受令牌上限 /peer limit 约束。',
     'peer.models_admin.pays_key' => '由您用 %s 的密钥付费；请设置上限：/peer limit。',
     'peer.models_admin.pays_subscription' => '这是订阅 %s：邻居的调用会消耗其窗口，并可能违反其条款；只有令牌上限能约束它们。',
     'peer.models_admin.pays_neighbour' => '由提供这些模型的邻居付费（%s）。',

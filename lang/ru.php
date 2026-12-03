@@ -1730,6 +1730,7 @@ return [
     'peer.models_admin.help' => ' Модели для соседей: /peer models [имя|role:<роль>]; /peer give <имя|role:<роль>> <провайдер|провайдер:модель>; /peer take <имя|role:<роль>> <что>; /peer alias <провайдер:модель> <псевдоним|->; /peer limit <имя|role:<роль>> usd=… tokens=… period=day|week|month (или -); /peer rename <имя> <новое имя>; /peer usage <сосед> [day|week|month].',
     'peer.models_admin.no_network' => 'Этот агент не отдаёт модели соседям: сеть агентов выключена.',
     'peer.models_admin.given' => 'Отдано %s: %s.',
+    'peer.models_admin.pays_module' => 'Это модуль этой машины (%s): вызовы не стоят денег, их держит только предел токенов /peer limit.',
     'peer.models_admin.pays_key' => 'Платите вы по ключу %s; задайте предел: /peer limit.',
     'peer.models_admin.pays_subscription' => 'Это подписка %s: вызовы соседей расходуют её окно и могут противоречить её условиям; удержит их только предел токенов.',
     'peer.models_admin.pays_neighbour' => 'Платит сосед, который отдал эти модели (%s).',
