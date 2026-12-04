@@ -1298,6 +1298,7 @@ return [
     'peer.models.no_space' => '邻居的磁盘没有足够空间存放此文件。',
     'settings.about.a2a_model_files_max' => '提供给邻居的模型调用文件的最大大小（字节）：0 — 不限，空 — 2 GB',
     'settings.about.place_feed_days' => '地点消息流（供网络代理读取）保留的天数：0 — 永久',
+    'settings.about.home_channel' => '主渠道——未指定聊天时我联系参与者所用的即时通讯（任务结果发到私聊、发到其收件箱的消息、记忆通知）：telegram 或 ws；为空——已连接时为 Telegram',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => '邻居（由我连接到它们）：',
     'peer.peer_network.task_ended' => '任务 #%d 已结束（%s）。',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => '邻居的名片中没有 ECDSA P-256 密钥——它不是 Mercurius，或是旧版本。',
@@ -1430,7 +1431,7 @@ return [
 
     // self
     'self.browser' => "浏览器是在独立容器中的真实 Chrome（模块运行时才有 browser 工具）。登录状态保存在配置文件中，重启后仍然有效。\n\n使用哪个配置文件：在私聊中——参与者自己的配置文件集（默认 main）。在绑定了项目的聊天或话题中，以及项目的任务中——使用项目所有者的配置文件集：在项目聊天中完成的登录，在其任务中以及对拥有写入级别的项目成员都有效。所以要为某个项目登录，请在该项目的聊天或话题中进行（或绑定聊天：project_edit activate）。\n\n如何登录：参与者请求登录某个网站。打开登录页（open），发送截图，询问登录名；输入登录名，按键进入；当网站通过短信或邮件发送验证码时，向参与者索要并输入。密码要从密钥库中取，不要从聊天里取：参与者用 /secret <名称> <密码> 保存，你用 type 操作输入，secret 填密钥名称，site 填当前打开页面的网站（例如 accounts.google.com）；你看不到它的值。这样的输入在调用时会自动交给主人的卡片确认——不要事先索要卡片。普通的点击和输入文本不需要卡片：直接输入登录名并按按钮。“我不是机器人”检查和验证码由人来解决，但通过你的手：不要自己解或猜——发送截图（screenshot，send）并询问该怎么做。让你点勾选框或按钮就点：按元素编号 click；如果它不在元素列表里（在其他网站的内嵌框中），用 x、y 的 click，即截图上的点（截图为 1280×900，从左上角算起）。要求输入图片中的字符时，由人发来，你输入（type）。每一步之后发送新的截图。应用内确认由人自己完成：等待回复。如果网站未经检查就直接拒绝（“暂时限制登录”），这是在拒绝服务器的地址，而不是输入有误：说明这一点，不要反复尝试，重试会延长限制。登录后打开一个需要登录的页面，检查登录是否生效。没有单独的登录命令。\n\n任务在没有登录的情况下无法工作：当页面要求登录时，不要尝试在没有数据的情况下登录——在报告中说明需要登录，以及应在哪个聊天中登录。\n\n清理浏览器 —— browser reset：kind=cache 清除缓存并保留登录，kind=profile 删除整个配置文件及所有登录（需所有者卡片确认）。配置文件位于浏览器服务中，而不在沙箱里：在沙箱中用命令查找它们没有用。 从页面下载文件（视频、点击「下载」后的文档，或用此页面登录状态获取的文件地址）——browser download：文件放进沙箱（downloads/ 或 save_as）；大小不限，限制取决于发送到的消息平台；之后可以发送，包括私聊。 把沙箱中的文件上传到网站（把参考图片传给生成器、把文档传到表单）——用 browser upload 并给出 path：按 ref 放入文件选择字段；不带 ref 时放入页面唯一的文件选择字段；或通过上传按钮（ref 或 x、y）——文件选择窗口会被拦截并自动接收文件。点击上传按钮再等窗口是没用的：截图里看不到文件选择窗口。",
-    'self.channels' => '渠道。Telegram：与机器人的私聊；在所有者批准的群组中，按提及或自由发言；群组中的其他机器人是访客，只在被提及时回答，且连续最多 4 跳，参与者可用 group_ignore 指定群里不听谁的；论坛：一个话题就是一个项目；频道：通过所有者的卡片发帖。机器人在群组中的权限：处于隐私模式的普通成员只能看到发给它的消息（提及、回复它的消息、命令）——要使用自由模式，需把机器人设为群组管理员（或在 BotFather 中关闭其隐私模式后重新添加）。只有当群组开启了话题、且机器人是有权管理话题的管理员时，它才能创建、重命名和删除话题。机器人在各群组能做什么、群组处于什么模式——groups list；更改模式——groups ask：决定被重置，所有者收到新卡片。WebSocket API（第二个渠道）：%s，请求头 Authorization: Bearer <key>；所有者用 /apikey new <participant number> 向参与者签发密钥（只显示一次）；JSON 帧：message（text, files）、callback（data）。拥有密钥的参与者与原参与者是同一个人，权限相同。网络代理在所有者给予带写入权限的地点流或 write 级别的项目时，可在群组和话题中发言和提问：它们的消息由机器人以「代理「名称」：」开头发出，提问会在该地点启动我 —— 详见主题 network。',
+    'self.channels' => '渠道。Telegram：与机器人的私聊；在所有者批准的群组中，按提及或自由发言；群组中的其他机器人是访客，只在被提及时回答，且连续最多 4 跳，参与者可用 group_ignore 指定群里不听谁的；论坛：一个话题就是一个项目；频道：通过所有者的卡片发帖。机器人在群组中的权限：处于隐私模式的普通成员只能看到发给它的消息（提及、回复它的消息、命令）——要使用自由模式，需把机器人设为群组管理员（或在 BotFather 中关闭其隐私模式后重新添加）。只有当群组开启了话题、且机器人是有权管理话题的管理员时，它才能创建、重命名和删除话题。机器人在各群组能做什么、群组处于什么模式——groups list；更改模式——groups ask：决定被重置，所有者收到新卡片。WebSocket API（第二个渠道）：%s，请求头 Authorization: Bearer <key>；所有者用 /apikey new <participant number> 向参与者签发密钥（只显示一次）；JSON 帧：message（text, files）、callback（data）。拥有密钥的参与者与原参与者是同一个人，权限相同。网络代理在所有者给予带写入权限的地点流或 write 级别的项目时，可在群组和话题中发言和提问：它们的消息由机器人以「代理「名称」：」开头发出，提问会在该地点启动我 —— 详见主题 network。主渠道（HOME_CHANNEL）是未指定聊天时我联系参与者所用的即时通讯；默认是 Telegram。',
     'self.channels.no_places' => '目前没有我可以应其他聊天请求写入的已批准群组或项目话题：我被加入群组时，由主人通过卡片批准。',
     'self.channels.places' => '应其他聊天的请求我可以写入的地方（send_message、send_file、send_content 的 to 填地方名称；每条这样的消息都由主人确认）：%s。频道另算，通过 channel_post；带 t.me 链接的群是群，不是频道。',
     'self.jobs' => '任务 —— job_create（按计划、一次性、按 webhook 事件、监视页面），job_manage：list（自己的全部任务 —— 在任何聊天中；代理所有者 —— 全部，可按 participant 和 project 筛选）、edit（文本、计划、project —— 移动、deliver —— 报告位置）、cancel、pause、resume、run_now、filter、model、to_project。默认报告发往项目话题，否则发往设置任务的地方；deliver=private —— 发往创建者私聊，here —— 发往当前聊天或话题；由创建者和代理所有者更改。项目任务以项目所有者的名义、按项目权限和项目时钟运行（project_edit timezone|quiet）；没有项目时按其参与者的时区（my_preferences）。',
@@ -2073,6 +2074,7 @@ return [
     'settings.group.memory' => '记忆',
     'settings.group.models' => '模型',
     'settings.group.network' => '网络',
+    'settings.group.channels' => '渠道',
     'settings.group.search' => '搜索',
     'settings.group.servers' => '服务器',
     'settings.group.time' => '时间',
