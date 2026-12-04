@@ -1425,7 +1425,7 @@ return [
     'search.about.tavily' => '面向代理的搜索：链接和简短回答',
 
     // self
-    'self.browser' => "浏览器是在独立容器中的真实 Chrome（模块运行时才有 browser 工具）。登录状态保存在配置文件中，重启后仍然有效。\n\n使用哪个配置文件：在私聊中——参与者自己的配置文件集（默认 main）。在绑定了项目的聊天或话题中，以及项目的任务中——使用项目所有者的配置文件集：在项目聊天中完成的登录，在其任务中以及对拥有写入级别的项目成员都有效。所以要为某个项目登录，请在该项目的聊天或话题中进行（或绑定聊天：project_edit activate）。\n\n如何登录：参与者请求登录某个网站。打开登录页（open），发送截图，询问登录名；输入登录名，按键进入；当网站通过短信或邮件发送验证码时，向参与者索要并输入。密码要从密钥库中取，不要从聊天里取：参与者用 /secret <名称> <密码> 保存，你用 type 操作输入，secret 填密钥名称，site 填当前打开页面的网站（例如 accounts.google.com）；你看不到它的值。这样的输入在调用时会自动交给主人的卡片确认——不要事先索要卡片。普通的点击和输入文本不需要卡片：直接输入登录名并按按钮。“我不是机器人”检查和验证码由人来解决，但通过你的手：不要自己解或猜——发送截图（screenshot，send）并询问该怎么做。让你点勾选框或按钮就点：按元素编号 click；如果它不在元素列表里（在其他网站的内嵌框中），用 x、y 的 click，即截图上的点（截图为 1280×900，从左上角算起）。要求输入图片中的字符时，由人发来，你输入（type）。每一步之后发送新的截图。应用内确认由人自己完成：等待回复。如果网站未经检查就直接拒绝（“暂时限制登录”），这是在拒绝服务器的地址，而不是输入有误：说明这一点，不要反复尝试，重试会延长限制。登录后打开一个需要登录的页面，检查登录是否生效。没有单独的登录命令。\n\n任务在没有登录的情况下无法工作：当页面要求登录时，不要尝试在没有数据的情况下登录——在报告中说明需要登录，以及应在哪个聊天中登录。\n\n清理浏览器 —— browser reset：kind=cache 清除缓存并保留登录，kind=profile 删除整个配置文件及所有登录（需所有者卡片确认）。配置文件位于浏览器服务中，而不在沙箱里：在沙箱中用命令查找它们没有用。 从页面下载文件（视频、点击「下载」后的文档，或用此页面登录状态获取的文件地址）——browser download：文件放进沙箱（downloads/ 或 save_as）；大小不限，限制取决于发送到的消息平台；之后可以发送，包括私聊。",
+    'self.browser' => "浏览器是在独立容器中的真实 Chrome（模块运行时才有 browser 工具）。登录状态保存在配置文件中，重启后仍然有效。\n\n使用哪个配置文件：在私聊中——参与者自己的配置文件集（默认 main）。在绑定了项目的聊天或话题中，以及项目的任务中——使用项目所有者的配置文件集：在项目聊天中完成的登录，在其任务中以及对拥有写入级别的项目成员都有效。所以要为某个项目登录，请在该项目的聊天或话题中进行（或绑定聊天：project_edit activate）。\n\n如何登录：参与者请求登录某个网站。打开登录页（open），发送截图，询问登录名；输入登录名，按键进入；当网站通过短信或邮件发送验证码时，向参与者索要并输入。密码要从密钥库中取，不要从聊天里取：参与者用 /secret <名称> <密码> 保存，你用 type 操作输入，secret 填密钥名称，site 填当前打开页面的网站（例如 accounts.google.com）；你看不到它的值。这样的输入在调用时会自动交给主人的卡片确认——不要事先索要卡片。普通的点击和输入文本不需要卡片：直接输入登录名并按按钮。“我不是机器人”检查和验证码由人来解决，但通过你的手：不要自己解或猜——发送截图（screenshot，send）并询问该怎么做。让你点勾选框或按钮就点：按元素编号 click；如果它不在元素列表里（在其他网站的内嵌框中），用 x、y 的 click，即截图上的点（截图为 1280×900，从左上角算起）。要求输入图片中的字符时，由人发来，你输入（type）。每一步之后发送新的截图。应用内确认由人自己完成：等待回复。如果网站未经检查就直接拒绝（“暂时限制登录”），这是在拒绝服务器的地址，而不是输入有误：说明这一点，不要反复尝试，重试会延长限制。登录后打开一个需要登录的页面，检查登录是否生效。没有单独的登录命令。\n\n任务在没有登录的情况下无法工作：当页面要求登录时，不要尝试在没有数据的情况下登录——在报告中说明需要登录，以及应在哪个聊天中登录。\n\n清理浏览器 —— browser reset：kind=cache 清除缓存并保留登录，kind=profile 删除整个配置文件及所有登录（需所有者卡片确认）。配置文件位于浏览器服务中，而不在沙箱里：在沙箱中用命令查找它们没有用。 从页面下载文件（视频、点击「下载」后的文档，或用此页面登录状态获取的文件地址）——browser download：文件放进沙箱（downloads/ 或 save_as）；大小不限，限制取决于发送到的消息平台；之后可以发送，包括私聊。 把沙箱中的文件上传到网站（把参考图片传给生成器、把文档传到表单）——用 browser upload 并给出 path：按 ref 放入文件选择字段；不带 ref 时放入页面唯一的文件选择字段；或通过上传按钮（ref 或 x、y）——文件选择窗口会被拦截并自动接收文件。点击上传按钮再等窗口是没用的：截图里看不到文件选择窗口。",
     'self.channels' => '渠道。Telegram：与机器人的私聊；在所有者批准的群组中，按提及或自由发言；群组中的其他机器人是访客，只在被提及时回答，且连续最多 4 跳，参与者可用 group_ignore 指定群里不听谁的；论坛：一个话题就是一个项目；频道：通过所有者的卡片发帖。机器人在群组中的权限：处于隐私模式的普通成员只能看到发给它的消息（提及、回复它的消息、命令）——要使用自由模式，需把机器人设为群组管理员（或在 BotFather 中关闭其隐私模式后重新添加）。只有当群组开启了话题、且机器人是有权管理话题的管理员时，它才能创建、重命名和删除话题。机器人在各群组能做什么、群组处于什么模式——groups list；更改模式——groups ask：决定被重置，所有者收到新卡片。WebSocket API（第二个渠道）：%s，请求头 Authorization: Bearer <key>；所有者用 /apikey new <participant number> 向参与者签发密钥（只显示一次）；JSON 帧：message（text, files）、callback（data）。拥有密钥的参与者与原参与者是同一个人，权限相同。网络代理在所有者给予带写入权限的地点流或 write 级别的项目时，可在群组和话题中发言和提问：它们的消息由机器人以「代理「名称」：」开头发出，提问会在该地点启动我 —— 详见主题 network。',
     'self.channels.no_places' => '目前没有我可以应其他聊天请求写入的已批准群组或项目话题：我被加入群组时，由主人通过卡片批准。',
     'self.channels.places' => '应其他聊天的请求我可以写入的地方（send_message、send_file、send_content 的 to 填地方名称；每条这样的消息都由主人确认）：%s。频道另算，通过 channel_post；带 t.me 链接的群是群，不是频道。',
@@ -2176,7 +2176,7 @@ return [
     'ssh.amp_ssh_shell.vyvod_komandy_ne_prochitan' => '未读取到命令输出',
 
     // tool
-    'tool.browser.point' => 'click 的截图坐标点，用于没有编号的位置（其他网站的内嵌框）：x 和 y 为距 1280×900 截图左上角的像素',
+    'tool.browser.point' => 'click 和 upload 的截图坐标点，用于没有编号的位置（其他网站的内嵌框）：x 和 y 为距 1280×900 截图左上角的像素',
     'tool.browser.secret' => '用于 type：用密钥库中的密钥名称代替 text——值由代码输入，你看不到；同时给出 site，即当前打开页面的网站',
     'tool.browser.secret_describe' => '在浏览器中输入密钥“%s”（网站 %s）',
     'tool.browser.secret_missing' => '密钥库中没有密钥“%s”，或你无权使用。由对方保存：/secret <名称> <值>。',
@@ -2191,7 +2191,11 @@ return [
     'tool.browser.elementy_ref_dlya_click_i' => "\n\n元素（用于 click 和 type 的 ref）：\n",
     'tool.browser.kept' => ' 已保存在沙盒中：%s — 可通过 send_message 和 files 发送给任何人。',
     'tool.browser.download_about' => ' download——把页面下载的文件（点击「下载」后）或用此页面登录状态获取的 url 文件放进沙箱；save_as 为存放位置。 type 不带 ref 时输入到光标所在的字段：字段没有编号时，先在截图上点击字段内的一点。',
+    'tool.browser.upload_about' => ' upload（path 为沙箱中的文件）——把文件上传到网站：按 ref 放入文件选择字段；不带 ref 时放入页面唯一的文件选择字段（即使是隐藏的）；或通过上传按钮（ref 或 x、y）——文件选择窗口会被拦截并自动接收文件。不要点击上传按钮去等那个窗口：截图里看不到它，文件只能通过 upload 传递。',
+    'tool.browser.upload_describe' => 'browser upload：把沙箱中的文件 %s 上传到打开的页面',
+    'tool.browser.upload_no_path' => 'upload：path 需要是沙箱中的文件路径（例如 refs/smith.png）',
     'tool.browser.downloaded' => '文件已下载到沙箱：%s（%s MB，%s）。可以像沙箱中的任何文件一样发送。',
+    'tool.browser.uploaded' => '文件 %s 已交给页面。之后的页面：',
     'tool.browser.save_as_bad' => 'save_as 是沙箱内的路径，不能含「..」，也不能以「/」开头。',
     'tool.browser.save_as' => 'download：文件放在沙箱中的位置（例如 video/out.mp4）；不填则为 downloads/<文件名>',
     'tool.browser.wait_not_found' => '未等到「%s」（已等 %d 秒）；当前页面：',
@@ -2215,7 +2219,7 @@ return [
     'tool.browser.script_describe' => '%s 上的浏览器脚本 %s',
     'tool.browser.script_no_sandbox' => '脚本来自沙盒，而该参与者没有沙盒。',
     'tool.browser.script_not_text' => '脚本为空或不是 UTF-8 文本。',
-    'tool.browser.script_path' => '脚本：browser-scripts/read/…（读取）或 browser-scripts/act/…（操作），沙盒中的 .js 文件',
+    'tool.browser.script_path' => 'upload：要交给页面的沙箱文件。script：browser-scripts/read/…（读取）或 browser-scripts/act/…（操作），沙盒中的 .js 文件',
     'tool.browser.script_result' => "%s 上的脚本 %s 返回：\n%s",
     'tool.browser.script_site' => '已打开页面的主机名，例如 web.telegram.org：脚本只在该主机上运行',
     'tool.browser.script_truncated' => "\n（回答已截断至 60,000 个字符）",
@@ -2225,6 +2229,7 @@ return [
     'tool.browser.shot_seen' => '%s 的截图（未发送到聊天）：',
     'tool.browser.shot_send' => 'screenshot：将截图发送到聊天（默认是）；false — 仅自己查看',
     'tool.browser.shot_sent' => '%s 的截图已发送到聊天。',
+    'tool.browser.shot_kept_only' => '页面 %s 的截图已保存在沙箱中：%s。此对话是另一个代理的任务，不是消息应用的聊天，因此截图没有发送到任何地方；要交给提问的代理，请用 send_file 发送此路径。',
     'tool.browser.snimok' => '截图： ',
     'tool.browser.snimok_ne_otpravlen' => '截图未发送。',
     'tool.browser.snimok_ne_poluchen' => '未能获取截图。',
