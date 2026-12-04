@@ -3256,4 +3256,5 @@ return [
     'mirror.job' => "任务结果（%1\$s）：\n%2\$s",
     'mirror.observed' => '在项目的另一个地方',
     'self.project_stream' => ' 绑定到多个地方（话题、群组）的项目，在每个地方都会收到全部内容：人们的话（署名作者和通讯软件）、我回答的结果（注明回答谁的问题、来自哪里）、任务结果。运行在提问的地方进行；其他地方收到结果。命令、编辑、含秘密的消息和陌生人的消息不复制。',
+    'self.channels.connected' => '本实例的通讯软件：%s。Slack 通过 .env 中的令牌 SLACK_BOT_TOKEN 和 SLACK_APP_TOKEN 启用（应用来自 messenger-slack 包的清单）；主人在 Slack 中的账号是 SLACK_ADMIN_ID；在 Slack 频道里用提及来呼叫我，私聊里直接写即可；/mercurius <命令> —— 命令。',
 ];

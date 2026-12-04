@@ -3256,4 +3256,5 @@ return [
     'mirror.job' => "The outcome of a job (%1\$s):\n%2\$s",
     'mirror.observed' => 'in another place of the project',
     'self.project_stream' => ' A project bound to several places (topics, groups) gets everything in each: the words of people signed with the author and the messenger, the outcome of my answer signed with whose question it answers and where from, the outcomes of jobs. A run goes where the question was asked; the other places get the outcome. Commands, edits, messages with secrets and messages of strangers are not copied.',
+    'self.channels.connected' => 'The messengers of this instance: %s. Slack is turned on by the tokens SLACK_BOT_TOKEN and SLACK_APP_TOKEN in .env (the app — from the manifest of the package messenger-slack); the owner\'s account in Slack is SLACK_ADMIN_ID; in a channel of Slack I am addressed by a mention, in a private chat people just write; /mercurius <command> — commands.',
 ];
