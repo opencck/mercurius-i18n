@@ -2852,7 +2852,7 @@ return [
     'tool.unavailable_tools.rights' => 'Нет в правах собеседника — может выдать владелец:',
     'tool.unavailable_tools.rights_ask' => 'попроси через request_tool, объяснив зачем.',
     'tool.unavailable_tools.rights_tell' => 'попросить может только сам собеседник у владельца — скажи ему об этом.',
-    'tool.unavailable_tools.roles' => 'Даётся только с разрешением роли — владелец меняет роль собеседника (в скобках — разрешение):',
+    'tool.unavailable_tools.roles' => 'Даётся только с разрешением роли — владелец меняет роль собеседника; request_tool их не выдаёт (в скобках — разрешение):',
     'tool.unavailable_tools.off' => 'Есть у агента, но сейчас выключено — включает владелец:',
     'tool.unavailable_tools.off_owner' => 'Есть у агента, но сейчас выключено — где включить:',
     'tool.unavailable_tools.off_short' => 'выключено у агента',

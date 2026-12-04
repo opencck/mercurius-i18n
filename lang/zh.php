@@ -2850,7 +2850,7 @@ return [
     'tool.unavailable_tools.rights' => '不在对话者的权限内 — 所有者可以授予：',
     'tool.unavailable_tools.rights_ask' => '用 request_tool 申请，并说明原因。',
     'tool.unavailable_tools.rights_tell' => '只有对话者本人能向所有者申请 — 请告诉他。',
-    'tool.unavailable_tools.roles' => '只随角色权限提供 — 所有者修改对话者的角色（括号内为权限）：',
+    'tool.unavailable_tools.roles' => '只随角色权限提供 — 所有者修改对话者的角色；request_tool 无法授予这些（括号内为权限）：',
     'tool.unavailable_tools.off' => '代理有此能力，但当前已关闭 — 由所有者开启：',
     'tool.unavailable_tools.off_owner' => '代理有此能力，但当前已关闭 — 开启方法：',
     'tool.unavailable_tools.off_short' => '代理处已关闭',

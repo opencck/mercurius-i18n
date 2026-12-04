@@ -2850,7 +2850,7 @@ return [
     'tool.unavailable_tools.rights' => 'Out of their rights — the owner can give it:',
     'tool.unavailable_tools.rights_ask' => 'ask with request_tool, saying why.',
     'tool.unavailable_tools.rights_tell' => 'only they can ask the owner for it — tell them so.',
-    'tool.unavailable_tools.roles' => 'Comes only with a permission of a role — the owner changes their role (the permission in brackets):',
+    'tool.unavailable_tools.roles' => 'Comes only with a permission of a role — the owner changes their role; request_tool does not give these (the permission in brackets):',
     'tool.unavailable_tools.off' => 'The agent has it, but it is switched off — the owner switches it on:',
     'tool.unavailable_tools.off_owner' => 'The agent has it, but it is switched off — where to switch it on:',
     'tool.unavailable_tools.off_short' => 'switched off at the agent',
