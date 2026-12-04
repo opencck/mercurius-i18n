@@ -3245,4 +3245,9 @@ return [
     'link.failed' => '账号未能关联，什么都没有改变。请稍后再试。',
     'self.channels.identities' => '对方在各通讯软件中的账号（通过 /link 关联）：%s。',
     'self.channels.identities_all' => '参与者在各通讯软件中的账号：%s。',
+    'link.owner_issues' => '主人的账号不能并入其他参与者。请主人用 /link 获取代码，并在想要并入自己的那个账号里输入。',
+    'link.same_messenger' => '你在 %s 中已经有账号。请先解除关联：/unlink %s。',
+    'link.unlink_config' => '服务器设置中的主人账号（%s）不能解除关联。',
+    'link.code_burned' => '在群里展示过的代码已作废。请在私聊中用 /link 获取新代码。',
+    'link.rejected' => '这个账号已被拒绝访问——无法关联。',
 ];

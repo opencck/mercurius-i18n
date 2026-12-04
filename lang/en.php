@@ -3245,4 +3245,9 @@ return [
     'link.failed' => 'The accounts were not linked, nothing changed. Try again later.',
     'self.channels.identities' => 'The accounts of the person in messengers (linked with /link): %s.',
     'self.channels.identities_all' => 'The accounts of participants in messengers: %s.',
+    'link.owner_issues' => 'The owner\'s account is not joined to another participant. Let the owner get a code with /link and enter it in the account they want to join to themselves.',
+    'link.same_messenger' => 'You already have an account in %s. Unlink it first: /unlink %s.',
+    'link.unlink_config' => 'The owner\'s account from the server settings (%s) is not unlinked.',
+    'link.code_burned' => 'The code shown in the group is cancelled. Get a new one with /link in a private chat.',
+    'link.rejected' => 'This account was refused access — it cannot be linked.',
 ];
