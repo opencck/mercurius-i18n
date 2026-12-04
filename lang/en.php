@@ -9,6 +9,7 @@ declare(strict_types=1);
 return [
     // agent
     'agent.agent_loop.actions_note' => '[System note, not the user\'s words: in the answer above the agent really did — %s]',
+    'agent.agent_loop.pages_note' => '[System note, not the user\'s words: at the end of this run the browser had these pages open (profile — address): %s. To go on where the work stopped, open the page you need.]',
     'agent.model_change.note' => '[System note, not words of the user: the model of the conversation changed — %s → %s (%s). The answers above this note came from the former model, and you see them in full; you are %s now, and when you name your model, name this one.]',
     'agent.model_change.role' => 'the owner changed the model of the role %s',
     'agent.model_change.lists' => 'the former model is in no list of the categories any more',

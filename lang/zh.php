@@ -10,6 +10,7 @@ declare(strict_types=1);
 return [
     // agent
     'agent.agent_loop.actions_note' => '[系统备注，并非用户的话：在上面的回答中，智能体确实执行了：%s]',
+    'agent.agent_loop.pages_note' => '[系统备注，并非用户的话：本次运行结束时浏览器打开着这些页面（配置 — 地址）：%s。要从工作停下的地方继续，请打开所需页面。]',
     'agent.model_change.note' => '[系统备注，不是用户的话：对话的模型已更换——%s → %s（%s）。此备注之上的回答来自之前的模型，你能完整看到它们；现在回答的是你——%s，说起自己的模型时请说这个。]',
     'agent.model_change.role' => '所有者更换了角色 %s 的模型',
     'agent.model_change.lists' => '之前的模型已不在任何类别列表中',
