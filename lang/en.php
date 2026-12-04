@@ -3250,4 +3250,10 @@ return [
     'link.unlink_config' => 'The owner\'s account from the server settings (%s) is not unlinked.',
     'link.code_burned' => 'The code shown in the group is cancelled. Get a new one with /link in a private chat.',
     'link.rejected' => 'This account was refused access — it cannot be linked.',
+    'mirror.said' => '%1$s (%2$s): %3$s',
+    'mirror.answer' => "The answer to the question of %1\$s (%2\$s):\n%3\$s",
+    'mirror.file' => '[file: %s]',
+    'mirror.job' => "The outcome of a job (%1\$s):\n%2\$s",
+    'mirror.observed' => 'in another place of the project',
+    'self.project_stream' => ' A project bound to several places (topics, groups) gets everything in each: the words of people signed with the author and the messenger, the outcome of my answer signed with whose question it answers and where from, the outcomes of jobs. A run goes where the question was asked; the other places get the outcome. Commands, edits, messages with secrets and messages of strangers are not copied.',
 ];
