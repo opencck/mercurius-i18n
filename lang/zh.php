@@ -2197,6 +2197,8 @@ return [
     'tool.browser.download_about' => ' download——把页面下载的文件（点击「下载」后）或用此页面登录状态获取的 url 文件放进沙箱；save_as 为存放位置。 type 不带 ref 时输入到光标所在的字段：字段没有编号时，先在截图上点击字段内的一点。',
     'tool.browser.upload_about' => ' upload（path 为沙箱中的文件）——把文件上传到网站：按 ref 放入文件选择字段；不带 ref 时放入页面唯一的文件选择字段（即使是隐藏的）；或通过上传按钮（ref 或 x、y）——文件选择窗口会被拦截并自动接收文件。不要点击上传按钮去等那个窗口：截图里看不到它，文件只能通过 upload 传递。',
     'tool.browser.upload_describe' => 'browser upload：把沙箱中的文件 %s 上传到打开的页面',
+    'tool.browser.upload_name' => 'name — 上传时网站看到的文件名（没有扩展名时会加上文件本身的扩展名）；当网站已见过同名文件时需要',
+    'tool.browser.upload_unchanged' => '注意：上传后页面没有变化——网站可能没有接收该文件（文件名已在其库中时会这样）。请截图确认；如果槽位为空，请在网站图库中选择该文件，或用另一个 name 重新上传。',
     'tool.browser.upload_no_path' => 'upload：path 需要是沙箱中的文件路径（例如 refs/smith.png）',
     'tool.browser.downloaded' => '文件已下载到沙箱：%s（%s MB，%s）。可以像沙箱中的任何文件一样发送。',
     'tool.browser.uploaded' => '文件 %s 已交给页面。之后的页面：',
