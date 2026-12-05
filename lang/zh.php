@@ -3352,4 +3352,7 @@ return [
     'tool.machine_run.describe_env' => '变量：%s',
     'tool.machine_run.describe_stdin' => '输入：%d 字节',
     'agent.grants.wide_machine' => '机器 %1$s（编号 %2$d）上的任何修改命令',
+    'commandpolicy.card.skipped' => '[…省略 %d 个字符…]',
+    'commandpolicy.windows.remote_path' => '其他机器上的路径（\\主机、//主机、\\?\\）：访问它会发送用户的凭据 — 这不是读取本机',
+    'agent.grants.holder_decides' => '这由资源持有者 %s 决定，而不是由任务的授权列表决定。无人值守的运行不会执行它。',
 ];

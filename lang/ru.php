@@ -3354,4 +3354,7 @@ return [
     'tool.machine_run.describe_env' => 'Переменные: %s',
     'tool.machine_run.describe_stdin' => 'На вход: %d байт',
     'agent.grants.wide_machine' => 'любые изменяющие команды на машине %1$s (номер %2$d)',
+    'commandpolicy.card.skipped' => '[…пропущено %d знаков…]',
+    'commandpolicy.windows.remote_path' => 'путь на другой машине (\\хост, //хост, \\?\\): обращение туда отправляет учётные данные пользователя — это не чтение этой машины',
+    'agent.grants.holder_decides' => 'Это решает %s — хозяин ресурса, а не список разрешений задания. Запуск без собеседника его не делает.',
 ];

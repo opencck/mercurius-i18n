@@ -3352,4 +3352,7 @@ return [
     'tool.machine_run.describe_env' => 'Variables: %s',
     'tool.machine_run.describe_stdin' => 'Input: %d bytes',
     'agent.grants.wide_machine' => 'any changing command on machine %1$s (number %2$d)',
+    'commandpolicy.card.skipped' => '[…%d characters left out…]',
+    'commandpolicy.windows.remote_path' => 'a path on another machine (\\host, //host, \\?\\): reaching it sends the user\'s credentials — not a read of this machine',
+    'agent.grants.holder_decides' => 'This is decided by %s, the holder of the resource, not by the list of grants of a job. A run nobody watches does not do it.',
 ];
