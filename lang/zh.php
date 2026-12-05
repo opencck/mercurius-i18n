@@ -3240,6 +3240,7 @@ return [
     'link.owner_card' => '%1$s 想把 %2$s 中的账号（id %3$s）关联到主人账号。如果不是你本人，或不是你愿意交给主人全部权限的人，请拒绝。',
     'link.owner_yes' => '关联',
     'link.owner_no' => '拒绝',
+    'link.card_approved' => '账号关联已确认。',
     'link.owner_declined' => '主人拒绝了账号关联。',
     'link.gone' => '关联请求已处理或已过期。',
     'link.unlink_usage' => '请指明通讯软件：/unlink <通讯软件>。已关联：%s。',

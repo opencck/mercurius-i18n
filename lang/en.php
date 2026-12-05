@@ -3240,6 +3240,7 @@ return [
     'link.owner_card' => '%1$s wants to link an account in %2$s (id %3$s) with the owner\'s account. If it is not you or someone you trust with all the rights of the owner, decline.',
     'link.owner_yes' => 'Link',
     'link.owner_no' => 'Decline',
+    'link.card_approved' => 'The link of the accounts is approved.',
     'link.owner_declined' => 'The owner declined the link of the accounts.',
     'link.gone' => 'The request to link is decided already or is too old.',
     'link.unlink_usage' => 'Name the messenger: /unlink <messenger>. Linked: %s.',
