@@ -945,7 +945,7 @@ return [
     'media.intake.no_sandbox' => '未读取：该参与者没有沙盒。',
     'media.intake.not_downloaded' => '未下载：%s。',
     'media.intake.not_extracted' => '没有文本：%s',
-    'media.intake.not_set' => '未设置 %1$s 模型，因此我无法获取内容。请告诉用户，并给出选项：所有者用 /set %2$s <模型> 设置模型（或由我通过设置工具在其批准后设置）；可选用 OpenRouter 或 OpenAI 目录中支持 %3$s 输入的模型（便宜的——例如 google/gemini-3.8-flash），或指定地址的自有模型（MEDIA_ENDPOINTS）。',
+    'media.intake.not_set' => '未设置 %1$s 模型，因此我无法获取内容。文件本身已保存在上面的路径：不需要这个模型也可以转发、发送或用工具处理它。只有当请求需要内容时，才告诉用户，并给出选项：所有者用 /set %2$s <模型> 设置模型（或由我通过设置工具在其批准后设置）；可选用 OpenRouter 或 OpenAI 目录中支持 %3$s 输入的模型（便宜的——例如 google/gemini-3.8-flash），或指定地址的自有模型（MEDIA_ENDPOINTS）。',
     'media.intake.not_utf8' => '不是 UTF-8 文本——不显示内容。',
     'media.intake.off' => '未处理：参与者已如此选择（media_prefs）。',
     'media.intake.on_request' => '按请求处理：media 工具，操作 %s。',

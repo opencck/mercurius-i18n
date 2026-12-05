@@ -944,7 +944,7 @@ return [
     'media.intake.no_sandbox' => 'Not read: the participant has no sandbox.',
     'media.intake.not_downloaded' => 'Not downloaded: %s.',
     'media.intake.not_extracted' => 'No text: %s',
-    'media.intake.not_set' => 'The %1$s model is not set, so the content is not available to me. Tell the user so and offer options: the owner sets a model with /set %2$s <model> (or I do with the settings tool, with their approval); a model with %3$s input from the OpenRouter or OpenAI catalog fits (a cheap one — for example google/gemini-3.8-flash), or an own model at an address (MEDIA_ENDPOINTS).',
+    'media.intake.not_set' => 'The %1$s model is not set, so the content is not available to me. The file itself is saved at the path above: it can be forwarded, sent or processed with tools without this model. Only if the request needs the content, tell the user so and offer options: the owner sets a model with /set %2$s <model> (or I do with the settings tool, with their approval); a model with %3$s input from the OpenRouter or OpenAI catalog fits (a cheap one — for example google/gemini-3.8-flash), or an own model at an address (MEDIA_ENDPOINTS).',
     'media.intake.not_utf8' => 'Not UTF-8 text — the content is not shown.',
     'media.intake.off' => 'Not processed: the participant chose so (media_prefs).',
     'media.intake.on_request' => 'Processed on request: the media tool, action %s.',
