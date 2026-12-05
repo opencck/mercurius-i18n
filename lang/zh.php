@@ -239,6 +239,8 @@ return [
     'agent.project_context.zakryt' => '已关闭',
     'agent.prompt_builder.administrator' => '管理员',
     'agent.prompt_builder.channel_ws' => '渠道：WebSocket API（不是即时通讯）：参与者通过自己的程序发消息；按钮和文件可用，群组和话题不可用。',
+    'agent.prompt_builder.channel_telegram' => '渠道：Telegram：机器人命令直接输入（/ls、/new）；按钮、文件、群组和话题可用。',
+    'agent.prompt_builder.channel_slack' => '渠道：Slack：以“/”开头的内容会被 Slack 自己拦截，因此机器人命令通过 /mercurius 输入：/mercurius ls、/mercurius new。在 Slack 频道中通过提及来呼叫机器人；按钮和文件可用，频道中的回答进入话题串。',
     'agent.prompt_builder.drugoy_agent_bez_imeni' => '另一个未命名的智能体',
     'agent.prompt_builder.instance_a2a' => '智能体网络（A2A）已开启。我供其他智能体使用的地址：%1$s；卡片：%1$s/.well-known/agent-card.json；入口：%2$s。其他 Mercurius 智能体如何连接我：1) 本服务器的所有者把入口 token 交给那个智能体的所有者：它就是本服务器 .env 文件中的 A2A_TOKEN（我不知道它，也绝不显示）；2) 对方所有者把该 token 作为机密保存（/secret），并运行 /peer add <名称> %1$s <机密名称>，然后 /peer open <名称>；3) 在这里，我的所有者会收到一张“有智能体在敲门”的卡片，上面有其密钥指纹，并由所有者选择它的权限（或者事先执行：/peer allow <名称> <指纹> user）。反过来（我去连接邻居）则是在我这边用 /peer add 填入对方的地址和 token。列表、我的密钥和连接：/peers；我用 peer_delegate 给邻居派任务。',
     'agent.prompt_builder.instance_no_a2a' => '本服务器的智能体网络（A2A）已关闭：需要在 .env 中设置 APP_URL、SECRETS_KEY 和 A2A_TOKEN（由服务器所有者设置）。',
@@ -381,6 +383,7 @@ return [
     'browser.browser_client.brauzer_otvetil_neponyatno_http' => '浏览器返回了无法理解的响应（HTTP %d）',
 
     // chat
+    'chat.slack_commands' => '在 Slack 中命令通过 /mercurius 输入：例如 /mercurius ls 或 /mercurius new。以“/”开头的消息会被 Slack 自己拦截。',
     'chat.greeting' => "你好！我是 Mercurius，你的个人智能体。\n\n/new — 开始新对话。\n/stop — 停止当前任务。\n/context — 对话上下文：个人、共享（所有者）或项目。\n/ls [1–3] — 上下文文件夹的目录树，含文件夹和文件大小。\n/link —— 关联你在不同通讯软件中的账号（/link <代码> —— 输入代码，/unlink <通讯软件> —— 解除关联）。\n\n所有者可用：/permissions — 按分组查看已保存的许可并撤销（/permissions server|job|project … — 筛选，/permissions allow job|project|server|tool … — 允许整个区域），/deny — 禁止项：列表，/deny <范围> <内容> — 禁止（优先于任何授权；项目所有者 —— 在自己的项目中），/deny remove <编号> — 解除，/stream give|take <代理> — 在群组或话题中将此地点的流交给或收回网络代理，/streams — 代理的流，/overview [#编号|名称] — 参与者概览：任务、权限、项目、授权、禁止项、密钥、邮箱、流，/usage — 支出，/runs [数量] [状态] — 最近的运行，/trace <编号> [步骤] — 运行详情或某一步的提示和回答，/delegation — 智能体如何拆分任务，/memory — 我记住了什么，/forget <编号> — 忘记一条事实，/dream (/consolidate) — 记忆睡眠，/aliases — 同义词，/probe — 记忆探针，/projects 和 /project <名称> — 项目以及本聊天的项目（/project export <项目> <密码> —— 将项目导出为文件，/project import <密码> 作为文件说明 —— 导入项目），/secret <名称> <值> — 保存或更新机密，/secret - <名称> — 删除，/secret <项目>: <名称> <值> <站点> — 项目密钥（项目所有者；/secret <项目>: — 列表，/secret <项目>: - <名称> — 删除），/servers — 服务器，/server - <名称> — 删除服务器，/audit — 命令日志，/skills — 技能，/mcp — MCP 服务器，/jobs — 作业，/hook — 作业 webhook，/doctor — 安装检查，/settings — 设置，/set — 修改一项设置，/restart — 重启，/peers — 智能体网络，/owner <编号> — 转让智能体的所有权，/roles 和 /role — 参与者的角色，/models — 模型角色、其历史和回滚（/models rollback <编号>），/prompt — 提示的备注及其评分（/prompt scores），/codex login — 连接 ChatGPT 订阅（模型 codex:…），/grok login — SuperGrok 订阅（模型 grok:…），/minimax login — MiniMax Coding Plan，/copilot login — GitHub Copilot，/kilo login — 无密钥使用 Kilo Code，/antigravity — 把 Google Antigravity 套餐作为模型提供方（模型 antigravity:…；登录——/antigravity login），/kimi — Kimi Code 订阅：状态与额度（模型 kimi:…；密钥——KIMI_CODE_API_KEY），/effort — 此上下文中各角色的思考强度（/effort <角色> <级别>，/effort <角色> reset），/export <密码> — 智能体归档，/import <密码> 并附上归档文件 — 用归档替换当前智能体。",
     'chat.memory_private' => '我只在私聊中显示记忆。',
     'chat.new_conversation' => '已开始新对话。我不再考虑之前的对话。',
