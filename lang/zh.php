@@ -1302,6 +1302,7 @@ return [
     'settings.about.a2a_model_files_max' => '提供给邻居的模型调用文件的最大大小（字节）：0 — 不限，空 — 2 GB',
     'settings.about.place_feed_days' => '地点消息流（供网络代理读取）保留的天数：0 — 永久',
     'settings.about.home_channel' => '主渠道——未指定聊天时我联系参与者所用的即时通讯（任务结果发到私聊、发到其收件箱的消息、记忆通知）：telegram 或 ws；为空——已连接时为 Telegram',
+    'settings.about.slack_reply_in_thread' => 'Slack 频道中的回答发到该消息的话题串（1）或频道本身（0）；一个话题串是一段对话；/restart 后生效',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => '邻居（由我连接到它们）：',
     'peer.peer_network.task_ended' => '任务 #%d 已结束（%s）。',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => '邻居的名片中没有 ECDSA P-256 密钥——它不是 Mercurius，或是旧版本。',

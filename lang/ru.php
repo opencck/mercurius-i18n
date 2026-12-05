@@ -1302,6 +1302,7 @@ return [
     'settings.about.a2a_model_files_max' => 'наибольший файл вызова отданных соседям моделей, байт: 0 — без предела, пусто — 2 ГБ',
     'settings.about.place_feed_days' => 'сколько дней хранится лента мест (её читают агенты сети): 0 — бессрочно',
     'settings.about.home_channel' => 'домашний канал — мессенджер, куда я пишу участнику без указанного чата (итоги заданий в личку, сообщения в его ящик, уведомления о памяти): telegram или ws; пусто — Telegram, если подключён',
+    'settings.about.slack_reply_in_thread' => 'ответ в канале Slack — в тред сообщения (1) или в сам канал (0); тред — одна беседа; после /restart',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => 'Соседи (я подключаюсь к ним):',
     'peer.peer_network.task_ended' => 'Задача #%d уже закончилась (%s).',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => 'В карточке соседа нет ключа ECDSA P-256 — это не Меркурий или старая версия.',

@@ -1301,6 +1301,7 @@ return [
     'settings.about.a2a_model_files_max' => 'the largest file of a call to the models given to neighbours, bytes: 0 — no limit, empty — 2 GB',
     'settings.about.place_feed_days' => 'how many days the feed of places (read by agents of the network) is kept: 0 — for ever',
     'settings.about.home_channel' => 'the home channel — the messenger I write a participant in when no chat is given (job reports to the private chat, messages to their inbox, notices about memory): telegram or ws; empty — Telegram when it is connected',
+    'settings.about.slack_reply_in_thread' => 'an answer in a channel of Slack goes into the thread of the message (1) or into the channel itself (0); a thread is one conversation; after /restart',
     'peer.peer_network.sosedi_ya_podklyuchayus_k_nim' => 'Neighbors (I connect to them):',
     'peer.peer_network.task_ended' => 'Task #%d has ended already (%s).',
     'peer.peer_network.v_kartochke_soseda_net_klyucha' => 'The neighbor\'s card has no ECDSA P-256 key — it is not Mercurius or it is an old version.',
