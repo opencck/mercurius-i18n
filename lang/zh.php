@@ -2908,6 +2908,8 @@ return [
     'tool.send_message.sent' => '已发送到 %s 的私聊。',
     'tool.send_message.sent_place' => '已发送到“%s”。人们的回复会作为那个聊天的消息到来，不会回到这里。',
     'tool.send_message.sent_waiting' => '已发送到 %s 的私聊。回答会作为单独的消息发到这里；本次运行中不要等待它。',
+    'tool.send_message.messenger' => '给某人发私信所用的即时通讯（telegram、slack、ws）；不填则用其最近使用的',
+    'tool.send_message.no_account_in' => '%s 在 %s 中没有账号。',
     'tool.send_message.to' => '参与者的名称、#id 或 owner；或已批准群组的名称、带话题的项目名称',
     'tool.send_message.to_agent' => '消息已交给智能体 «%s»，作为任务 #%d（文件：%d）。回答会作为单独的消息发到这里。',
     'tool.send_message.too_much' => '一条消息中的文件超过 %d 字节。',

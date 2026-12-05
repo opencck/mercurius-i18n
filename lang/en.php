@@ -2908,6 +2908,8 @@ return [
     'tool.send_message.sent' => 'Sent to the private chat of %s.',
     'tool.send_message.sent_place' => 'Sent to "%s". What people answer comes as the messages of that chat, not here.',
     'tool.send_message.sent_waiting' => 'Sent to the private chat of %s. The answer will come here as a separate message; do not wait for it in this run.',
+    'tool.send_message.messenger' => 'The messenger for a private message to a person (telegram, slack, ws); without it — the one they wrote from last',
+    'tool.send_message.no_account_in' => '%s has no account in %s.',
     'tool.send_message.to' => 'The participant\'s name, #id or owner; or the name of an approved group or of a project with a topic',
     'tool.send_message.to_agent' => 'The message is given to the agent «%s» as task #%d (files: %d). The answer will come here as a separate message.',
     'tool.send_message.too_much' => 'More than %d bytes of files in one message.',
