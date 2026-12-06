@@ -1426,6 +1426,7 @@ return [
     'sandbox.forwards.bad' => 'Неверный проброс: имя, адрес или дверь.',
     'sandbox.forwards.too_many' => 'Слишком много пробросов (не больше %d на участника).',
     'sandbox.forwards.taken' => 'Проброс с таким именем уже открыт.',
+    'sandbox.forwards.failed' => 'Проброс не открылся: %s',
     'sandbox.users.ne_udalos_podgotovit_polzovatelya_pesoch' => 'Не удалось подготовить пользователя песочницы (%s).',
     'sandbox.workspace.nedopustimyy_put' => 'Недопустимый путь.',
     'sandbox.workspace.put_vne_rabochego_kataloga_uchastnika' => 'Путь %s — вне рабочего каталога участника.',

@@ -1424,6 +1424,7 @@ return [
     'sandbox.forwards.bad' => '转发无效：名称、地址或入口有误。',
     'sandbox.forwards.too_many' => '转发过多（每个参与者最多 %d 个）。',
     'sandbox.forwards.taken' => '同名转发已打开。',
+    'sandbox.forwards.failed' => '转发未能打开：%s',
     'sandbox.users.ne_udalos_podgotovit_polzovatelya_pesoch' => '无法准备沙箱用户（%s）。',
     'sandbox.workspace.nedopustimyy_put' => '无效的路径。',
     'sandbox.workspace.put_vne_rabochego_kataloga_uchastnika' => '路径 %s 在参与者的工作目录之外。',

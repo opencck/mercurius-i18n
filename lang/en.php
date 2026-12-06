@@ -1424,6 +1424,7 @@ return [
     'sandbox.forwards.bad' => 'A bad forward: its name, address or door.',
     'sandbox.forwards.too_many' => 'Too many forwards (at most %d per participant).',
     'sandbox.forwards.taken' => 'A forward with this name is already open.',
+    'sandbox.forwards.failed' => 'The forward did not open: %s',
     'sandbox.users.ne_udalos_podgotovit_polzovatelya_pesoch' => 'Could not prepare the sandbox user (%s).',
     'sandbox.workspace.nedopustimyy_put' => 'Invalid path.',
     'sandbox.workspace.put_vne_rabochego_kataloga_uchastnika' => 'The path %s is outside the participant\'s working directory.',
