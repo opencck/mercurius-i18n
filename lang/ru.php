@@ -3309,6 +3309,7 @@ return [
     'machine.status.revoked' => 'отключена',
     'machine.online' => 'на связи',
     'machine.desktop' => 'клиент для рабочего стола',
+    'machine.web' => 'веб-приложение',
     'machine.offline' => 'не на связи',
     'machine.usage' => '/machine — список; /machine - <номер> — отключить навсегда; /machine name <номер> <имя> — переименовать (латиница, цифры, . _ -).',
     'machine.none' => 'Подключённых машин нет. Попросите меня: «подключи мой компьютер».',

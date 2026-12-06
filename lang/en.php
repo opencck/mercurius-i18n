@@ -3307,6 +3307,7 @@ return [
     'machine.status.revoked' => 'disconnected',
     'machine.online' => 'on the line',
     'machine.desktop' => 'desktop client',
+    'machine.web' => 'web app',
     'machine.offline' => 'not on the line',
     'machine.usage' => '/machine — the list; /machine - <number> — disconnect for good; /machine name <number> <name> — rename (latin letters, digits, . _ -).',
     'machine.none' => 'No machines are connected. Ask me: "connect my computer".',

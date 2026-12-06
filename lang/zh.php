@@ -3307,6 +3307,7 @@ return [
     'machine.status.revoked' => '已断开',
     'machine.online' => '在线',
     'machine.desktop' => '桌面客户端',
+    'machine.web' => '网页应用',
     'machine.offline' => '离线',
     'machine.usage' => '/machine — 列表；/machine - <编号> — 永久断开；/machine name <编号> <名称> — 重命名（拉丁字母、数字、. _ -）。',
     'machine.none' => '没有已连接的机器。可以对我说：“连接我的电脑”。',
