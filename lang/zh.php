@@ -29,7 +29,7 @@ return [
     'agent.agent_loop.ne_vypolneno_zapusk_ostanovlen_potomu' => '未执行：由于操作不断重复，本次运行已停止。',
     'agent.agent_loop.net_prava_prosit_podtverzhdenie' => '该操作需要所有者批准，而参与者无权请求批准（may_request_approval）：没有向所有者发送卡片，操作未执行。不要重复调用——请告诉参与者，所有者可以授予此权限（set_participant_policy，may_request_approval: true）。',
     'agent.agent_loop.ostanovleno' => '已停止。',
-    'agent.agent_loop.ostanovleno_hodov_tokenov_vremya_s' => "\n\n已停止：%s。轮次：%d，token：%d，用时：%d 秒。",
+    'agent.agent_loop.ostanovleno_hodov_tokenov_vremya_s' => "\n\n已停止：%s。轮次：%d（上限 %d），token：%d（上限 %d），用时：%d 秒（上限 %d 秒）。",
     'agent.agent_loop.ostanovleno_vladeltsem' => '已被所有者停止。',
     'agent.agent_loop.otkazano_vladeltsem' => '已被所有者拒绝',
     'agent.agent_loop.same_result' => '结果与调用 %s 的结果逐字相同——见上文，请据此回答。调用已执行，这不是故障也不是缓存：输出没有变化，再次调用结果相同——不要重复调用。如果你期待变化，说明该操作没有产生变化：请检查它的参数。',

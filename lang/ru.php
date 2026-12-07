@@ -29,7 +29,7 @@ return [
     'agent.agent_loop.ne_vypolneno_zapusk_ostanovlen_potomu' => 'Не выполнено: запуск остановлен, потому что действия повторялись.',
     'agent.agent_loop.net_prava_prosit_podtverzhdenie' => 'Действие требует подтверждения владельца, а у собеседника нет права просить его (may_request_approval): карточка владельцу не отправлена, действие не выполнено. Не повторяй вызов — скажи собеседнику, что это право выдаёт владелец (set_participant_policy с may_request_approval: true).',
     'agent.agent_loop.ostanovleno' => 'Остановлено.',
-    'agent.agent_loop.ostanovleno_hodov_tokenov_vremya_s' => "\n\nОстановлено: %s. Ходов: %d, токенов: %d, время: %d с.",
+    'agent.agent_loop.ostanovleno_hodov_tokenov_vremya_s' => "\n\nОстановлено: %s. Ходов: %d (лимит %d), токенов: %d (лимит %d), время: %d с (лимит %d с).",
     'agent.agent_loop.ostanovleno_vladeltsem' => 'Остановлено владельцем.',
     'agent.agent_loop.otkazano_vladeltsem' => 'Отказано владельцем',
     'agent.agent_loop.same_result' => 'Результат дословно совпал с результатом вызова %s — он выше, отвечай по нему. Вызов выполнен, это не сбой и не кеш: вывод не изменился, и повторный вызов даст то же самое — не повторяй его. Если ты ждал изменений, значит действие их не произвело: проверь его аргументы.',

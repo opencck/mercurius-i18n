@@ -28,7 +28,7 @@ return [
     'agent.agent_loop.ne_vypolneno_zapusk_ostanovlen_potomu' => 'Not performed: the run was stopped because actions kept repeating.',
     'agent.agent_loop.net_prava_prosit_podtverzhdenie' => 'The action needs the owner\'s approval, and the participant has no right to ask for it (may_request_approval): no card went to the owner, the action is not performed. Do not repeat the call — tell the participant that the owner gives this right (set_participant_policy with may_request_approval: true).',
     'agent.agent_loop.ostanovleno' => 'Stopped.',
-    'agent.agent_loop.ostanovleno_hodov_tokenov_vremya_s' => "\n\nStopped: %s. Turns: %d, tokens: %d, time: %d s.",
+    'agent.agent_loop.ostanovleno_hodov_tokenov_vremya_s' => "\n\nStopped: %s. Turns: %d (limit %d), tokens: %d (limit %d), time: %d s (limit %d s).",
     'agent.agent_loop.ostanovleno_vladeltsem' => 'Stopped by the owner.',
     'agent.agent_loop.otkazano_vladeltsem' => 'Denied by the owner',
     'agent.agent_loop.same_result' => 'The result is word for word the result of call %s — it is above, answer by it. The call was made, this is neither a failure nor a cache: the output did not change, and calling again gives the same — do not repeat it. If you expected a change, the action made none: check its arguments.',
