@@ -2994,6 +2994,8 @@ return [
     'tool.skill_view.file_path' => '技能内某个文件的路径，例如 references/format.md',
     'tool.skill_view.file_path_about' => ' 技能可以带有文件（references/、scripts/ 等）：其列表在技能文本末尾，内容用 skill_view 加 file_path 读取。',
     'tool.skill_view.files_list' => "\n\n技能的文件（用 skill_view 和 file_path 读取）：\n%s",
+    'tool.skill_view.change_here' => "\n\n技能文件在你当前上下文的文件夹中：%s。修改一行——用 write_file，path=%s 并给出 old/new；整体替换——用 skill_save。",
+    'tool.skill_view.change_elsewhere' => "\n\n该技能不在你当前上下文的文件夹中：只能通过 skill_save 修改。",
     'tool.skill_view.in_project' => '此聊天没有技能 "%s"，但项目 "%s" 有。请再次调用 skill_view 并带上 project: "%s"。',
     'tool.skill_view.no_file' => '技能 "%s" 没有文件 %s。',
     'tool.skill_view.zagruzhaet_tekst_skilla_iz_kataloga' => '按名称从目录加载技能文本（列表在系统提示中）。',

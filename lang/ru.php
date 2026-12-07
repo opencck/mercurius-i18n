@@ -2996,6 +2996,8 @@ return [
     'tool.skill_view.file_path' => 'путь файла внутри скилла, например references/format.md',
     'tool.skill_view.file_path_about' => ' У скилла бывают файлы (references/, scripts/ и др.): их список — в конце текста скилла, содержимое — skill_view с file_path.',
     'tool.skill_view.files_list' => "\n\nФайлы скилла (читай через skill_view с file_path):\n%s",
+    'tool.skill_view.change_here' => "\n\nФайл скилла в папке твоего контекста: %s. Поправить строку — write_file с path=%s и парой old/new; заменить целиком — skill_save.",
+    'tool.skill_view.change_elsewhere' => "\n\nСкилл лежит вне папки твоего контекста: поправить его можно только через skill_save.",
     'tool.skill_view.in_project' => 'В этом чате скилла «%s» нет, но он есть в проекте «%s». Вызови skill_view ещё раз с project: «%s».',
     'tool.skill_view.no_file' => 'В скилле «%s» нет файла %s.',
     'tool.skill_view.zagruzhaet_tekst_skilla_iz_kataloga' => 'Загружает текст скилла из каталога по имени (список — в системном промпте).',

@@ -2994,6 +2994,8 @@ return [
     'tool.skill_view.file_path' => 'a path of a file inside the skill, for example references/format.md',
     'tool.skill_view.file_path_about' => ' A skill may have files (references/, scripts/ and others): their list is at the end of the skill text, the content — skill_view with file_path.',
     'tool.skill_view.files_list' => "\n\nFiles of the skill (read them with skill_view and file_path):\n%s",
+    'tool.skill_view.change_here' => "\n\nThe file of the skill in the folder of your context: %s. To change a line — write_file with path=%s and old/new; to replace it whole — skill_save.",
+    'tool.skill_view.change_elsewhere' => "\n\nThe skill lies outside the folder of your context: change it only through skill_save.",
     'tool.skill_view.in_project' => 'This chat has no skill "%s", but the project "%s" has it. Call skill_view again with project: "%s".',
     'tool.skill_view.no_file' => 'The skill "%s" has no file %s.',
     'tool.skill_view.zagruzhaet_tekst_skilla_iz_kataloga' => 'Loads the skill text from the catalog by name (the list is in the system prompt).',
