@@ -2494,7 +2494,7 @@ return [
     'tool.video_edit.clip_volume' => 'the volume of the clips\' sound: 1 — as is, 0 — none (the audio tracks stay)',
     'tool.video_edit.audio' => 'music and voice-over tracks (up to 8): file — a path; volume 0–4; at — from which second of the result; start/end — a piece of the file; loop — repeat the file to the end of the result (no end); fade_in/fade_out — seconds',
     'tool.video_edit.texts' => 'texts (up to 50): text up to 500 characters, start/end in seconds of the result, position, size 8–300 (64), color and border_color — a name (white, black, yellow…) or #RRGGBB, border 0–20, box — a backing',
-    'tool.video_edit.subtitles' => 'subtitles: file — a path to SRT or ASS in the sandbox, or cues {start, end, text} in the time of the result; size (48), color, position (bottom, top, center)',
+    'tool.video_edit.subtitles' => 'subtitles: file — a path to SRT or ASS in the sandbox, or cues {start, end, text} in the time of the result; size (48), color, position (bottom, top, center). Cues and SRT also take font (a family, DejaVu Sans by default), bold, border (outline 0–20, 2), border_color, shadow (0–10); an ASS file keeps its own styles. fonts — paths to TTF/OTF files in the sandbox for the font of the cues or of the ASS file',
     'tool.video_edit.crf' => 'quality: 14 — better and bigger, 40 — worse and smaller; 20 by default',
     'tool.video_edit.output' => 'where to put the result in the sandbox, .mp4; video/edit-<time>.mp4 by default',
     'tool.video_edit.no_streams' => 'The sandbox does not stream files: editing is not available.',

@@ -2496,7 +2496,7 @@ return [
     'tool.video_edit.clip_volume' => 'громкость звука роликов: 1 — как есть, 0 — убрать (останутся дорожки audio)',
     'tool.video_edit.audio' => 'дорожки музыки и озвучки (до 8): file — путь; volume 0–4; at — с какой секунды итога; start/end — отрезок файла; loop — повторять файл до конца итога (без end); fade_in/fade_out — секунды',
     'tool.video_edit.texts' => 'надписи (до 50): text до 500 знаков, start/end в секундах итога, position, size 8–300 (64), color и border_color — имя (white, black, yellow…) или #RRGGBB, border 0–20, box — подложка',
-    'tool.video_edit.subtitles' => 'субтитры: file — путь к SRT или ASS в песочнице, или cues — реплики {start, end, text} по времени итога; size (48), color, position (bottom, top, center)',
+    'tool.video_edit.subtitles' => 'субтитры: file — путь к SRT или ASS в песочнице, или cues — реплики {start, end, text} по времени итога; size (48), color, position (bottom, top, center). У реплик и SRT ещё font (семейство, по умолчанию DejaVu Sans), bold, border (обводка 0–20, 2), border_color, shadow (0–10); файл ASS рисуется своими стилями. fonts — пути к файлам TTF/OTF в песочнице для шрифта реплик или файла ASS',
     'tool.video_edit.crf' => 'качество: 14 — лучше и больше, 40 — хуже и меньше; по умолчанию 20',
     'tool.video_edit.output' => 'куда положить итог в песочнице, .mp4; по умолчанию video/edit-<время>.mp4',
     'tool.video_edit.no_streams' => 'Песочница не передаёт файлы потоком: монтаж недоступен.',

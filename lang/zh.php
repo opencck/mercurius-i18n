@@ -2494,7 +2494,7 @@ return [
     'tool.video_edit.clip_volume' => '片段声音的音量：1——原样，0——去掉（保留 audio 音轨）',
     'tool.video_edit.audio' => '音乐和配音音轨（最多 8 条）：file——路径；volume 0–4；at——从结果的第几秒开始；start/end——文件中的区间；loop——循环整个文件直到结果结束（不能与 end 同用）；fade_in/fade_out——秒',
     'tool.video_edit.texts' => '文字（最多 50 条）：text 最多 500 字，start/end 为结果中的秒数，position，size 8–300（64），color 和 border_color——名称（white、black、yellow…）或 #RRGGBB，border 0–20，box——底框',
-    'tool.video_edit.subtitles' => '字幕：file——沙箱中 SRT 或 ASS 的路径，或 cues——按结果时间的台词 {start, end, text}；size（48），color，position（bottom、top、center）',
+    'tool.video_edit.subtitles' => '字幕：file——沙箱中 SRT 或 ASS 的路径，或 cues——按结果时间的台词 {start, end, text}；size（48），color，position（bottom、top、center）。台词和 SRT 还可设 font（字体族，默认 DejaVu Sans）、bold、border（描边 0–20，默认 2）、border_color、shadow（0–10）；ASS 文件使用其自身样式。fonts——沙箱中 TTF/OTF 字体文件的路径，供台词或 ASS 文件使用',
     'tool.video_edit.crf' => '质量：14——更好更大，40——更差更小；默认 20',
     'tool.video_edit.output' => '结果在沙箱中的位置，.mp4；默认 video/edit-<时间>.mp4',
     'tool.video_edit.no_streams' => '沙箱不支持流式传输文件：无法剪辑。',
