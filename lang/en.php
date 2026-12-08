@@ -969,6 +969,7 @@ return [
     'media.model.video' => 'video',
     'media.model.vision' => 'vision',
     'media.models.empty' => 'an empty answer',
+    'media.models.cut' => 'the answer did not fit in %d tokens: the model spent them on reasoning',
     'media.mcp.paused' => 'The model %s is off the choice until %s: its server said the quota is used up.',
     'media.mcp.too_large' => 'The file is larger than %d MB: it does not go to a model of an MCP.',
     'media.mcp.no_operation' => 'The server started the work but named no number of it: the result cannot be read.',
@@ -2993,9 +2994,16 @@ return [
     'tool.skill_view.exported' => 'The skill «%s» is packed: %s. To hand the file over — send_file.',
     'tool.skill_view.file_path' => 'a path of a file inside the skill, for example references/format.md',
     'tool.skill_view.file_path_about' => ' A skill may have files (references/, scripts/ and others): their list is at the end of the skill text, the content — skill_view with file_path.',
-    'tool.skill_view.files_list' => "\n\nFiles of the skill (read them with skill_view and file_path):\n%s",
-    'tool.skill_view.change_here' => "\n\nThe file of the skill in the folder of your context: %s. To change a line — write_file with path=%s and old/new; to replace it whole — skill_save.",
-    'tool.skill_view.change_elsewhere' => "\n\nThe skill lies outside the folder of your context: change it only through skill_save.",
+    'tool.skill_view.files_list' => "
+
+[A service note, not a part of the skill — do not copy it into the file. Files of the skill (read them with skill_view and file_path):
+%s]",
+    'tool.skill_view.change_here' => "
+
+[A service note, not a part of the skill — do not copy it into the file. The file of the skill in the folder of your context: %s. To change a line — write_file with path=%s and old/new; to replace it whole — skill_save.]",
+    'tool.skill_view.change_elsewhere' => "
+
+[A service note, not a part of the skill — do not copy it into the file. The skill lies outside the folder of your context: change it only through skill_save.]",
     'tool.skill_view.in_project' => 'This chat has no skill "%s", but the project "%s" has it. Call skill_view again with project: "%s".',
     'tool.skill_view.no_file' => 'The skill "%s" has no file %s.',
     'tool.skill_view.zagruzhaet_tekst_skilla_iz_kataloga' => 'Loads the skill text from the catalog by name (the list is in the system prompt).',
@@ -3072,6 +3080,7 @@ return [
     'tool.tool_describe.names' => 'Exact tool names, as tool_search returned them.',
     'tool.tool_describe.not_found' => 'Tools in not_found are not available now. Run tool_search again.',
     'tool.tool_executor.instrument_ne_ulozhilsya_v_s' => 'Tool %s did not finish in %d s.',
+    'tool.tool_executor.timeout_above_limit' => ' That is the limit of one call in this run: timeout=%d from the arguments is above it and does not count. Split the work into parts that fit in %d s.',
     'tool.tool_executor.instrument_zavershilsya_s_oshibkoy' => 'Tool %s failed (%s).',
     'tool.tool_executor.obrezano_pokazano_iz_simvolov' => "\n… [truncated: showing %d of %d characters]",
     'tool.tool_executor.polnyy_rezultat_simvolov_sohranen_chitay' => "\n…\n[Full result (%d characters) saved: %s. Read it with read_file.]",

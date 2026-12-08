@@ -970,6 +970,7 @@ return [
     'media.model.video' => '视频',
     'media.model.vision' => '视觉',
     'media.models.empty' => '空答复',
+    'media.models.cut' => '答复没能放进 %d 个 token：模型把它们用在了思考上',
     'media.mcp.paused' => '模型 %s 在 %s 之前已从选择中移除：其服务器报告配额已用尽。',
     'media.mcp.too_large' => '文件大于 %d MB：无法传给 MCP 的模型。',
     'media.mcp.no_operation' => '服务器已开始工作，但没有给出其编号：无法读取结果。',
@@ -2993,9 +2994,14 @@ return [
     'tool.skill_view.exported' => '技能「%s」已打包：%s。交付文件 —— send_file。',
     'tool.skill_view.file_path' => '技能内某个文件的路径，例如 references/format.md',
     'tool.skill_view.file_path_about' => ' 技能可以带有文件（references/、scripts/ 等）：其列表在技能文本末尾，内容用 skill_view 加 file_path 读取。',
-    'tool.skill_view.files_list' => "\n\n技能的文件（用 skill_view 和 file_path 读取）：\n%s",
-    'tool.skill_view.change_here' => "\n\n技能文件在你当前上下文的文件夹中：%s。修改一行——用 write_file，path=%s 并给出 old/new；整体替换——用 skill_save。",
-    'tool.skill_view.change_elsewhere' => "\n\n该技能不在你当前上下文的文件夹中：只能通过 skill_save 修改。",
+    'tool.skill_view.files_list' => "
+
+[服务说明，不是技能的一部分——不要把它写进文件。技能的文件（用 skill_view 和 file_path 读取）：
+%s]",
+    'tool.skill_view.change_here' => "
+
+[服务说明，不是技能的一部分——不要把它写进文件。技能文件在你当前上下文的文件夹中：%s。修改一行——用 write_file，path=%s 并给出 old/new；整体替换——用 skill_save。]",
+    'tool.skill_view.change_elsewhere' => "\n\n[服务说明，不是技能的一部分——不要把它写进文件。该技能不在你当前上下文的文件夹中：只能通过 skill_save 修改。]",
     'tool.skill_view.in_project' => '此聊天没有技能 "%s"，但项目 "%s" 有。请再次调用 skill_view 并带上 project: "%s"。',
     'tool.skill_view.no_file' => '技能 "%s" 没有文件 %s。',
     'tool.skill_view.zagruzhaet_tekst_skilla_iz_kataloga' => '按名称从目录加载技能文本（列表在系统提示中）。',
@@ -3072,6 +3078,7 @@ return [
     'tool.tool_describe.names' => '准确的工具名称，与 tool_search 返回的一致。',
     'tool.tool_describe.not_found' => 'not_found 中的工具目前不可用。请重新运行 tool_search。',
     'tool.tool_executor.instrument_ne_ulozhilsya_v_s' => '工具 %s 未在 %d 秒内完成。',
+    'tool.tool_executor.timeout_above_limit' => ' 这是本次运行中单次调用的上限：参数中的 timeout=%d 超过了它，不起作用。请把工作拆成能在 %d 秒内完成的部分。',
     'tool.tool_executor.instrument_zavershilsya_s_oshibkoy' => '工具 %s 失败（%s）。',
     'tool.tool_executor.obrezano_pokazano_iz_simvolov' => "\n… [已截断：显示 %d / %d 个字符]",
     'tool.tool_executor.polnyy_rezultat_simvolov_sohranen_chitay' => "\n…\n[完整结果（%d 个字符）已保存：%s。请用 read_file 读取。]",

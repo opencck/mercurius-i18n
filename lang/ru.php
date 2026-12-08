@@ -970,6 +970,7 @@ return [
     'media.model.video' => 'видео',
     'media.model.vision' => 'зрения',
     'media.models.empty' => 'пустой ответ',
+    'media.models.cut' => 'ответ не поместился в %d токенов: модель потратила их на размышление',
     'media.mcp.paused' => 'Модель %s снята с выбора до %s: её сервер сообщил, что квота исчерпана.',
     'media.mcp.too_large' => 'Файл больше %d МБ — модели MCP его не передать.',
     'media.mcp.no_operation' => 'Сервер начал работу, но не назвал её номер — результат не прочитать.',
@@ -2995,9 +2996,16 @@ return [
     'tool.skill_view.exported' => 'Скилл «%s» упакован: %s. Отдать файл — send_file.',
     'tool.skill_view.file_path' => 'путь файла внутри скилла, например references/format.md',
     'tool.skill_view.file_path_about' => ' У скилла бывают файлы (references/, scripts/ и др.): их список — в конце текста скилла, содержимое — skill_view с file_path.',
-    'tool.skill_view.files_list' => "\n\nФайлы скилла (читай через skill_view с file_path):\n%s",
-    'tool.skill_view.change_here' => "\n\nФайл скилла в папке твоего контекста: %s. Поправить строку — write_file с path=%s и парой old/new; заменить целиком — skill_save.",
-    'tool.skill_view.change_elsewhere' => "\n\nСкилл лежит вне папки твоего контекста: поправить его можно только через skill_save.",
+    'tool.skill_view.files_list' => "
+
+[Служебная заметка, не часть скилла — не переноси её в файл. Файлы скилла (читай через skill_view с file_path):
+%s]",
+    'tool.skill_view.change_here' => "
+
+[Служебная заметка, не часть скилла — не переноси её в файл. Файл скилла в папке твоего контекста: %s. Поправить строку — write_file с path=%s и парой old/new; заменить целиком — skill_save.]",
+    'tool.skill_view.change_elsewhere' => "
+
+[Служебная заметка, не часть скилла — не переноси её в файл. Скилл лежит вне папки твоего контекста: поправить его можно только через skill_save.]",
     'tool.skill_view.in_project' => 'В этом чате скилла «%s» нет, но он есть в проекте «%s». Вызови skill_view ещё раз с project: «%s».',
     'tool.skill_view.no_file' => 'В скилле «%s» нет файла %s.',
     'tool.skill_view.zagruzhaet_tekst_skilla_iz_kataloga' => 'Загружает текст скилла из каталога по имени (список — в системном промпте).',
@@ -3074,6 +3082,7 @@ return [
     'tool.tool_describe.names' => 'Точные имена инструментов, как их вернул tool_search.',
     'tool.tool_describe.not_found' => 'Инструментов из not_found сейчас нет. Повтори tool_search.',
     'tool.tool_executor.instrument_ne_ulozhilsya_v_s' => 'Инструмент %s не уложился в %d с.',
+    'tool.tool_executor.timeout_above_limit' => ' Это предел одного вызова в этом запуске: timeout=%d из аргументов выше него и не действует. Раздели работу на части, которые укладываются в %d с.',
     'tool.tool_executor.instrument_zavershilsya_s_oshibkoy' => 'Инструмент %s завершился с ошибкой (%s).',
     'tool.tool_executor.obrezano_pokazano_iz_simvolov' => "\n… [обрезано: показано %d из %d символов]",
     'tool.tool_executor.polnyy_rezultat_simvolov_sohranen_chitay' => "\n…\n[Полный результат (%d символов) сохранён: %s. Читай его через read_file.]",
