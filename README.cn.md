@@ -4,7 +4,7 @@
 
 # mercurius-i18n
 
-[Mercurius](https://github.com/opencck/mercurius) 智能体的文本，提供俄语（默认）、英语和中文三种语言，位于一个小巧的 `Translator` 接口之后。智能体自己写出的所有内容——命令回复、审批卡片、运行状态、工具描述和结果、系统提示词——都放在这里，因此智能体的语言只是一项设置。
+[Mercurius](https://github.com/opencck/mercurius) 智能体的文本，提供俄语（默认）、英语和中文三种语言，位于一个小巧的 `Translator` 接口之后。智能体自己写出的所有内容——命令回复、批准卡片、运行状态、工具描述和结果、系统提示词——都放在这里，因此智能体的语言只是一项设置。
 
 ## 安装
 
