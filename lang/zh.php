@@ -2520,6 +2520,7 @@ return [
     'tool.improvement_propose.setting' => '没有这样的设置，或它是机密：机密只能由所有者设置。',
     'tool.improvement_propose.text' => 'prompt — 备注的完整新文本；setting — 值；idea — 要做什么',
     'tool.job_create.beseda_ne_naydena' => '未找到对话。',
+    'tool.job_create.personal_not_given' => '你没有个人任务的权限：请指明要在其中设置任务的项目（project）——你可以为自己的项目设置任务。',
     'tool.job_create.besede_itog_pridet_v_etot' => '对话中，结果会发送到此聊天。schedule：once:<ISO 8601 时间> — 一次；every:<分钟数，最小 5> — 重复； ',
     'tool.job_create.daily_chch_mm_kazhdyy_den' => 'daily:<HH:MM> — 每天，按所有者的时区；weekly:<mon,wed,fri | weekdays | weekends>@<HH:MM> — 在指定的星期几；event — 按事件：由所有者连接的 webhook 触发 ',
     'tool.job_create.eto_vremya_uzhe_proshlo' => '该时间已经过去。',

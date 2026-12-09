@@ -2520,6 +2520,7 @@ return [
     'tool.improvement_propose.setting' => 'No such setting, or it is a secret: secrets are set by the owner only.',
     'tool.improvement_propose.text' => 'prompt — the full new text of the notes; setting — the value; idea — what to do',
     'tool.job_create.beseda_ne_naydena' => 'Conversation not found.',
+    'tool.job_create.personal_not_given' => 'Personal jobs are not given to you: name the project to set the job in (project) — you may set jobs of your projects.',
     'tool.job_create.besede_itog_pridet_v_etot' => 'conversation, and the result arrives in this chat. schedule: once:<ISO 8601 time> — once; every:<minutes, from 5> — repeatedly; ',
     'tool.job_create.daily_chch_mm_kazhdyy_den' => 'daily:<HH:MM> — every day in the owner\'s time zone; weekly:<mon,wed,fri | weekdays | weekends>@<HH:MM> — on given weekdays; event — on an event: triggered by a webhook that the owner connects ',
     'tool.job_create.eto_vremya_uzhe_proshlo' => 'That time has already passed.',

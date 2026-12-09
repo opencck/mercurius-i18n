@@ -2522,6 +2522,7 @@ return [
     'tool.improvement_propose.setting' => 'Такой настройки нет или она секретная — секреты задаёт только владелец агента.',
     'tool.improvement_propose.text' => 'prompt — полный новый текст заметок; setting — значение; idea — что сделать',
     'tool.job_create.beseda_ne_naydena' => 'Беседа не найдена.',
+    'tool.job_create.personal_not_given' => 'Личные задания тебе не выданы: назови проект, в котором поставить задание (project), — у тебя есть право ставить задания своих проектов.',
     'tool.job_create.besede_itog_pridet_v_etot' => 'беседе, итог придёт в этот чат. schedule: once:<время ISO 8601> — однажды; every:<минут, от 5> — периодически; ',
     'tool.job_create.daily_chch_mm_kazhdyy_den' => 'daily:<ЧЧ:ММ> — каждый день по часовому поясу владельца агента; weekly:<mon,wed,fri | weekdays | weekends>@<ЧЧ:ММ> — по дням недели; event — по событию: запускается webhook, который владелец агента подключает ',
     'tool.job_create.eto_vremya_uzhe_proshlo' => 'Это время уже прошло.',
