@@ -3527,4 +3527,7 @@ return [
     'login.wrong' => "The number did not match: sign-in refused. If it was you, start again on the device.",
     'login.too_many' => "You hold too many live sign-in codes. Try again later.",
     'login.after_admission' => "Signing in to the client app works once the agent owner lets you in; then start the sign-in again on the device.",
+    'login.card_typed' => "🔐 Sign-in to the client app.\nThe device says about itself: %1\$s\nThe request came from: %2\$s\nTime: %3\$s\n\nReply in this chat with the number your device shows. If someone sent you this link, press «No».",
+    'login.paused' => "Sign-in through the bot is paused for you for 15 minutes: a sign-in request was just refused. If it was you, try again later; if someone sent you a link, ignore it.",
+    'login.paused_notice' => "A sign-in to the client app was refused, and nobody got in. Sign-in through the bot is paused for you for 15 minutes. If you did not start it, someone may be trying to get you to confirm their device.",
 ];
