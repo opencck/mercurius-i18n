@@ -3510,4 +3510,7 @@ return [
     'command.kimi' => 'Kimi 订阅',
     'command.minimax' => 'MiniMax 订阅',
     'command.antigravity' => 'Antigravity 套餐',
+    'chat.app_invite' => "登录客户端应用（10 分钟内有效，仅可使用一次）。请将这行内容粘贴到桌面客户端或网页应用中，或以二维码形式展示给新设备：\n\n%s\n\n请勿发送给任何人：输入它的人将以您的身份登录。非智能体所有者的成员的设备在登录后需等待智能体所有者批准。",
+    'chat.app_invite_limit' => "有效的登录代码过多：请等待其过期（10 分钟）。",
+    'command.app' => "登录客户端应用的代码行",
 ];

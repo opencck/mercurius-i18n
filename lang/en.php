@@ -3512,4 +3512,7 @@ return [
     'command.kimi' => 'Kimi subscription',
     'command.minimax' => 'MiniMax subscription',
     'command.antigravity' => 'Antigravity plan',
+    'chat.app_invite' => "Sign-in to the client app (10 minutes, once). Paste this line into the desktop client or the web app, or show it as a QR code to the new device:\n\n%s\n\nDo not send it to anyone: whoever enters it signs in as you. A device of a member who is not the agent owner waits for the agent owner's approval after it enters.",
+    'chat.app_invite_limit' => "Too many live sign-in codes: wait until they expire (10 minutes).",
+    'command.app' => "A line to sign in to the client app",
 ];
