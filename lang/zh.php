@@ -1540,6 +1540,7 @@ return [
     'self.topic.version' => '应用和提示词核心的版本',
     'self.topic.work' => '长期工作：对话计划、子智能体、阶段及其控制',
     'self.version' => '应用：%s；提示词核心：v%d。',
+    'self.version.web' => ' 网页应用：%s（构建 %s）；桌面客户端和机器客户端有各自的版本（见它们在 GitHub 上的发布）。',
     'self.work' => '三步及以上的工作我用对话计划（todo_list）跟踪：带状态的条目，一次只有一个进行中；计划持续到对话结束，并在上下文压缩后保留。部分交给子智能体（delegate_task）：每部分有自己的工具和权限；after —— 它在哪些部分之后进行（这些部分的报告会交给它），todo —— 它完成计划中的哪个条目；background —— 在后台运行，此时 action list/steer/stop 可查看、指导或停止某个后台部分。子智能体之间不交流，我自己汇总它们的报告。',
 
     // server

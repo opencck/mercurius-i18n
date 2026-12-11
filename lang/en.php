@@ -1540,6 +1540,7 @@ return [
     'self.topic.version' => 'the version of the app and the prompt core',
     'self.topic.work' => 'long work: the plan of a conversation, subagents, stages and steering them',
     'self.version' => 'App: %s; prompt core: v%d.',
+    'self.version.web' => ' Web app: %s (build %s); the desktop client and the machine client have their own versions (their releases on GitHub).',
     'self.work' => 'I keep work of three or more steps by the plan of the conversation (todo_list): items with statuses, one in progress; the plan lasts till the conversation ends and survives the compaction of the context. Parts go to subagents (delegate_task): a part has its own tools and rights; after — which parts it comes after (their reports come to it), todo — which item of the plan it closes; background — in the background, then action list/steer/stop shows, steers or stops one background part. Subagents do not talk to each other; I bring their reports together myself.',
 
     // server
