@@ -2800,6 +2800,7 @@ return [
     'tool.project_edit.relation_otnoshenie_sobesednika_k_proekt' => 'relation — the member\'s relation to the project in their words (role, priority, expectations), not your conclusions; activate — make ',
     'tool.project_edit.rename_about' => 'rename — rename the project (name — the new name); its forum topics are renamed with it.',
     'tool.project_edit.rename_needs_name' => 'rename needs the new name in name, up to %d characters.',
+    'tool.project_edit.name_one_line' => 'A project name is one line: no line breaks, line separators or control characters.',
     'tool.project_edit.renamed' => 'Project \'%s\' is now called \'%s\'.',
     'tool.project_edit.topics_not_renamed' => 'Forum topics (%d) were not renamed: the bot must be an administrator of the group allowed to manage topics.',
     'tool.project_edit.topics_renamed' => 'Its forum topics are renamed.',

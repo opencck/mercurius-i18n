@@ -2800,6 +2800,7 @@ return [
     'tool.project_edit.relation_otnoshenie_sobesednika_k_proekt' => 'relation——成员用自己的话描述的与项目的关系（角色、优先级、期望），而不是你的结论；activate——使 ',
     'tool.project_edit.rename_about' => 'rename——重命名项目（name——新名称）；其论坛话题会随之重命名。',
     'tool.project_edit.rename_needs_name' => 'rename 需要在 name 中给出新名称，最多 %d 个字符。',
+    'tool.project_edit.name_one_line' => '项目名称必须是一行：不能包含换行、行分隔符或控制字符。',
     'tool.project_edit.renamed' => '项目 \'%s\' 现名为 \'%s\'。',
     'tool.project_edit.topics_not_renamed' => '论坛话题（%d 个）未能重命名：机器人必须是有权管理话题的群组管理员。',
     'tool.project_edit.topics_renamed' => '其论坛话题已重命名。',

@@ -2802,6 +2802,7 @@ return [
     'tool.project_edit.relation_otnoshenie_sobesednika_k_proekt' => 'relation — отношение собеседника к проекту его словами (роль, приоритет, ожидания), не твои выводы; activate — сделать ',
     'tool.project_edit.rename_about' => 'rename — переименовать проект (name — новое имя); темы форума проекта переименуются вместе с ним.',
     'tool.project_edit.rename_needs_name' => 'Нужно новое имя проекта в name, до %d символов.',
+    'tool.project_edit.name_one_line' => 'Имя проекта — одна строка: без переводов строки, разделителей строк и управляющих символов.',
     'tool.project_edit.renamed' => 'Проект «%s» теперь называется «%s».',
     'tool.project_edit.topics_not_renamed' => 'Темы форума (%d) переименовать не вышло: бот должен быть администратором группы с правом управлять темами.',
     'tool.project_edit.topics_renamed' => 'Его темы форума переименованы.',
