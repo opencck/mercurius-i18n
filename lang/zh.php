@@ -3383,6 +3383,7 @@ return [
     'tool.machine_run.relative_up' => '相对路径“%s”超出了默认目录（..）：请给出绝对路径。',
     'machine.context.head' => '本次运行可以使用的机器（工具 machine_run 和 machine_file；没有目录的命令和相对路径从机器的默认目录开始）：',
     'machine.context.line' => '%1$s（#%2$d，%3$s）— 默认目录：%4$s',
+    'machine.context.line_hidden' => '%1$s（#%2$d，%3$s）— 已设置默认目录：不带目录的命令和相对路径都在其中执行（共享聊天中不显示路径）',
     'machine.context.line_no_folder' => '%1$s（#%2$d，%3$s）— 没有报告默认目录：只能用绝对路径',
     'machine.context.gone' => '现在没有本次运行可以使用的机器。',
     'machine.folders.line' => '此处的默认目录：%1$s；机器工作目录：%2$s；机器上的项目目录：%3$s',

@@ -3385,6 +3385,7 @@ return [
     'tool.machine_run.relative_up' => 'The relative path "%s" goes above the default folder (..): give an absolute path.',
     'machine.context.head' => 'Machines this run can work on (the tools machine_run and machine_file; a command without a folder and a relative path start from the default folder of the machine):',
     'machine.context.line' => '%1$s (#%2$d, %3$s) — default folder: %4$s',
+    'machine.context.line_hidden' => '%1$s (#%2$d, %3$s) — has a default folder: a command without a folder and a relative path work in it (the path is not shown in a shared chat)',
     'machine.context.line_no_folder' => '%1$s (#%2$d, %3$s) — no default folder named: absolute paths only',
     'machine.context.gone' => 'There are no machines this run can work on now.',
     'machine.folders.line' => 'default folder here: %1$s; machine working folder: %2$s; project folders on the machine: %3$s',
