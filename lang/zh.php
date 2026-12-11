@@ -3315,6 +3315,8 @@ return [
     'machine.disconnect' => '断开',
     'machine.waits' => "🖥 机器已在线，等待所有者批准：%1\$s\n密钥：%2\$s（编号 %3\$d）",
     'machine.connected' => "🖥 机器已连接：%1\$s\n密钥：%2\$s — 请与机器客户端打印的指纹核对（编号 %3\$d）。",
+    'device.waits' => "📱 客户端应用的新设备正在等待所有者批准：%1\$s\n密钥：%2\$s（编号 %3\$d）",
+    'device.connected' => "📱 有新设备登录了客户端应用：%1\$s\n密钥：%2\$s（编号 %3\$d）。不是您？请断开它。",
     'machine.decided' => '已经决定过了。',
     'machine.allowed' => '机器 %1$s（编号 %2$d）已允许。',
     'machine.refused' => '机器 %1$s（编号 %2$d）已拒绝，其密钥被禁止。',

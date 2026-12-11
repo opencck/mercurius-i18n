@@ -3317,6 +3317,8 @@ return [
     'machine.disconnect' => 'Disconnect',
     'machine.waits' => "🖥 The machine is on the line and waits for the owner's approval: %1\$s\nKey: %2\$s (number %3\$d)",
     'machine.connected' => "🖥 Machine connected: %1\$s\nKey: %2\$s — compare it with what the connect client printed (number %3\$d).",
+    'device.waits' => "📱 A new device of the client app waits for the owner's approval: %1\$s\nKey: %2\$s (number %3\$d)",
+    'device.connected' => "📱 A new device signed in to the client app: %1\$s\nKey: %2\$s (number %3\$d). Not you? Revoke it.",
     'machine.decided' => 'Already decided.',
     'machine.allowed' => 'Machine %1$s (number %2$d) is allowed.',
     'machine.refused' => 'Machine %1$s (number %2$d) is refused, its key is forbidden.',
