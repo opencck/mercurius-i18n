@@ -1604,7 +1604,7 @@ return [
     'service.doctor.net_soedineniya' => 'нет соединения',
     'service.doctor.nuzhen_openrouter_api_key_ili' => 'нужен OPENROUTER_API_KEY, OPENAI_API_KEY, ANTHROPIC_API_KEY, AWS_BEARER_TOKEN_BEDROCK, GEMINI_API_KEY или VERTEX_CREDENTIALS',
     'service.doctor.oshibok_preduprezhdeniy' => 'Ошибок: %d, предупреждений: %d.',
-    'service.doctor.strangers' => 'в папках участников %d файлов чужого пользователя системы — агент их не откроет; вернуть владельцам: chown в контейнере sandbox (brief/agent-loop.md, «Раскладка каталогов»)',
+    'service.doctor.host_files' => 'в папках участников %d файлов чужого пользователя системы — агент их не откроет; вернуть участникам: chown в контейнере sandbox (brief/agent-loop.md, «Раскладка каталогов»)',
     'service.doctor.otvechaet' => 'отвечает',
     'service.doctor.mcp_ok' => 'Подключений MCP: %d, все работают.',
     'service.doctor.otvet' => 'ответ ',

@@ -1602,7 +1602,7 @@ return [
     'service.doctor.net_soedineniya' => 'no connection',
     'service.doctor.nuzhen_openrouter_api_key_ili' => 'OPENROUTER_API_KEY, OPENAI_API_KEY, ANTHROPIC_API_KEY, AWS_BEARER_TOKEN_BEDROCK, GEMINI_API_KEY or VERTEX_CREDENTIALS is required',
     'service.doctor.oshibok_preduprezhdeniy' => 'Errors: %d, warnings: %d.',
-    'service.doctor.strangers' => '%d files in the folders of members belong to a user of the host — the agent cannot open them; give them back with chown in the sandbox container (brief/agent-loop.md, the layout of folders)',
+    'service.doctor.host_files' => '%d files in the folders of members belong to a user of the host — the agent cannot open them; give them back with chown in the sandbox container (brief/agent-loop.md, the layout of folders)',
     'service.doctor.otvechaet' => 'responding',
     'service.doctor.mcp_ok' => 'MCP connections: %d, all working.',
     'service.doctor.otvet' => 'response ',

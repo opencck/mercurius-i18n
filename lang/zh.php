@@ -1602,7 +1602,7 @@ return [
     'service.doctor.net_soedineniya' => '无连接',
     'service.doctor.nuzhen_openrouter_api_key_ili' => '需要 OPENROUTER_API_KEY、OPENAI_API_KEY、ANTHROPIC_API_KEY、AWS_BEARER_TOKEN_BEDROCK、GEMINI_API_KEY 或 VERTEX_CREDENTIALS',
     'service.doctor.oshibok_preduprezhdeniy' => '错误：%d，警告：%d。',
-    'service.doctor.strangers' => '成员文件夹中有 %d 个文件属于宿主机用户 — 代理无法打开；在 sandbox 容器中用 chown 归还（brief/agent-loop.md，目录布局）',
+    'service.doctor.host_files' => '成员文件夹中有 %d 个文件属于宿主机用户 — 代理无法打开；在 sandbox 容器中用 chown 归还（brief/agent-loop.md，目录布局）',
     'service.doctor.otvechaet' => '有响应',
     'service.doctor.mcp_ok' => 'MCP 连接：%d 个，全部正常。',
     'service.doctor.otvet' => '响应 ',
