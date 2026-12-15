@@ -14,7 +14,6 @@ return [
     'agent.model_change.note' => '[系统备注，不是用户的话：对话的模型已更换——%s → %s（%s）。此备注之上的回答来自之前的模型，你能完整看到它们；现在回答的是你——%s，说起自己的模型时请说这个。]',
     'agent.model_change.role' => '所有者更换了模型角色 %s 的模型',
     'agent.model_change.lists' => '之前的模型已不在任何类别列表中',
-    'agent.model_change.failed' => '之前的模型没有回答，由备用模型回答',
     'agent.agent_loop.continue_note' => '回答因长度限制被截断。请从截断处继续，不要重复，也不要写开场白。',
     'agent.agent_loop.deystvie_ne_vypolneno' => ' 操作未执行。',
     'agent.agent_loop.deystvie_trebuet_podtverzhdeniya_vladelt' => '该操作需要所有者批准，但目前无法发起请求。未执行。',
@@ -3712,4 +3711,5 @@ return [
     'model.check.not_listed' => '✗ 不在任何文本类别和备用列表中：我只调用类别中的模型。先 model_list add（应智能体所有者要求），再 check',
     'model.lists.check_hint' => '实时检查它是否应答：model_list action=check live=true models=["%s"] — 向该模型发一个简短请求，不改变角色和对话。不要为此类检查改动模型角色（set_model_role）。',
     'tool.set_model_role.this_run' => '本次运行仍由开始时的模型完成：你在这条消息中的回答不是新模型的回答，不要把它当作新模型的回答。更改角色会迁移该角色的所有未结束对话，并在运行后保留。要在不更改角色的情况下实时询问某个模型 — model_list action=check live=true models=[…]。',
+    'agent.model_change.run_note' => '[系统服务说明，不是用户的发言：对话的模型 %s 未能回答本次请求，紧跟在本说明之后的那一个回答由备用模型 %s 给出。如果说明之后还没有回答，就由你来写：在这个回答中你是 %s，说到自己的模型时请说这个。对话的模型没有更换：之后的请求仍由 %s 处理。]',
 ];

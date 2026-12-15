@@ -13,7 +13,6 @@ return [
     'agent.model_change.note' => '[System note, not words of the user: the model of the conversation changed — %s → %s (%s). The answers above this note came from the former model, and you see them in full; you are %s now, and when you name your model, name this one.]',
     'agent.model_change.role' => 'the owner changed the model of the model role %s',
     'agent.model_change.lists' => 'the former model is in no list of the categories any more',
-    'agent.model_change.failed' => 'the former model did not answer, a fallback one did',
     'agent.agent_loop.continue_note' => 'The answer was cut off at the length limit. Continue exactly from the cut-off point, with no repetition and no preamble.',
     'agent.agent_loop.deystvie_ne_vypolneno' => ' Action not performed.',
     'agent.agent_loop.deystvie_trebuet_podtverzhdeniya_vladelt' => 'The action needs the owner\'s approval, and it cannot be requested right now. Not performed.',
@@ -3714,4 +3713,5 @@ return [
     'model.check.not_listed' => '✗ in no text category and not in the fallback list: I call only the models of the categories. First model_list add (asked by an agent owner), then check',
     'model.lists.check_hint' => 'To check that it answers live: model_list action=check live=true models=["%s"] — a short request to this model, no role and no conversation changes. Do not touch a model role (set_model_role) for such a check.',
     'tool.set_model_role.this_run' => 'This run ends on the model it started with: your answer in this message is not the new model\'s, do not present it as hers. A change of a role moves every open conversation of the role and stays after the run. To ask one model live without changing roles — model_list action=check live=true models=[…].',
+    'agent.model_change.run_note' => '[A service note of the system, not a line of the user: the model of the conversation %s did not answer this request, and one answer — the one right after this note — is given by the stand-in model %s. If there is no answer after the note yet, you write it: in it you are %s, and when you name your model, name this one. The model of the conversation has not changed: the next requests are again led by %s.]',
 ];
