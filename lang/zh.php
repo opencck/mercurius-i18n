@@ -1489,6 +1489,7 @@ return [
     'self.proxy.off' => '此安装没有通往 VPN 或代理的沙箱门：沙箱中的命令只能直接访问网络。所有者在 .env 中开启它：VLESS_URI、SANDBOX_PROXY 或 DEFAULT_PROXY。',
     'self.proxy.owner' => '所有者的代理',
     'self.proxy.routes' => '当前访问网络的路由：模型 —— %s；浏览器 —— %s；Telegram —— %s；沙箱中的命令 —— 直连（只有显式发往沙箱门时才经过沙箱门）。',
+    'self.proxy.vless_dns' => '启用 VLESS 时，模型提供方、订阅、搜索以及提供方回答中图片链接的域名由 VLESS 服务器解析：本服务器的 DNS 看不到它们。直接连接并使用本服务器 DNS 的有：标记为本地的提供方地址和 whisper 服务、HTTP 方式的 MCP、A2A 邻居、网页工具（http_request、web_read）以及技能下载。',
     'self.proxy.direct_address' => '沙箱中的命令不经过沙箱门时显示的地址（curl ifconfig.me 等）是服务器的直连地址，不是 VLESS 或代理的地址：不要据此判断 VPN 是否已连接。浏览器的出口在浏览器中检查（打开 api.ipify.org），沙箱门的出口用经过沙箱门的命令检查（curl -x <沙箱门> …）。',
     'self.proxy.route.vless' => '经过 VLESS',
     'self.proxy.route.proxy' => '经过代理',

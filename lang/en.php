@@ -1489,6 +1489,7 @@ return [
     'self.proxy.off' => 'This installation has no sandbox door to a VPN or a proxy: commands in the sandbox reach the network only directly. The owner opens it in .env: VLESS_URI, SANDBOX_PROXY or DEFAULT_PROXY.',
     'self.proxy.owner' => 'the owner\'s proxy',
     'self.proxy.routes' => 'The routes out to the network now: the models — %s; the browser — %s; Telegram — %s; the commands of the sandbox — directly (through the sandbox door only when a command is sent into it explicitly).',
+    'self.proxy.vless_dns' => 'With VLESS, the names of model providers, subscriptions, search and pictures linked in a provider\'s answer are resolved by the VLESS server: the DNS of this server never sees them. Directly, with the DNS of this server, go: own provider addresses marked local and the whisper service, MCP over HTTP, A2A peers, the web tools (http_request, web_read) and skill downloads.',
     'self.proxy.direct_address' => 'The address a command in the sandbox shows without the sandbox door (curl ifconfig.me and the like) is the direct address of the server, not the one of VLESS or a proxy: do not judge by it whether the VPN is on. Check the way out of the browser in the browser (open api.ipify.org), the way out of the sandbox door — by a command through it (curl -x <door> …).',
     'self.proxy.route.vless' => 'through VLESS',
     'self.proxy.route.proxy' => 'through a proxy',
