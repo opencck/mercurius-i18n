@@ -1049,7 +1049,7 @@ return [
     'model.lists.by_subscription' => '%s is paid by the token, and the subscription has: %s. If the owner named the model without a provider, they most likely meant the subscription — replace the model with that one or ask them.',
     'model.lists.no_action' => 'There is no action %s: list, add, remove or set.',
     'model.lists.no_category' => 'There is no category %s. There are: %s.',
-    'model.lists.local_speech' => '(empty — speech is recognised by the service of this host, model %s: voice messages do not go to a provider, no tokens are spent; a model put into the category goes first)',
+    'model.lists.local_speech' => '(the list is empty, yet speech is recognised: whole recordings — voice messages and audio files — are recognised by the service of this host, model %s; voice messages do not go to a provider, no tokens are spent; a model put into the category goes first)',
     'model.lists.speech_traits' => 'Traits of the models of speech (in brackets): file — recognises a whole recording (voice messages, sound files); stream — recognises speech while it is spoken (a dictation in the app goes as a stream); speakers — tells the voices of several people apart and labels who spoke. A whole recording goes only to a model with file. A dictation as a stream is recognised now by: %s.',
     'model.lists.from_peers' => '(empty, but the peers gave models of this kind: %s — put the one you need into the category: model_list add)',
     'model.lists.owner_only' => 'Only the owner changes the lists of models: ask them to say so themselves.',

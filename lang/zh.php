@@ -1050,7 +1050,7 @@ return [
     'model.lists.by_subscription' => '%s 按 token 计费，而订阅中有：%s。如果所有者说模型时没有指明提供方，他很可能指的是订阅——请把模型换成订阅中的那个，或向他确认。',
     'model.lists.no_action' => '没有操作 %s：list、add、remove 或 set。',
     'model.lists.no_category' => '没有类别 %s。现有：%s。',
-    'model.lists.local_speech' => '（为空 — 语音由本机的服务识别，模型 %s：语音消息不发给提供方，不消耗 token；放进类别的模型优先使用）',
+    'model.lists.local_speech' => '（列表为空，但语音仍可识别：整段录音（语音消息和音频文件）由本机的服务识别，模型 %s；语音消息不发给提供方，不消耗 token；放进类别的模型优先使用）',
     'model.lists.speech_traits' => '语音模型的特征（括号内）：file — 识别整段录音（语音消息、音频文件）；stream — 在说话的同时识别（应用中的听写以流的方式进行）；speakers — 区分多人的声音并标明是谁在说话。整段录音只发给带 file 的模型。当前以流式识别听写的是：%s。',
     'model.lists.from_peers' => '（为空，但对等方提供了此类模型：%s — 把需要的放进类别：model_list add）',
     'model.lists.owner_only' => '模型列表只有所有者能修改：请让所有者亲自说明。',
