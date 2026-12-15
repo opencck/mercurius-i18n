@@ -2086,6 +2086,7 @@ return [
     'settings.about.media_image_rules' => 'principles of choosing an image model, in words: which one for what',
     'settings.about.media_inbox_days' => 'how many days incoming files stay in inbox/',
     'settings.about.media_speech_models' => 'speech recognition models, comma-separated; empty — voice messages are not transcribed',
+    'settings.about.media_speech_stream_model' => 'the model that recognises a dictation of the client app as a stream: openai:<model> by the key of OpenAI (openai:gpt-live-transcribe); empty — a dictation is recognised in pieces cut at pauses',
     'settings.about.media_speech_rules' => 'principles of choosing a speech model, in words',
     'settings.about.media_text_limit' => 'how many characters of a document go into the message',
     'settings.about.media_video_gen_models' => 'video generation models separated by commas: openrouter:<model> (e.g. openrouter:alibaba/wan-3.0), alibaba:<model> (Wan in Model Studio by the key DASHSCOPE_API_KEY, e.g. alibaba:wan3.0-video) or a model of a provider of an MCP; the price is per second of video',

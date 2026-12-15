@@ -2088,6 +2088,7 @@ return [
     'settings.about.media_image_rules' => 'принципы выбора модели для картинок, текстом: какая для чего',
     'settings.about.media_inbox_days' => 'сколько дней хранить пришедшие файлы в inbox/',
     'settings.about.media_speech_models' => 'модели распознавания речи через запятую; пусто — голосовые не расшифровываются',
+    'settings.about.media_speech_stream_model' => 'модель, которая распознаёт диктовку клиентского приложения потоком: openai:<модель> по ключу OpenAI (openai:gpt-live-transcribe); пусто — диктовка распознаётся кусками по паузам',
     'settings.about.media_speech_rules' => 'принципы выбора модели речи, текстом',
     'settings.about.media_text_limit' => 'сколько символов текста документа идёт в сообщение',
     'settings.about.media_video_gen_models' => 'модели генерации видео через запятую: openrouter:<модель> (например, openrouter:alibaba/wan-3.0), alibaba:<модель> (Wan в Model Studio по ключу DASHSCOPE_API_KEY, например alibaba:wan3.0-video) или модель провайдера MCP; цена — за секунду видео',

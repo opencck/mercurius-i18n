@@ -2086,6 +2086,7 @@ return [
     'settings.about.media_image_rules' => '选择图像模型的原则，用文字描述：什么任务用哪个',
     'settings.about.media_inbox_days' => '收到的文件在 inbox/ 中保留多少天',
     'settings.about.media_speech_models' => '语音识别模型，以逗号分隔；留空 —— 不转写语音消息',
+    'settings.about.media_speech_stream_model' => '以流式识别客户端应用听写的模型：使用 OpenAI 密钥的 openai:<模型>（openai:gpt-live-transcribe）；留空 — 听写按停顿分段识别',
     'settings.about.media_speech_rules' => '选择语音模型的原则，用文字描述',
     'settings.about.media_text_limit' => '文档中多少个字符进入消息',
     'settings.about.media_video_gen_models' => '视频生成模型，以逗号分隔：openrouter:<模型>（例如 openrouter:alibaba/wan-3.0）、alibaba:<模型>（通过密钥 DASHSCOPE_API_KEY 使用 Model Studio 中的 Wan，例如 alibaba:wan3.0-video）或 MCP 提供方的模型；按视频秒数计费',
