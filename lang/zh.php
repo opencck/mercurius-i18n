@@ -2243,7 +2243,7 @@ return [
     'tool.browser.secret_missing' => '保险库中没有机密“%s”，或你无权使用。由对方保存：/secret <名称> <值>。',
     'tool.browser.secret_no_site' => '要输入机密，请给出 site——当前打开页面的网站（例如 accounts.google.com）：机密只会在该网站输入。',
     'tool.browser.secret_other_site' => '未输入机密：当前打开的网站是 %s，而不是 %s。请打开正确的页面或给出它的网站。',
-    'tool.model_list.about' => '按类别的模型列表 — 智能体可以调用哪些模型：cheap、main、strong（文本）、search（网页搜索）、vision（识别图片）、image（生成图片）、speech（语音识别）、voice（文本朗读）、video（识别和理解视频，不是生成）、film（生成视频）、sleep（记忆休眠）。list — 各类别当前的内容（并非全部可选项；fallback —— 备用文本模型：用于填充空的文本类别，模型失败时运行会切换到它们）；providers — 当前已接入和未接入的模型提供方；catalog — 某个提供方可供选择的模型（provider；query — 名称中的词；input — 模型必须能读取的内容：image、audio、video、file；output — 模型输出的内容：text、image（image 类别）、speech（voice）、video（film）、transcription（speech）、embeddings；不输出文本的模型在其行中有 out: 和它的类别；limit）；add、remove、set — 修改某类别的列表（MCP 提供方的模型——mcp-<条目>:<模型>，只能放入与其类型对应的类别）（models — 名称 提供方:作者/模型）。只按所有者的要求修改。所有列表都立即生效，无需重启。模型角色的模型由 set_model_role 设置。 操作 check——检查各类别和备用列表中的每个模型是否就绪（live: true——实际检查，每个模型一个简短请求）。',
+    'tool.model_list.about' => '按类别的模型列表 — 智能体可以调用哪些模型：cheap、main、strong（文本）、search（网页搜索）、vision（识别图片）、image（生成图片）、speech（语音识别）、voice（文本朗读）、video（识别和理解视频，不是生成）、film（生成视频）、sleep（记忆休眠）。list — 各类别当前的内容（并非全部可选项；fallback —— 备用文本模型：用于填充空的文本类别，模型失败时运行会切换到它们）；providers — 当前已接入和未接入的模型提供方；catalog — 某个提供方可供选择的模型（provider；query — 名称中的词；input — 模型必须能读取的内容：image、audio、video、file；output — 模型输出的内容：text、image（image 类别）、speech（voice）、video（film）、transcription（speech）、embeddings；不输出文本的模型在其行中有 out: 和它的类别；limit）；add、remove、set — 修改某类别的列表（MCP 提供方的模型——mcp-<条目>:<模型>，只能放入与其类型对应的类别）（models — 名称 提供方:作者/模型）。只按所有者的要求修改。所有列表都立即生效，无需重启。模型角色的模型由 set_model_role 设置。 操作 check——检查各类别和备用列表中的每个模型是否就绪（live: true——实际检查，每个模型一个简短请求；models——只检查指定的模型）。要了解某个模型是否应答——使用带 live 和 models 的 check：不要为检查而更改模型角色。',
     'tool.address_guard.adres_vnutrenniy_takie_zaprosy_zapresche' => '地址 %s 为内部地址：仅在获得所有者许可后才能请求。',
     'tool.address_guard.ne_udalos_nayti_adres' => '无法解析地址 %s。',
     'tool.address_internal' => "\n⚠️ 内部地址：%s（本地网络、服务器服务或云元数据）。",
@@ -3709,4 +3709,7 @@ return [
     'service.server_commands.secret_layer_personal' => '这是个人机密：您的个人上下文会读取它。智能体所有者的共享上下文需要智能体的机密（/secret *: %1$s <值>），项目需要项目机密或向其开放的个人机密（/secret <项目>: inherit owner on）。',
     'tool.mcp_manage.connect' => 'connect — 连接已安装的 MCP（name — 安装名称；context: global、project:<编号>、mine；不带 context — 此聊天的上下文）：记录取自安装本身，无需编写；它等待一张批准卡片，卡片上会显示缺少哪些机密。这是交付中 MCP 的第一步（带自有参数的 ssh 和 mail 通过 entry）。',
     'tool.mcp_install.installed_first' => '先查看 mcp_manage list：已安装的 MCP（包括交付中的 ssh、mail、gemini-api）不需要重新安装，而是连接：mcp_manage action=connect。',
+    'model.check.not_listed' => '✗ 不在任何文本类别和备用列表中：我只调用类别中的模型。先 model_list add（应智能体所有者要求），再 check',
+    'model.lists.check_hint' => '实时检查它是否应答：model_list action=check live=true models=["%s"] — 向该模型发一个简短请求，不改变角色和对话。不要为此类检查改动模型角色（set_model_role）。',
+    'tool.set_model_role.this_run' => '本次运行仍由开始时的模型完成：你在这条消息中的回答不是新模型的回答，不要把它当作新模型的回答。更改角色会迁移该角色的所有未结束对话，并在运行后保留。要在不更改角色的情况下实时询问某个模型 — model_list action=check live=true models=[…]。',
 ];
