@@ -3723,4 +3723,8 @@ return [
     'gemini.billing.auto' => '自动',
     'gemini.billing.usage' => '/gemini billing auto|free|paid：auto — 根据 Google 的应答判断，free — 免费层，paid — 按用量付费。',
     'self.models.gemini_billing' => 'gemini: 调用的费用取决于密钥的计费。在 Google AI Studio 免费层，调用费用为 $0（受请求限额约束，部分模型和媒体不可用 — 返回提到“Free Tier”的 429 拒绝）；按用量付费时，费用按目录价格估算，Google 不报告确切金额。当前计费：%s。/gemini 显示它，智能体所有者可更改：/gemini billing auto|free|paid（设置 GEMINI_BILLING，立即生效）。在 auto 下，计费根据 Google 的应答判断。',
+    'model.chat.not_available' => '无法为该聊天选择此模型：它不在当前可主持对话的文本类别模型之中。',
+    'agent.model_change.chat' => '智能体所有者为该聊天选择了此模型',
+    'agent.model_change.chat_auto' => '智能体所有者将该聊天恢复为自动选择模型',
+    'self.models.chat_choice' => '聊天模型：在客户端应用中，智能体所有者可在聊天标题栏或控制台状态行中选择聊天模型 —“自动”（照常使用角色模型）或文本类别中的某个模型。该选择属于聊天，/new 之后仍然保留；已打开的对话从下一次请求起改用所选模型。离开列表的模型不再是有效选择。无法从 Telegram 或 Slack 选择聊天模型。',
 ];

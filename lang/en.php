@@ -3725,4 +3725,8 @@ return [
     'gemini.billing.auto' => 'auto',
     'gemini.billing.usage' => '/gemini billing auto|free|paid: auto — tell from the answers of Google, free — the free tier, paid — pay as you go.',
     'self.models.gemini_billing' => 'The cost of gemini: calls depends on the billing of the key. On the free tier of Google AI Studio calls cost $0 (request limits apply, some models and media are closed — a 429 refusal that names "Free Tier"); with pay as you go the cost is an estimate from the catalog prices, Google reports no exact sum. The billing now: %s. /gemini shows it, an agent owner changes it: /gemini billing auto|free|paid (the setting GEMINI_BILLING, works at once). On auto the billing is told from the answers of Google.',
+    'model.chat.not_available' => 'This model cannot be chosen for the chat: it is not among the models of the text categories that can lead a conversation now.',
+    'agent.model_change.chat' => 'an owner of the agent chose this model for the chat',
+    'agent.model_change.chat_auto' => 'an owner of the agent gave the chat back the automatic choice of the model',
+    'self.models.chat_choice' => 'The model of a chat: in the client app an owner of the agent picks the model of a chat in the header of the chat or in the status line of a console — "Auto" (the model of a role, as usual) or one of the models of the text categories. The choice belongs to the chat and outlives /new; an open conversation moves to the chosen model from the next request. A model that left the lists is no choice any more. The model of a chat is not chosen from Telegram or Slack.',
 ];
