@@ -3751,4 +3751,12 @@ return [
     'tool.chat_model.done' => 'Saved.',
     'command.model' => 'The model of this chat: show, choose or auto',
     'self.models.chat_now' => 'In this chat now: %s',
+    'run.digest.steps.one' => '{count} step',
+    'run.digest.steps.other' => '{count} steps',
+    'run.digest.files.one' => '{count} file changed',
+    'run.digest.files.other' => '{count} files changed',
+    'run.digest.failed' => 'failed: {count}',
+    'run.digest.more' => '{count} more',
+    'run.digest.details' => 'details',
+    'run.digest.step' => 'step {count}',
 ];

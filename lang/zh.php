@@ -3749,4 +3749,10 @@ return [
     'tool.chat_model.done' => '已保存。',
     'command.model' => '此聊天的模型：查看、选择或 auto',
     'self.models.chat_now' => '此聊天当前：%s',
+    'run.digest.steps.other' => '{count} 个步骤',
+    'run.digest.files.other' => '更改了 {count} 个文件',
+    'run.digest.failed' => '失败 {count}',
+    'run.digest.more' => '还有 {count} 个',
+    'run.digest.details' => '详情',
+    'run.digest.step' => '第 {count} 步',
 ];
