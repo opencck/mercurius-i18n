@@ -3759,4 +3759,11 @@ return [
     'run.digest.more' => '{count} more',
     'run.digest.details' => 'details',
     'run.digest.step' => 'step {count}',
+    'settings.about.steps_summary' => 'the line of what a run did under its answer in other messengers: auto (files changed, failures, or five steps and more), always, off',
+    'command.diff' => 'What the last run changed in files; with a number — the difference of one',
+    'diff.none' => 'No run of this chat has changed files whose differences are still kept.',
+    'diff.files' => 'The last run changed:',
+    'diff.hint' => 'The difference of one file: /diff and its number.',
+    'diff.no_file' => 'There is no such file among the changed ones: /diff lists them.',
+    'diff.hidden' => 'The content of this file is not shown, or is no longer kept.',
 ];

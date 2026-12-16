@@ -3755,4 +3755,11 @@ return [
     'run.digest.more' => '还有 {count} 个',
     'run.digest.details' => '详情',
     'run.digest.step' => '第 {count} 步',
+    'settings.about.steps_summary' => '在其他通讯工具的回答下方显示运行摘要：auto（更改了文件、有失败或五步及以上）、always、off',
+    'command.diff' => '上次运行对文件的更改；加编号查看单个文件的差异',
+    'diff.none' => '此聊天中没有更改过文件且差异仍被保存的运行。',
+    'diff.files' => '上次运行更改了：',
+    'diff.hint' => '查看单个文件的差异：/diff 加编号。',
+    'diff.no_file' => '更改的文件中没有它：/diff 可列出。',
+    'diff.hidden' => '此文件的内容不显示或已不再保存。',
 ];
