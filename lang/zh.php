@@ -2678,6 +2678,8 @@ return [
     'voices.too_many_member' => '该成员已有 %d 个声音——请先忘记一个。',
     'voices.too_many_total' => '本实例已有 %d 个声音。',
     'voices.enough_samples' => '声音“%s”已有 %d 个样本。',
+    'tool.voices.describe_forget' => '忘记声音“%s”：其声纹将被删除，智能体不再识别它。',
+    'voices.try_again' => '声音未保存——请再试一次。',
     'tool.media.speech' => "语音（模型 %s）：\n%s",
     'tool.media_prefs.about' => '如何处理你所服务的成员的文件，按类型区分（voice、audio、image、video、text、office）：mode — auto（到达时立即处理）、demand（通过 media 按需处理）、off（完全不处理）；model — 所有者的模型中的首选项；rules — 他们用文字描述的选择模型的原则。当成员提出时保存它（“不要转写语音消息”、“用强模型查看收据”）。show — 当前设置、所有者的模型和原则。空值恢复为所有者的默认值。',
     'tool.media_prefs.mode' => 'auto、demand 或 off；为空 — 按所有者的设置',

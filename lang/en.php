@@ -2678,6 +2678,8 @@ return [
     'voices.too_many_member' => 'The member already has %d voices — forget one.',
     'voices.too_many_total' => 'The installation already has %d voices.',
     'voices.enough_samples' => 'The voice "%s" already has %d samples.',
+    'tool.voices.describe_forget' => 'Forget the voice "%s": its print is deleted and the agent stops recognising it.',
+    'voices.try_again' => 'The voice was not stored — try again.',
     'tool.media.speech' => "Speech (model %s):\n%s",
     'tool.media_prefs.about' => 'How to handle the files of the member you work for, per kind (voice, audio, image, video, text, office): mode — auto (at once when they come), demand (on request with media), off (not at all); model — the preferred one among the owner\'s; rules — their principles of choosing a model in words. Save it when the member says so ("do not transcribe voice messages", "look at receipts with the strong model"). show — the current settings, the owner\'s models and principles. An empty value returns to the owner\'s default.',
     'tool.media_prefs.mode' => 'auto, demand or off; empty — as the owner set',
