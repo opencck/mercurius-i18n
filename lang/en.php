@@ -2091,6 +2091,7 @@ return [
     'settings.about.media_inbox_days' => 'how many days incoming files stay in inbox/',
     'settings.about.media_speech_models' => 'speech recognition models, comma-separated; empty — voice messages are not transcribed',
     'settings.about.media_speech_stream_model' => 'the model that recognises a dictation of the client app as a stream: openai:<model> by the key of OpenAI (openai:gpt-live-transcribe); empty — the first model of the list of speech with the trait stream is taken, and after it the services parakeet and nemotron of this host while they answer; with neither a dictation goes as one recording when the person stopped speaking',
+    'settings.about.media_speakers' => 'voices through the voiceprint service — who speaks in a recording and in a live conversation, known voices: off — do not tell them apart (the service runs but is not used), empty — tell them apart while the service answers',
     'settings.about.media_speech_rules' => 'principles of choosing a speech model, in words',
     'settings.about.media_text_limit' => 'how many characters of a document go into the message',
     'settings.about.media_video_gen_models' => 'video generation models separated by commas: openrouter:<model> (e.g. openrouter:alibaba/wan-3.0), alibaba:<model> (Wan in Model Studio by the key DASHSCOPE_API_KEY, e.g. alibaba:wan3.0-video) or a model of a provider of an MCP; the price is per second of video',
