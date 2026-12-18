@@ -3667,7 +3667,7 @@ return [
     'manage.spend.days_1' => 'Сегодня',
     'manage.spend.days_7' => '7 дней',
     'manage.spend.days_30' => '30 дней',
-    'manage.spend.calls' => '%d вызовов',
+    'manage.spend.calls' => 'вызовов: %d',
     'manage.section.modules' => 'Модули поставки',
     'manage.section.keys' => 'Ключи и секреты',
     'manage.section.version' => 'Версия',

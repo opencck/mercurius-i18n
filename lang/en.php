@@ -3665,7 +3665,7 @@ return [
     'manage.spend.days_1' => 'Today',
     'manage.spend.days_7' => '7 days',
     'manage.spend.days_30' => '30 days',
-    'manage.spend.calls' => '%d calls',
+    'manage.spend.calls' => 'calls: %d',
     'manage.section.modules' => 'Delivery modules',
     'manage.section.keys' => 'Keys and secrets',
     'manage.section.version' => 'Version',

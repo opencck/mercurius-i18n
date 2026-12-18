@@ -3663,7 +3663,7 @@ return [
     'manage.spend.days_1' => '今天',
     'manage.spend.days_7' => '7 天',
     'manage.spend.days_30' => '30 天',
-    'manage.spend.calls' => '%d 次调用',
+    'manage.spend.calls' => '调用：%d 次',
     'manage.section.modules' => '交付模块',
     'manage.section.keys' => '密钥与机密',
     'manage.section.version' => '版本',
