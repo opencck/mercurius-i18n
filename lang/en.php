@@ -3664,6 +3664,7 @@ return [
     'manage.section.members' => 'Members and roles',
     'manage.section.machines' => 'Machines and devices',
     'manage.section.jobs' => 'Jobs',
+    'manage.project.same_name' => 'Another project has the same name: rename one of them, then change it.',
     'manage.section.models' => 'Models',
     'manage.section.spend' => 'Spend',
     'manage.block.spend_total' => 'Totals',

@@ -3662,6 +3662,7 @@ return [
     'manage.section.members' => '成员与角色',
     'manage.section.machines' => '机器与设备',
     'manage.section.jobs' => '任务',
+    'manage.project.same_name' => '另一个项目同名：请先重命名其中一个，再进行更改。',
     'manage.section.models' => '模型',
     'manage.section.spend' => '花费',
     'manage.block.spend_total' => '合计',

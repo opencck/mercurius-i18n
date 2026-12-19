@@ -3666,6 +3666,7 @@ return [
     'manage.section.members' => 'Участники и роли',
     'manage.section.machines' => 'Машины и устройства',
     'manage.section.jobs' => 'Задания',
+    'manage.project.same_name' => 'Есть другой проект с тем же названием — переименуйте один из них, потом меняйте.',
     'manage.section.models' => 'Модели',
     'manage.section.spend' => 'Расход',
     'manage.block.spend_total' => 'Итого',
