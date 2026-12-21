@@ -3426,6 +3426,8 @@ return [
     'tool.machines.about' => '此上下文（个人或项目）中用户的机器：编号、名称、操作系统、用户和主机、状态（等待批准、已连接）、是否在线、默认目录、机器工作目录和项目目录。主机、用户和目录是机器自己报告的。',
     'tool.machines.rest' => '代理的其他机器和设备（仅代理所有者可见；不能在此上下文中对它们操作；断开用 /machine）：',
     'tool.machines.none' => '此上下文中没有已连接的机器。要连接 — 使用工具 machine_connect。',
+    'tool.machines.skills_old' => '无法读取机器技能（.mercurius/skills）：机器客户端版本过旧，需要 v0.5.0 或更新版本（mercurius-connect update 或新的桌面客户端）',
+    'tool.machines.skills' => '机器技能（.mercurius/skills）：已提供 %d 个，等待 %d 个（等待主人同意或已隔离）—— 详见 /skills 和 self_info skills',
     'machine.card' => "🖥 %1\$s 正在连接一台机器，等待你的批准。\n机器：%2\$s\n密钥：%3\$s\n\n主机名和用户名由机器自己报告。在你决定之前，智能体不会使用它。",
     'machine.allow' => '✅ 允许',
     'machine.refuse' => '❌ 拒绝',

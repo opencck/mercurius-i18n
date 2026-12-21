@@ -3428,6 +3428,8 @@ return [
     'tool.machines.about' => 'Machines of users in this context (personal or the project\'s): number, name, OS, user and host, state (waits for approval, connected), whether it is on the line, the default folder, the machine working folder and the project folders. Host, user and folders are the machine\'s own words.',
     'tool.machines.rest' => 'The other machines and devices of the agent (only the agent owner sees them; they are not worked on from this context; disconnect with /machine):',
     'tool.machines.none' => 'No machines are connected in this context. To connect one — the tool machine_connect.',
+    'tool.machines.skills_old' => 'machine skills (.mercurius/skills) are not read: the machine client is old, version v0.5.0 or newer is needed (mercurius-connect update or a new desktop client)',
+    'tool.machines.skills' => 'machine skills (.mercurius/skills): %d given, %d waiting (for the consent of the holder or in quarantine) — see /skills and self_info skills',
     'machine.card' => "🖥 %1\$s connects a machine and waits for your approval.\nMachine: %2\$s\nKey: %3\$s\n\nThe host and user names are the machine's own words. Until you decide, the agent does not use it.",
     'machine.allow' => '✅ Allow',
     'machine.refuse' => '❌ Refuse',
