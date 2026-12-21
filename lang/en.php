@@ -3954,4 +3954,6 @@ return [
     'job.question.block_tabs' => 'Tabs of the job handed here: %s (profile %s) — open them in browser with this tab and profile.',
     'settings.about.browser_tabs_max' => 'How many tabs one browser profile keeps (8 by default). At the bound a new one does not open and another holder\'s tabs are not closed.',
     'settings.about.browser_tab_idle_hours' => 'After how many hours without calls a tab closes (24 by default); a tab handed to a person by a question of a job does not close.',
+    'app.jobs.personal' => 'Personal',
+    'app.jobs.global' => 'Shared',
 ];

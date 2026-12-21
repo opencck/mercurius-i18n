@@ -3950,4 +3950,6 @@ return [
     'job.question.block_tabs' => '交到这里的任务标签页：%s（配置文件 %s）—— 在 browser 中用这个 tab 和 profile 打开。',
     'settings.about.browser_tabs_max' => '一个浏览器配置文件保留的标签页数（默认 8）。达到上限时不再打开新标签页，也不会关闭别人的。',
     'settings.about.browser_tab_idle_hours' => '标签页无调用多少小时后关闭（默认 24）；通过任务问题交给人的标签页不会关闭。',
+    'app.jobs.personal' => '个人',
+    'app.jobs.global' => '公共',
 ];
