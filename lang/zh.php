@@ -4073,4 +4073,6 @@ return [
     'app.subagents.stop_part' => '该部分已停止。',
     'app.subagents.steer' => '已将话传给子智能体。',
     'app.subagents.not_running' => '已不在运行。',
+    'app.browser_tabs.no_profile' => '共享上下文没有自己的浏览器配置：请选择个人上下文或项目。',
+    'app.browser_tabs.failed' => '浏览器没有响应。',
 ];

@@ -4081,4 +4081,6 @@ return [
     'app.subagents.stop_part' => 'Часть остановлена.',
     'app.subagents.steer' => 'Слово передано субагенту.',
     'app.subagents.not_running' => 'Уже не работает.',
+    'app.browser_tabs.no_profile' => 'У общего контекста нет своего профиля браузера: выберите личный контекст или проект.',
+    'app.browser_tabs.failed' => 'Браузер не ответил.',
 ];

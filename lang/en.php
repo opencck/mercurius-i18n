@@ -4077,4 +4077,6 @@ return [
     'app.subagents.stop_part' => 'The part stopped.',
     'app.subagents.steer' => 'The word went to the subagent.',
     'app.subagents.not_running' => 'It no longer runs.',
+    'app.browser_tabs.no_profile' => 'The shared context has no browser profile of its own: pick your own context or a project.',
+    'app.browser_tabs.failed' => 'The browser did not answer.',
 ];
