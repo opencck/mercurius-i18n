@@ -4073,4 +4073,8 @@ return [
     'daemon.entry.tokens_spent' => 'The model budget of the daemon for the day is spent (%d tokens, DAEMON_MODEL_TOKENS_DAY).',
     'settings.about.daemon_calls_per_minute' => 'Calls of one daemon to the application a minute.',
     'settings.about.daemon_model_tokens_day' => 'Tokens of the model a day for one daemon.',
+    'app.subagents.stop' => 'The delegation stopped.',
+    'app.subagents.stop_part' => 'The part stopped.',
+    'app.subagents.steer' => 'The word went to the subagent.',
+    'app.subagents.not_running' => 'It no longer runs.',
 ];

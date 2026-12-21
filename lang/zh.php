@@ -4069,4 +4069,8 @@ return [
     'daemon.entry.tokens_spent' => '该服务当日的模型额度已用完（%d 令牌，DAEMON_MODEL_TOKENS_DAY）。',
     'settings.about.daemon_calls_per_minute' => '单个服务每分钟对应用的调用次数。',
     'settings.about.daemon_model_tokens_day' => '单个服务每天可用的模型令牌数。',
+    'app.subagents.stop' => '委派已停止。',
+    'app.subagents.stop_part' => '该部分已停止。',
+    'app.subagents.steer' => '已将话传给子智能体。',
+    'app.subagents.not_running' => '已不在运行。',
 ];

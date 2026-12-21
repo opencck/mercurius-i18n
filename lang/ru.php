@@ -4077,4 +4077,8 @@ return [
     'daemon.entry.tokens_spent' => 'Расход модели службы за сутки исчерпан (%d токенов, DAEMON_MODEL_TOKENS_DAY).',
     'settings.about.daemon_calls_per_minute' => 'Обращений одной службы к приложению в минуту.',
     'settings.about.daemon_model_tokens_day' => 'Токенов модели в сутки на одну службу.',
+    'app.subagents.stop' => 'Делегирование остановлено.',
+    'app.subagents.stop_part' => 'Часть остановлена.',
+    'app.subagents.steer' => 'Слово передано субагенту.',
+    'app.subagents.not_running' => 'Уже не работает.',
 ];
