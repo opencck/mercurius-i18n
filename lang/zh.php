@@ -3096,7 +3096,7 @@ return [
     'tool.skill_save.too_long' => '文件“%s”有 %d 个字符，最多允许 %d 个：请拆分。',
     'tool.skill_save.too_many' => '技能有 %d 个文件，最多允许 %d 个。',
     'tool.skill_save.where' => 'mine —— 我的技能；project —— 项目的技能（活动项目或 project 中指定的项目）；global —— 所有者共享文件夹中的智能体全局技能：在所有聊天中可见，只有所有者可以写入，需卡片确认；machine —— 写入机器的工作目录（配合 machine），machine_project —— 写入机器上本项目的目录：写入机器需等待其主人的卡片确认',
-    'tool.skill_view.about' => '按名称加载此对话的技能（内置的、我的、项目的、共享的或机器的；越近的优先；机器技能是已连接机器工作目录及其上项目目录中的 .mercurius/skills 文件夹：经机器主人同意后由智能体直接读取，无需导入；不带 name 时也会列出，其他成员机器的技能名为 <名称>@m<编号>）；file_path 读取其中一个文件。不带 name：技能列表（带 project 时，也包含所指项目的技能）。 在项目中 —— 项目及其所有者的技能。export: true —— 将技能归档放入自己的沙箱。',
+    'tool.skill_view.about' => '按名称加载此对话的技能（内置的、我的、项目的、共享的或机器的；越近的优先；机器技能是已连接机器工作目录及其上项目目录中的 .mercurius/skills 文件夹：由智能体直接读取，无需导入，但需要机器客户端 v0.5.0+，且机器主人已在私聊卡片上点击“连接”（聊天中的提问不算同意）；每台机器提供了什么、是否需要新客户端 —— 见 machines；不带 name 时也会列出，其他成员机器的技能名为 <名称>@m<编号>）；file_path 读取其中一个文件。不带 name：技能列表（带 project 时，也包含所指项目的技能）。 在项目中 —— 项目及其所有者的技能。export: true —— 将技能归档放入自己的沙箱。',
     'tool.skill_view.aktivnogo_skilla_net' => '没有已启用的技能“%s”。',
     'tool.skill_view.export' => 'true —— 将技能打包为归档放入自己的沙箱（exports/skill-<name>.tgz），以便用 send_file 发送',
     'tool.skill_view.exported' => '技能「%s」已打包：%s。交付文件 —— send_file。',
