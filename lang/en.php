@@ -3948,7 +3948,7 @@ return [
     'tool.browser.tab_handoff' => 'handed to a person',
     'tool.browser.tab_idle' => 'no calls for %d min',
     'tool.browser.tabs_list' => 'Tabs in the profile: %d of %d (name [id] holder · mark · idle · page):',
-    'tool.job_question.tabs' => 'The tabs of the browser of this job to hand to the place: while the question is open they do not close by time, and the conversation of the place goes on in them (types the code, for example).',
+    'tool.job_question.tabs' => 'The tabs of the browser of this job to hand to the place; none named — every tab of the job in the profile goes. While the question is open they do not close by time, and the conversation of the place goes on in them (types the code, for example).',
     'tool.job_question.profile' => 'The browser profile of these tabs, main by default.',
     'tool.job_question.no_browser' => 'There is no browser: nothing to hand over.',
     'job.question.block_tabs' => 'Tabs of the job handed here: %s (profile %s) — open them in browser with this tab and profile.',

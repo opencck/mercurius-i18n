@@ -3944,7 +3944,7 @@ return [
     'tool.browser.tab_handoff' => '已交给人处理',
     'tool.browser.tab_idle' => '%d 分钟无调用',
     'tool.browser.tabs_list' => '配置文件中的标签页：%d / %d（名称 [id] 持有者 · 标记 · 空闲 · 页面）：',
-    'tool.job_question.tabs' => '要交给该位置的本任务浏览器标签页：问题未关闭期间它们不会因超时关闭，该位置的对话会在其中继续（例如输入验证码）。',
+    'tool.job_question.tabs' => '要交给该位置的本任务浏览器标签页；未指定时交出任务在该配置文件中的全部标签页。问题未关闭期间它们不会因超时关闭，该位置的对话会在其中继续（例如输入验证码）。',
     'tool.job_question.profile' => '这些标签页所在的浏览器配置文件，默认 main。',
     'tool.job_question.no_browser' => '没有浏览器：无可移交。',
     'job.question.block_tabs' => '交到这里的任务标签页：%s（配置文件 %s）—— 在 browser 中用这个 tab 和 profile 打开。',
