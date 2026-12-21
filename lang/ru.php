@@ -3541,6 +3541,7 @@ return [
     'tool.skill_save.no_machine' => 'Для места «%s» назови машину: machine — её имя или номер (#3).',
     'tool.skill_save.no_machine_folder' => 'У машины «%s» нет каталога: %s — клиент его не сообщил.',
     'tool.skill_save.machine_card' => "Записать скилл «%1\$s» на машину «%2\$s» (#%3\$d, ключ %4\$s) — %5\$s, папка .mercurius/skills/%1\$s. Это место, откуда агент берёт инструкции.\n\n%6\$s",
+    'tool.skill_save.machine_card_head' => "Описание: %s\nФайлы: %s",
     'tool.skill_save.machine_card_draft' => '(текст — из папки черновика %s в песочнице)',
     'tool.skill_save.machine_done' => 'Скилл «%1$s» записан на машину «%2$s» (#%3$d) — %4$s, папка .mercurius/skills/%1$s.',
     'tool.machine_file.instructions_warning' => '⚠️ Это место, откуда агент берёт инструкции (%s): запись туда разрешается отдельно — для этой машины и этого места; общее разрешение изменений её не покрывает.',

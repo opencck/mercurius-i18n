@@ -3537,6 +3537,7 @@ return [
     'tool.skill_save.no_machine' => '位置 "%s" 需要指定机器：machine —— 其名称或编号（#3）。',
     'tool.skill_save.no_machine_folder' => '机器 "%s" 没有目录：%s —— 客户端未提供。',
     'tool.skill_save.machine_card' => "将技能 \"%1\$s\" 写入机器 \"%2\$s\"（#%3\$d，密钥 %4\$s）—— %5\$s，文件夹 .mercurius/skills/%1\$s。智能体会从这里获取指令。\n\n%6\$s",
+    'tool.skill_save.machine_card_head' => "描述：%s\n文件：%s",
     'tool.skill_save.machine_card_draft' => '（文本来自沙箱中的草稿文件夹 %s）',
     'tool.skill_save.machine_done' => '技能 "%1$s" 已写入机器 "%2$s"（#%3$d）—— %4$s，文件夹 .mercurius/skills/%1$s。',
     'tool.machine_file.instructions_warning' => '⚠️ 这是智能体获取指令的位置（%s）：写入需单独授权 —— 针对此机器和此位置；通用的更改授权不涵盖它。',

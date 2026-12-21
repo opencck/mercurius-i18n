@@ -3539,6 +3539,7 @@ return [
     'tool.skill_save.no_machine' => 'For the place "%s" name the machine: machine — its name or number (#3).',
     'tool.skill_save.no_machine_folder' => 'Machine "%s" has no folder: %s — the client did not name it.',
     'tool.skill_save.machine_card' => "Write the skill \"%1\$s\" onto machine \"%2\$s\" (#%3\$d, key %4\$s) — %5\$s, folder .mercurius/skills/%1\$s. This is a place the agent takes instructions from.\n\n%6\$s",
+    'tool.skill_save.machine_card_head' => "Description: %s\nFiles: %s",
     'tool.skill_save.machine_card_draft' => '(the text comes from the draft folder %s in the sandbox)',
     'tool.skill_save.machine_done' => 'The skill "%1$s" is written onto machine "%2$s" (#%3$d) — %4$s, folder .mercurius/skills/%1$s.',
     'tool.machine_file.instructions_warning' => '⚠️ This is a place the agent takes instructions from (%s): a write there is allowed apart — for this machine and this place; a wide grant of changes does not cover it.',
