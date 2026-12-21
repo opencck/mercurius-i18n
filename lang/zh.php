@@ -406,7 +406,7 @@ return [
 
     // chat
     'chat.slack_commands' => '在 Slack 中命令通过 /mercurius 输入：例如 /mercurius ls 或 /mercurius new。以“/”开头的消息会被 Slack 自己拦截。',
-    'chat.greeting' => "你好！我是 Mercurius，你的个人智能体。\n\n/new — 开始新对话。\n/stop — 停止当前任务。\n/context — 对话上下文：个人、共享（所有者）或项目。\n/ls [1–3] — 上下文文件夹的目录树，含文件夹和文件大小。\n/link —— 关联你在不同消息平台中的账号（/link <代码> —— 输入代码，/unlink <消息平台> —— 解除关联）。\n\n所有者可用：/grants — 按分组查看已保存的授权并撤销（/grants server|job|project … — 筛选，/grants allow job|project|server|tool … — 允许整个范围），/deny — 禁止项：列表，/deny <范围> <内容> — 禁止（优先于任何授权；项目所有者 —— 在自己的项目中），/deny remove <编号> — 解除，/stream give|take <智能体> — 在群组或话题中将此地点的流交给或收回对等方，/streams — 智能体的流，/overview [#编号|名称] — 成员概览：任务、策略、项目、授权、禁止项、机密、邮箱、流，/usage — 支出，/runs [数量] [状态] — 最近的运行，/trace <编号> [步骤] — 运行详情或某一步的提示和回答，/delegation — 智能体如何拆分任务，/memory — 我记住了什么，/forget <编号> — 忘记一条事实，/sleep (/consolidate) — 记忆睡眠，/words — 词语对应：表示同一事物的词，/probe — 记忆探针，/projects 和 /project <名称> — 项目以及本聊天的活动项目（/project export <项目> <密码> —— 将项目导出为文件，/project import <密码> 作为文件说明 —— 导入项目），/secret <名称> <值> — 保存或更新机密，/secret - <名称> — 删除，/secret <项目>: <名称> <值> <站点> — 项目机密（项目所有者；/secret <项目>: — 列表，/secret <项目>: - <名称> — 删除），/servers — 服务器，/server - <名称> — 删除服务器，/audit — 命令日志，/skills — 技能，/mcp — MCP 服务器，/jobs — 任务，/hook — 任务 webhook，/doctor — 实例检查，/settings — 设置，/set — 修改一项设置，/restart — 重启，/peers — 智能体网络，/owner <编号> — 转让智能体的所有权，/roles 和 /role — 成员的角色，/models — 模型角色、其历史和回滚（/models rollback <编号>），/prompt — 提示的备注及其评分（/prompt scores），/codex login — 连接 ChatGPT 订阅（模型 codex:…），/grok login — SuperGrok 订阅（模型 grok:…），/minimax login — MiniMax Coding Plan，/copilot login — GitHub Copilot，/kilo login — 无密钥使用 Kilo Code，/antigravity — 把 Google Antigravity 套餐作为模型提供方（模型 antigravity:…；登录——/antigravity login），/kimi — Kimi Code 订阅：状态与额度（模型 kimi:…；密钥——KIMI_CODE_API_KEY），/effort — 此上下文中各模型角色的思考强度（/effort <模型角色> <级别>，/effort <模型角色> reset），/export <密码> — 智能体归档，/import <密码> 并附上归档文件 — 用归档替换当前智能体。",
+    'chat.greeting' => "你好！我是 Mercurius，你的个人智能体。\n\n/new — 开始新对话。\n/stop — 停止当前任务。\n/context — 对话上下文：个人、共享（所有者）或项目。\n/ls [1–3] — 上下文文件夹的目录树，含文件夹和文件大小。\n/link —— 关联你在不同消息平台中的账号（/link <代码> —— 输入代码，/unlink <消息平台> —— 解除关联）。\n\n所有者可用：/grants — 按分组查看已保存的授权并撤销（/grants server|job|project … — 筛选，/grants allow job|project|server|tool … — 允许整个范围），/deny — 禁止项：列表，/deny <范围> <内容> — 禁止（优先于任何授权；项目所有者 —— 在自己的项目中），/deny remove <编号> — 解除，/stream give|take <智能体> — 在群组或话题中将此地点的流交给或收回对等方，/streams — 智能体的流，/overview [#编号|名称] — 成员概览：任务、策略、项目、授权、禁止项、机密、邮箱、流，/usage — 支出，/runs [数量] [状态] — 最近的运行，/trace <编号> [步骤] — 运行详情或某一步的提示和回答，/delegation — 智能体如何拆分任务，/memory — 我记住了什么，/forget <编号> — 忘记一条事实，/sleep (/consolidate) — 记忆睡眠，/words — 词语对应：表示同一事物的词，/probe — 记忆探针，/projects 和 /project <名称> — 项目以及本聊天的活动项目（/project export <项目> <密码> —— 将项目导出为文件，/project import <密码> 作为文件说明 —— 导入项目），/secret <名称> <值> — 保存或更新机密，/secret - <名称> — 删除，/secret <项目>: <名称> <值> <站点> — 项目机密（项目所有者；/secret <项目>: — 列表，/secret <项目>: - <名称> — 删除），/servers — 服务器，/server - <名称> — 删除服务器，/audit — 命令日志，/skills — 技能，/mcp — MCP 服务器，/jobs — 任务，/daemons —— 沙箱服务，/hook — 任务 webhook，/doctor — 实例检查，/settings — 设置，/set — 修改一项设置，/restart — 重启，/peers — 智能体网络，/owner <编号> — 转让智能体的所有权，/roles 和 /role — 成员的角色，/models — 模型角色、其历史和回滚（/models rollback <编号>），/prompt — 提示的备注及其评分（/prompt scores），/codex login — 连接 ChatGPT 订阅（模型 codex:…），/grok login — SuperGrok 订阅（模型 grok:…），/minimax login — MiniMax Coding Plan，/copilot login — GitHub Copilot，/kilo login — 无密钥使用 Kilo Code，/antigravity — 把 Google Antigravity 套餐作为模型提供方（模型 antigravity:…；登录——/antigravity login），/kimi — Kimi Code 订阅：状态与额度（模型 kimi:…；密钥——KIMI_CODE_API_KEY），/effort — 此上下文中各模型角色的思考强度（/effort <模型角色> <级别>，/effort <模型角色> reset），/export <密码> — 智能体归档，/import <密码> 并附上归档文件 — 用归档替换当前智能体。",
     'chat.memory_private' => '我只在私聊中显示记忆。',
     'chat.new_conversation' => '已开始新对话。我不再考虑之前的对话。',
     'chat.no_grants' => '没有已保存的授权。',
@@ -3705,7 +3705,7 @@ return [
     'manage.block.model_history' => '模型选择历史',
     'manage.block.modules' => '交付模块',
     'manage.block.api_keys' => 'WebSocket API 密钥',
-    'manage.block.secrets' => '机密（仅名称）',
+    'manage.block.secrets' => '机密 —— 个人的（仅名称）。项目机密：/secret <项目>: <名称> <值>，共享机密：/secret *: …',
     'manage.block.version' => '版本',
     'manage.action.context' => '在个人聊天中处理此项目',
     'manage.action.project_secret' => '添加项目机密',
@@ -4075,4 +4075,8 @@ return [
     'app.subagents.not_running' => '已不在运行。',
     'app.browser_tabs.no_profile' => '共享上下文没有自己的浏览器配置：请选择个人上下文或项目。',
     'app.browser_tabs.failed' => '浏览器没有响应。',
+    'manage.block.ssh_keys' => 'SSH 密钥（私钥留在沙箱中；由代理创建并交给项目）',
+    'manage.ssh_keys.own' => '个人',
+    'manage.ssh_keys.project' => '项目 %s',
+    'manage.ssh_keys.passphrase' => '口令在机密 %s 中',
 ];
