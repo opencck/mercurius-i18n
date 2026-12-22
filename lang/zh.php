@@ -3117,7 +3117,7 @@ return [
     'tool.skill_view.no_copy' => "\n\n[服务说明，不是技能的一部分——不要把它写进文件。技能文件未复制到上下文文件夹（太大、空间不足或某个文件未通过检查）：请用 skill_view 加 file_path 读取。]",
     'tool.skill_view.binary' => '文件 %s（技能“%s”）是二进制文件或超过读取上限（%d 字节）：没有可读文本。请在命令中按技能文件夹里的路径使用它——该文件夹写在技能文本之后。',
     'tool.skill_view.available' => '现有文件：%s',
-    'tool.skill_view.not_given' => '技能“%2$s”的文件 %1$s 存在但未提供：检查发现其中有危险内容，或无法读取。',
+    'tool.skill_view.not_given' => '文件 %s（技能“%s”）存在但未提供：检查发现其中有危险内容，或无法读取。',
     'tool.skill_view.in_project' => '此聊天没有技能 "%s"，但项目 "%s" 有。请再次调用 skill_view 并带上 project: "%s"。',
     'tool.skill_view.no_file' => '技能 "%s" 没有文件 %s。',
     'tool.skill_view.files_more' => '- 另外还有 %d 个文件',
