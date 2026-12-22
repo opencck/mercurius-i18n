@@ -3763,6 +3763,7 @@ return [
     'manage.block.members' => 'Members',
     'manage.block.roles' => 'Roles',
     'manage.block.machines' => 'Machines and devices',
+    'manage.block.devices' => 'Devices of the app',
     'manage.block.jobs' => 'Jobs',
     'manage.block.models' => 'Models of the roles',
     'manage.category.cheap' => 'Text: cheap',

@@ -3761,6 +3761,7 @@ return [
     'manage.block.members' => '成员',
     'manage.block.roles' => '角色',
     'manage.block.machines' => '机器与设备',
+    'manage.block.devices' => '应用设备',
     'manage.block.jobs' => '任务',
     'manage.block.models' => '角色的模型',
     'manage.category.cheap' => '文本：经济',

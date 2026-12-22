@@ -3765,6 +3765,7 @@ return [
     'manage.block.members' => 'Участники',
     'manage.block.roles' => 'Роли',
     'manage.block.machines' => 'Машины и устройства',
+    'manage.block.devices' => 'Устройства приложения',
     'manage.block.jobs' => 'Задания',
     'manage.block.models' => 'Модели ролей',
     'manage.category.cheap' => 'Текст: дешёвая',
