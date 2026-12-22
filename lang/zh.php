@@ -3115,7 +3115,7 @@ return [
     'tool.skill_view.folder' => "\n\n[服务说明，不是技能的一部分——不要把它写进文件。技能文件夹：%s。其文本中的相对路径（scripts/…、templates/…、assets/…）都以它为起点：用 run_command 按完整路径运行脚本，或把该文件夹作为 cwd；结果写入工作文件夹，而不是技能里。]",
     'tool.skill_view.copy' => "\n\n[服务说明，不是技能的一部分——不要把它写进文件。该技能不在上下文文件夹中，因此其文件已复制到：%s。文本中的相对路径（scripts/…、templates/…、assets/…）以该文件夹为起点：用 run_command 按完整路径运行脚本，或把它作为 cwd。修改副本不会改变技能。]",
     'tool.skill_view.no_copy' => "\n\n[服务说明，不是技能的一部分——不要把它写进文件。技能文件未复制到上下文文件夹（太大、空间不足或某个文件未通过检查）：请用 skill_view 加 file_path 读取。]",
-    'tool.skill_view.binary' => '技能“%2$s”的文件 %1$s 是二进制文件或超过读取上限（%3$d 字节）：没有可读文本。请在命令中按技能文件夹里的路径使用它——该文件夹写在技能文本之后。',
+    'tool.skill_view.binary' => '文件 %s（技能“%s”）是二进制文件或超过读取上限（%d 字节）：没有可读文本。请在命令中按技能文件夹里的路径使用它——该文件夹写在技能文本之后。',
     'tool.skill_view.available' => '现有文件：%s',
     'tool.skill_view.not_given' => '技能“%2$s”的文件 %1$s 存在但未提供：检查发现其中有危险内容，或无法读取。',
     'tool.skill_view.in_project' => '此聊天没有技能 "%s"，但项目 "%s" 有。请再次调用 skill_view 并带上 project: "%s"。',
