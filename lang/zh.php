@@ -317,6 +317,7 @@ return [
     'agent.stop_reason.otvet_modeli_obryvalsya_na_seredine' => '模型的回复在工具调用中途被截断',
     'agent.stop_reason.vnutrennyaya_oshibka' => '内部错误',
     'agent.todo.header' => '[你在本次对话中的计划 — 尚未完成的部分（todo_list）：]',
+    'agent.next_message.ask' => '[系统说明：这是应用的请求，不是对话者的请求。] 猜测对话者接下来会写什么：用其本人的语气和语言写一行短句，不超过 100 个字符，不加引号和解释——可以直接发送给你的内容。依据你最后的回答：你提出的问题、你建议的步骤、明显的后续。如果没有明显的后续，请回答 NONE。不要调用工具。',
     'agent.tool_use_guidance' => "# 通过工具行动\n你必须使用工具来采取行动——不要只描述你将要做或打算做什么而不真正去做。当你说要执行某个操作时（例如“我来检查文件”、“我来运行构建”、“我来创建项目”），你必须在同一次回复中发起工具调用。绝不要以对未来行动的承诺来结束你的轮次——现在就执行。\n持续工作，直到任务真正完成。不要以“接下来打算做什么”的总结作为结束。如果你有能完成任务的工具，就使用它们，而不是告诉用户你会怎么做。\n每次回复要么包含推进进展的工具调用，要么给出最终结果。只描述意图而不行动的回复是不可接受的。",
 
     // api
@@ -1573,6 +1574,8 @@ return [
     'self.resources.memory' => '服务器运行内存：%s',
     'self.topic.resources' => '资源：服务器当前的运行内存、处理器和磁盘（哪些即将耗尽），成员沙箱的限制及已使用量',
     'self.topic.self_improvement' => '我如何改进：轨迹复查、向所有者提案、提示词备注',
+    'self.settings_file' => "设置文件是 .mercurius/settings.json：客户端应用在聊天中的外观。共五级，由远到近：全局（智能体所有者共享文件夹中的 .mercurius/settings.json，area: owners）、个人（对话者文件夹的根目录）、项目（项目所有者文件夹中的 projects/<编号>/.mercurius/settings.json）、机器（对话者机器主目录中的 ~/.mercurius/settings.json）以及机器上的文件夹（该机器上项目文件夹中的 .mercurius/settings.json；没有项目时为工作目录）。越近的级别越优先；mode 为 append 的词会累加。只读取本人的、在线的、客户端为 v0.8.0 或更新版本的机器。\n键：\n- spinnerVerbs: {\"mode\": \"append\", \"verbs\": [\"正在泡茶\"]} — 我工作时显示的词；replace 表示只用这些词，空的 replace 恢复内置词；每个文件最多 200 个词，每个词最多 40 个字符；\n- prefersReducedMotion: true — 状态行没有动画；\n- promptSuggestionEnabled: false — 不在输入框中建议下一条消息。\n没有其他键：此文件不改变权限、模型和确认。更改从下一轮开始在应用中生效，最多半分钟。我用 write_file 修改文件（在机器上用 machine_file）。",
+    'self.topic.settings_file' => '外观设置文件 .mercurius/settings.json：级别、键（工作时的词、动画、输入建议）、示例',
     'self.topic.skills' => '技能：它们在哪里（内置、我的、项目的），如何创建、修改、导入',
     'self.topic.tools' => '我当前对该成员可用的工具，每个一行',
     'self.topic.version' => '应用和提示词核心的版本',
@@ -3252,6 +3255,8 @@ return [
     'tool.write_file.fayl_zapisan_bayt' => '文件 %s 已写入（%d 字节）。',
     'tool.write_file.not_a_skill' => "文件未写入：这是技能的 SKILL.md，而文本不是技能（%s）。需要“---”“name: …”“description: …”“---”各占一行，使用真正的换行（不是文本“\n”），然后是正文。更稳妥：用 skill_save 提供 name、description 和 body。",
     'tool.write_file.not_an_mcp_file' => '.mcp.json 文件未写入：%s',
+    'tool.write_file.settings_not_json' => '未写入 .mercurius/settings.json：它不是 JSON 对象，或超过 %s 字节。',
+    'tool.write_file.settings_keys' => '未写入 .mercurius/settings.json：未知的键或值的类型不对 — %s。可用的键：spinnerVerbs {"mode": "append"|"replace", "verbs": ["…"]}、prefersReducedMotion true|false、promptSuggestionEnabled true|false。',
     'tool.write_file.pishet_fayl_v_tvoem_rabochem' => '在沙箱上下文文件夹中写入文件：整体写入（content），或 ',
     'tool.write_file.skill_name' => '名称“%s”与文件夹“%s”不一致',
     'tool.write_file.ukazhi_content_ili_paru_old' => '请指定 content，或一对 old/new。',

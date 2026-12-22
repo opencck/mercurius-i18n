@@ -316,6 +316,7 @@ return [
     'agent.stop_reason.otvet_modeli_obryvalsya_na_seredine' => 'the model\'s reply was cut off in the middle of a tool call',
     'agent.stop_reason.vnutrennyaya_oshibka' => 'internal error',
     'agent.todo.header' => '[Your plan in this conversation — what is still to do (todo_list):]',
+    'agent.next_message.ask' => '[System note: this is a request of the app, not of the person.] Guess what the person will write next: one short line in their words and their language, up to 100 characters, with no quotes and no explanation — something they could send you as it is. Go by your last answer: a question you asked, a step you offered, the obvious continuation. If there is no obvious continuation, answer NONE. Do not call tools.',
     'agent.tool_use_guidance' => "# Act through tools\nYou MUST use your tools to take action — do not describe what you would do or plan to do without actually doing it. When you say you will perform an action (e.g. 'I will check the file', 'I will run the build', 'I will create the project'), you MUST make the tool call in the same response. Never end your turn with a promise of future action — execute it now.\nKeep working until the task is actually complete. Do not stop with a summary of what you plan to do next. If you have tools that can accomplish the task, use them instead of telling the user what you would do.\nEvery response either contains tool calls that make progress or delivers a final result. Responses that only describe intentions without acting are not acceptable.",
 
     // api
@@ -1573,6 +1574,8 @@ return [
     'self.resources.memory' => 'The RAM of the server: %s',
     'self.topic.resources' => 'resources: the RAM, processors and disk of the server now (what runs short), the limits of the member\'s sandbox and how much of them is used',
     'self.topic.self_improvement' => 'how I improve: review of traces, proposals to the owner, notes to the prompt',
+    'self.settings_file' => "The settings file is .mercurius/settings.json: how the client app looks in a chat. Five levels, from the farthest to the nearest: global (.mercurius/settings.json in the shared folder of the agent owners, area: owners), personal (in the root of the folder of the person I talk to), of the project (projects/<number>/.mercurius/settings.json in the folder of the project owner), of the machine (~/.mercurius/settings.json in the home folder on the person's machine) and of the folder on the machine (.mercurius/settings.json in the project folder there, without a project — in the working folder). The nearer level wins; words with mode append add up. Only the person's own machine, online, with the client v0.8.0 or later.\nKeys:\n- spinnerVerbs: {\"mode\": \"append\", \"verbs\": [\"Brewing tea\"]} — the words shown while I work; replace — only these words, an empty replace brings the built-in ones back; up to 200 words in a file, a word up to 40 characters;\n- prefersReducedMotion: true — no movement in the status line;\n- promptSuggestionEnabled: false — do not suggest the next message in the input.\nThere are no other keys: this file changes no rights, model or confirmations. A change shows in the app from the next turn, within half a minute. I change the file with write_file (on a machine — machine_file).",
+    'self.topic.settings_file' => 'the settings file .mercurius/settings.json of the view: levels, keys (words of a turn, motion, input suggestion), an example',
     'self.topic.skills' => 'skills: where they are (built-in, mine, the project\'s), how to create, change, import',
     'self.topic.tools' => 'my tools for this member now, one line each',
     'self.topic.version' => 'the version of the app and the prompt core',
@@ -3254,6 +3257,8 @@ return [
     'tool.write_file.fayl_zapisan_bayt' => 'File %s written (%d bytes).',
     'tool.write_file.not_a_skill' => "File not written: this is a skill's SKILL.md and the text is not a skill (%s). It needs the lines \"---\", \"name: …\", \"description: …\", \"---\" with real line breaks (not \"\n\" as text), then the body. Safer: skill_save with name, description and body.",
     'tool.write_file.not_an_mcp_file' => 'The .mcp.json file is not written: %s',
+    'tool.write_file.settings_not_json' => 'The .mercurius/settings.json file is not written: it is not a JSON object or is over %s bytes.',
+    'tool.write_file.settings_keys' => 'The .mercurius/settings.json file is not written: an unknown key or a value of the wrong kind — %s. Keys: spinnerVerbs {"mode": "append"|"replace", "verbs": ["…"]}, prefersReducedMotion true|false, promptSuggestionEnabled true|false.',
     'tool.write_file.pishet_fayl_v_tvoem_rabochem' => 'Writes a file in the context folder in the sandbox: either whole (content), or ',
     'tool.write_file.skill_name' => 'the name "%s" does not match the folder "%s"',
     'tool.write_file.ukazhi_content_ili_paru_old' => 'Specify content or an old/new pair.',
