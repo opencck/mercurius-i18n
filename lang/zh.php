@@ -528,6 +528,7 @@ return [
     'context.context_compactor.prezhnee_rezyume_obnovi_ego' => "之前的摘要（请更新）：\n",
     'context.context_compactor.rannih_soobscheniy_ne_pokazano_oni' => "（较早的消息未显示：%d 条；它们保存在历史记录中）\n",
     'context.context_compactor.rezultat' => '[%s 的结果] %s',
+    'context.context_compactor.summary_size' => '摘要篇幅约不超过 %d 个令牌。篇幅不够时压缩措辞，不要删减精确的数值；每一节都要写完。',
     'context.context_compactor.skipped_middle' => "\n[… 此处省略了该消息的 %d 个字符，仅用于生成摘要：消息本身是完整的 …]\n",
     'context.context_compactor.sobesednik' => '[对话者] ',
     'context.context_compactor.staryy_rezultat_instrumenta_ubran_iz' => "%s\n[旧的工具结果已从上下文中移除（%d 个字符）。%s]",

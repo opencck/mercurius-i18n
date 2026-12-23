@@ -527,6 +527,7 @@ return [
     'context.context_compactor.prezhnee_rezyume_obnovi_ego' => "Previous summary (update it):\n",
     'context.context_compactor.rannih_soobscheniy_ne_pokazano_oni' => "(earlier messages not shown: %d; they are kept in the history)\n",
     'context.context_compactor.rezultat' => '[result of %s] %s',
+    'context.context_compactor.summary_size' => 'Keep the summary to about %d tokens. Short of room, shorten the wording and not the exact values; write every section to its end.',
     'context.context_compactor.skipped_middle' => "\n[… %d characters of this message are left out here, only for the summary: the message itself is whole …]\n",
     'context.context_compactor.sobesednik' => '[interlocutor] ',
     'context.context_compactor.staryy_rezultat_instrumenta_ubran_iz' => "%s\n[The old tool result was removed from the context (%d characters).%s]",
