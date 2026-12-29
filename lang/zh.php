@@ -2517,6 +2517,7 @@ return [
     'tool.git.origin_bad' => '机密需要 origin：git 服务器的 https 地址，不含用户名或密码。',
     'tool.git.read_programs' => '仓库配置中含有过滤器或 diff 程序（filter.*、diff.*.textconv/command）：读取会在未经批准的情况下启动它们。请用 run_command 运行该命令 — 它会经过卡片确认 — 或删除这些设置。',
     'tool.git.refused' => '选项 %s 会启动程序，已被拒绝。',
+    'tool.git.secret_settings' => '仓库配置中含有会启动程序或绕过证书检查的设置：带密钥的命令未执行。请删除这些设置（git config --unset），或不带密钥运行该命令。相关设置：',
     'tool.git.secret' => '带有仓库令牌的保险库机密的名称',
     'tool.git.secret_commands' => '使用机密时，git 只运行与该地址通信的命令：%s。',
     'tool.git.username' => '令牌对应的用户名，默认为 x-access-token（GitHub）；GitLab 使用 oauth2',

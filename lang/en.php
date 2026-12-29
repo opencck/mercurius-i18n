@@ -2517,6 +2517,7 @@ return [
     'tool.git.origin_bad' => 'A secret needs origin: the https address of the git server, without a user or password.',
     'tool.git.read_programs' => 'The repository config has filters or diff programs (filter.*, diff.*.textconv/command): a read would start them without approval. Run the command with run_command — it goes through a card — or remove these settings.',
     'tool.git.refused' => 'The option %s starts a program and is refused.',
+    'tool.git.secret_settings' => 'The repository config has settings that start a program or lead past the check of the certificate: with a secret the command was not run. Remove them (git config --unset) or run the command without a secret. The settings:',
     'tool.git.secret' => 'name of the vault secret with the repository token',
     'tool.git.secret_commands' => 'With a secret git runs only for the commands that talk to the address: %s.',
     'tool.git.username' => 'user name for the token, x-access-token by default (GitHub); GitLab takes oauth2',
