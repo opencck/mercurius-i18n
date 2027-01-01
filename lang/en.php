@@ -2760,6 +2760,8 @@ return [
     'tool.media.cut_note' => '[The answer of the model was cut by its limit (%d output tokens): it is incomplete. Ask about a part of the picture or narrow the question.]',
     'tool.media.frames_failed' => 'Reading the video by frames failed: no model gave a text. Frames — %s; speech — %s.',
     'tool.media.part_failed' => '%s: the models did not answer — %s',
+    'tool.media.part_frames' => 'Frames',
+    'tool.media.part_speech' => 'Speech',
     'tool.media.frames' => "Frames (model %s):\n%s",
     'tool.media.frames_note' => 'These are frames of one video, in order.',
     'tool.media.model' => 'A model among the owner\'s, by the principles; empty — in order',

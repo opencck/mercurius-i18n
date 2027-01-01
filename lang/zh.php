@@ -2760,6 +2760,8 @@ return [
     'tool.media.cut_note' => '[模型的回答因长度限制被截断（输出 %d 个 token），内容不完整。请针对图片的一部分提问，或缩小问题范围。]',
     'tool.media.frames_failed' => '按帧解析视频失败：没有模型给出文本。画面 — %s；语音 — %s。',
     'tool.media.part_failed' => '%s：模型没有回答 — %s',
+    'tool.media.part_frames' => '画面',
+    'tool.media.part_speech' => '语音',
     'tool.media.frames' => "帧（模型 %s）：\n%s",
     'tool.media.frames_note' => '这些是同一视频的帧，按顺序排列。',
     'tool.media.model' => '所有者的模型之一，按原则选择；为空 — 按顺序',
