@@ -3318,7 +3318,7 @@ return [
     'tool.tool_describe.names' => 'Точные имена инструментов, как их вернул tool_search.',
     'tool.tool_describe.not_found' => 'Инструментов из not_found сейчас нет. Повтори tool_search.',
     'tool.tool_executor.instrument_ne_ulozhilsya_v_s' => 'Инструмент %s не уложился в %d с.',
-    'tool.tool_executor.timeout_above_limit' => ' Это предел одного вызова в этом запуске: timeout=%d из аргументов выше него и не действует. Раздели работу на части, которые укладываются в %d с, или запусти её службой песочницы.',
+    'tool.tool_executor.timeout_above_limit' => ' Это предел одного вызова в этом запуске: timeout=%d из аргументов выше него и не действует. Раздели работу на части, которые укладываются в %d с.',
     'tool.tool_executor.instrument_zavershilsya_s_oshibkoy' => 'Инструмент %s завершился с ошибкой (%s).',
     'tool.tool_executor.obrezano_pokazano_iz_simvolov' => "\n… [обрезано: показано %d из %d символов]",
     'tool.tool_executor.polnyy_rezultat_simvolov_sohranen_chitay' => "\n…\n[Полный результат (%d символов) сохранён: %s. Читай его через read_file.]",

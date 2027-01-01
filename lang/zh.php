@@ -3314,7 +3314,7 @@ return [
     'tool.tool_describe.names' => '准确的工具名称，与 tool_search 返回的一致。',
     'tool.tool_describe.not_found' => 'not_found 中的工具目前不可用。请重新运行 tool_search。',
     'tool.tool_executor.instrument_ne_ulozhilsya_v_s' => '工具 %s 未在 %d 秒内完成。',
-    'tool.tool_executor.timeout_above_limit' => ' 这是本次运行中单次调用的上限：参数中的 timeout=%d 超过了它，不起作用。请把工作拆成能在 %d 秒内完成的部分，或作为沙箱服务运行。',
+    'tool.tool_executor.timeout_above_limit' => ' 这是本次运行中单次调用的上限：参数中的 timeout=%d 超过了它，不起作用。请把工作拆成能在 %d 秒内完成的部分。',
     'tool.tool_executor.instrument_zavershilsya_s_oshibkoy' => '工具 %s 失败（%s）。',
     'tool.tool_executor.obrezano_pokazano_iz_simvolov' => "\n… [已截断：显示 %d / %d 个字符]",
     'tool.tool_executor.polnyy_rezultat_simvolov_sohranen_chitay' => "\n…\n[完整结果（%d 个字符）已保存：%s。请用 read_file 读取。]",

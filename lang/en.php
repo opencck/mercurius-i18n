@@ -3316,7 +3316,7 @@ return [
     'tool.tool_describe.names' => 'Exact tool names, as tool_search returned them.',
     'tool.tool_describe.not_found' => 'Tools in not_found are not available now. Run tool_search again.',
     'tool.tool_executor.instrument_ne_ulozhilsya_v_s' => 'Tool %s did not finish in %d s.',
-    'tool.tool_executor.timeout_above_limit' => ' That is the limit of one call in this run: timeout=%d from the arguments is above it and does not count. Split the work into parts that fit in %d s, or run it as a sandbox service.',
+    'tool.tool_executor.timeout_above_limit' => ' That is the limit of one call in this run: timeout=%d from the arguments is above it and does not count. Split the work into parts that fit in %d s.',
     'tool.tool_executor.instrument_zavershilsya_s_oshibkoy' => 'Tool %s failed (%s).',
     'tool.tool_executor.obrezano_pokazano_iz_simvolov' => "\n… [truncated: showing %d of %d characters]",
     'tool.tool_executor.polnyy_rezultat_simvolov_sohranen_chitay' => "\n…\n[Full result (%d characters) saved: %s. Read it with read_file.]",
