@@ -2538,6 +2538,7 @@ return [
     'tool.git.no_author' => 'Git does not know whose name to put into the commit. Ask the person under what name and mail address their commits go and keep them with my_preferences (commit_name, commit_mail); do not change the settings of the repository for that.',
     'tool.git.origin' => 'https address of the git server the token is for',
     'tool.git.origin_bad' => 'A secret needs origin: the https address of the git server, without a user or password.',
+    'tool.git.check_failed' => 'The settings of the repository could not be checked, the command was not run. The error of git is above.',
     'tool.git.read_programs' => 'The repository config has filters or diff programs (filter.*, diff.*.textconv/command): a read would start them without approval. Run the command with run_command — it goes through a card — or remove these settings.',
     'tool.git.refused' => 'The option %s starts a program and is refused.',
     'tool.git.secret_settings' => 'The repository config has settings that start a program or lead past the check of the certificate: with a secret the command was not run. Remove them (git config --unset) or run the command without a secret. The settings:',

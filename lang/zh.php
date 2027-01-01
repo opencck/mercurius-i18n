@@ -2538,6 +2538,7 @@ return [
     'tool.git.no_author' => 'Git 不知道提交应署谁的名字。请询问对方提交时使用的姓名和邮箱，并用 my_preferences（commit_name、commit_mail）保存；不要为此修改仓库的设置。',
     'tool.git.origin' => '令牌所对应的 git 服务器的 https 地址',
     'tool.git.origin_bad' => '机密需要 origin：git 服务器的 https 地址，不含用户名或密码。',
+    'tool.git.check_failed' => '无法检查仓库配置，命令未执行。git 的错误见上方。',
     'tool.git.read_programs' => '仓库配置中含有过滤器或 diff 程序（filter.*、diff.*.textconv/command）：读取会在未经批准的情况下启动它们。请用 run_command 运行该命令 — 它会经过卡片确认 — 或删除这些设置。',
     'tool.git.refused' => '选项 %s 会启动程序，已被拒绝。',
     'tool.git.secret_settings' => '仓库配置中含有会启动程序或绕过证书检查的设置：带密钥的命令未执行。请删除这些设置（git config --unset），或不带密钥运行该命令。相关设置：',
