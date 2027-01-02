@@ -623,7 +623,7 @@ return [
     'delegation.delegate_task_tool.deli_tolko_kogda_chasti_nezavisimy' => '参考：一个部分——不要委派，自己做；2–4 个——对比和相互独立的子任务；上限为 5。只有当各部分相互独立且每部分都需要实际工作时才拆分：每个子智能体都有自己的开销 ',
     'delegation.delegate_task_tool.fon_kotoryy_nuzhen_vorkeru' => '子智能体需要的背景',
     'delegation.delegate_task_tool.fonovoe_delegirovanie_nachato_zadach_otc' => '后台委派 #%d 已启动：%d 个部分。全部完成后，报告会作为单独的消息发送到本对话中。',
-    'delegation.delegate_task_tool.instrumenty_vorkera' => '子智能体的工具',
+    'delegation.delegate_task_tool.instrumenty_vorkera' => '子智能体的工具；未指定则只有读取类（要执行命令请写明 run_command）',
     'delegation.delegate_task_tool.kakoy_nuzhen_otvet' => '需要什么样的回答',
     'delegation.delegate_task_tool.kazhdoy_zadache_svedi_ih_sam' => '每个部分；请自己汇总并化解矛盾。background: true——用于较长的部分，其回答 ',
     'delegation.delegate_task_tool.out_of_reach' => '第 %d 部分提到了 %s——子智能体不会获得这个工具。',

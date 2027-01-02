@@ -622,7 +622,7 @@ return [
     'delegation.delegate_task_tool.deli_tolko_kogda_chasti_nezavisimy' => 'A guide: one part — do not delegate, do it yourself; 2–4 — comparisons and independent subtasks; 5 is the ceiling. Split only when the parts are independent and each needs real work: each subagent has its own overhead ',
     'delegation.delegate_task_tool.fon_kotoryy_nuzhen_vorkeru' => 'The background the subagent needs',
     'delegation.delegate_task_tool.fonovoe_delegirovanie_nachato_zadach_otc' => 'Background delegation #%d started: %d parts. The report will arrive in this conversation as a separate message when all ',
-    'delegation.delegate_task_tool.instrumenty_vorkera' => 'Subagent tools',
+    'delegation.delegate_task_tool.instrumenty_vorkera' => 'Tools of the subagent; none named — only the reading ones (for commands name run_command)',
     'delegation.delegate_task_tool.kakoy_nuzhen_otvet' => 'What answer is needed',
     'delegation.delegate_task_tool.kazhdoy_zadache_svedi_ih_sam' => 'each part; merge them yourself and resolve contradictions. background: true — for long parts whose answer ',
     'delegation.delegate_task_tool.out_of_reach' => 'Part %d names %s — subagents never get this tool.',

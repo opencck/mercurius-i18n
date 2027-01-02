@@ -623,7 +623,7 @@ return [
     'delegation.delegate_task_tool.deli_tolko_kogda_chasti_nezavisimy' => 'Ориентир: одна часть — не делегируй, сделай сам; 2–4 — сравнения и независимые подзадачи; 5 — потолок. Дели, только когда части независимы и каждая требует заметной работы: у каждого субагента свои накладные ',
     'delegation.delegate_task_tool.fon_kotoryy_nuzhen_vorkeru' => 'Фон, который нужен субагенту',
     'delegation.delegate_task_tool.fonovoe_delegirovanie_nachato_zadach_otc' => 'Фоновое делегирование #%d начато: частей %d. Отчёт придёт в эту беседу отдельным сообщением, когда все ',
-    'delegation.delegate_task_tool.instrumenty_vorkera' => 'Инструменты субагента',
+    'delegation.delegate_task_tool.instrumenty_vorkera' => 'Инструменты субагента; не названы — только читающие (для команд назови run_command)',
     'delegation.delegate_task_tool.kakoy_nuzhen_otvet' => 'Какой нужен ответ',
     'delegation.delegate_task_tool.kazhdoy_zadache_svedi_ih_sam' => 'каждой части; сведи их сам и разреши противоречия. background: true — для долгих частей, ответ на которые ',
     'delegation.delegate_task_tool.out_of_reach' => 'Часть %d называет %s — субагентам этот инструмент не выдаётся.',
