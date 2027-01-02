@@ -3554,6 +3554,7 @@ return [
     'tool.tool_search.about' => '搜索 %d 个按需加载的工具。每项所需能力发送一个关键词查询；返回名称和描述。随后 tool_describe 给出它们的模式，tool_call 调用它们。已在你列表中的工具无需搜索。',
     'tool.tool_search.limit' => '每个查询的匹配数，默认 5。',
     'tool.tool_search.listing' => '下面的每个工具都属于你且可用：绝不要说它不可用。某一行符合需要时，直接用其名称调用 tool_describe，然后 tool_call。',
+    'tool.tool_search.about_self' => '关于你自己的问题（限制、会话容量与压缩、记忆、模型）应使用 self_info 并带 query，而不是搜索工具。',
     'tool.tool_search.no_matches' => '没有匹配项。在断定缺少该能力之前，请换用服务名称和具体操作再搜索一次。',
     'tool.tool_search.no_queries' => 'queries 至少需要一个非空查询。',
     'tool.tool_search.queries' => '每项能力一个查询：服务、操作和对象作为关键词（例如 \'github create issue\'），绝不要用问句。',

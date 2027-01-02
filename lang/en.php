@@ -3556,6 +3556,7 @@ return [
     'tool.tool_search.about' => 'Search %d tools that are loaded on demand. Send one keyword query per capability you need; it returns names and descriptions. Then tool_describe gives their schemas and tool_call invokes them. Tools already in your list need no search.',
     'tool.tool_search.limit' => 'Matches per query, 5 by default.',
     'tool.tool_search.listing' => 'Every tool below is yours and works: never call it unavailable. When its line fits, go straight to tool_describe with its name, then tool_call.',
+    'tool.tool_search.about_self' => 'A question about yourself — limits, the volume and the compaction of the conversation, memory, models — is self_info with query, not a search for a tool.',
     'tool.tool_search.no_matches' => 'No matches. Search again in other words, with the service name and a concrete action, before concluding the capability is missing.',
     'tool.tool_search.no_queries' => 'queries needs at least one non-empty query.',
     'tool.tool_search.queries' => 'One query per capability: service, action and object as keywords (e.g. \'github create issue\'), never a question.',
