@@ -144,7 +144,7 @@ return [
     'agent.channel_run_observer.minutes' => '%d 分钟',
     'agent.approval_service.add_to_list' => '允许并加入列表“%s”',
     'agent.approval_service.allowed_and_listed' => '智能体所有者已允许，模型已加入列表。',
-    'agent.grants.l_off_list' => '列表“%2$s”之外的模型 %1$s',
+    'agent.grants.l_off_list' => '模型 %s（不在列表“%s”中）',
     'tool.media_make.off_list' => '模型 %s：不在列表“%s”中',
     'tool.media_make.listed' => '模型 %s 已加入列表。',
     'agent.channel_run_observer.answer_in_file' => '…回答较长：全部内容见上方文件。',
