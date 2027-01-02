@@ -3403,7 +3403,7 @@ return [
     'tool.tool_executor.obrezano_pokazano_iz_simvolov' => "\n… [已截断：显示 %d / %d 个字符]",
     'tool.tool_executor.kept' => "\n…\n[完整结果（%d 个字符）已保存 %3\$d 天：%2\$s。请用 read_file 读取所需位置，不要重复调用。]",
     'tool.tool_executor.window_gap' => "\n… [省略 %d 个字符] …\n",
-    'tool.tool_executor.window' => "\n[仅显示开头和结尾，省略第 %1\$d–%2\$d 行。完整输出：%3\$s。请用 read_file 并设 start_line=%4\$d 读取，不要重复执行命令。]",
+    'tool.tool_executor.window' => "\n[仅显示开头和结尾，省略第 %1\$d–%2\$d 行。输出已保存：%3\$s。请用 read_file 并设 start_line=%4\$d 读取，不要重复执行命令。]",
     'tool.result_store.file_cut' => '[… 其余未保存：输出超过 500 万个字符]',
     'tool.tool_executor.vyzov_ne_proshel_proverku' => '调用未通过校验。',
     'self.secrets.http' => ' http_request, secret: 保险库中机密的名称（/secret），用于请求头：代码会填入其值，你永远看不到。机密也可以通过标记 {{secret:name}} 放入正文或请求头的值中 — 例如登录表单 username={{secret:panel-user}}&password={{secret:panel-pass}}，Content-Type 为 application/x-www-form-urlencoded（值会根据 Content-Type 按表单或 JSON 编码）；网站要求在地址中传密码时，也可放入地址的查询部分：url http://site/?password={{secret:site-pass}}（只能在“?”之后，不能在主机名中）。带机密的请求会经过所有者的卡片确认；“始终允许”针对的是机密集合和主机。服务器下发的 Cookie（登录后的会话）由代码自行为项目或成员保存，并随之后对同一主机的请求发送；你永远看不到它们。页面的表单令牌（<meta name="csrf-token">）由代码自行保存，并在同一主机的下一次更改请求中作为 X-CSRF-Token 请求头添加 — 不要复制它；任何长值都要完整复制，切勿用“…”缩短。',
