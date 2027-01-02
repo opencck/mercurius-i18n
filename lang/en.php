@@ -546,7 +546,7 @@ return [
     'context.context_compactor.polnyy_v' => ' Full one is in %s.',
     'context.context_compactor.prezhnee_rezyume' => "Previous summary:\n",
     'context.context_compactor.prezhnee_rezyume_obnovi_ego' => "Previous summary (update it):\n",
-    'context.context_compactor.rannih_soobscheniy_ne_pokazano_oni' => "(earlier messages not shown: %d; they are kept in the history)\n",
+    'context.context_compactor.rannih_soobscheniy_ne_pokazano_oni' => "(more messages not shown here: %d; they are kept in the history)\n",
     'context.context_compactor.rezultat' => '[result of %s] %s',
     'context.context_compactor.summary_size' => 'Keep the summary to about %d tokens. Short of room, shorten the wording and not the exact values; write every section to its end.',
     'context.context_compactor.skipped_middle' => "\n[… %d characters of this message are left out here, only for the summary: the message itself is whole …]\n",

@@ -547,7 +547,7 @@ return [
     'context.context_compactor.polnyy_v' => ' Полный — в %s.',
     'context.context_compactor.prezhnee_rezyume' => "Прежнее резюме:\n",
     'context.context_compactor.prezhnee_rezyume_obnovi_ego' => "Прежнее резюме (обнови его):\n",
-    'context.context_compactor.rannih_soobscheniy_ne_pokazano_oni' => "(ранних сообщений не показано: %d; они сохранены в истории)\n",
+    'context.context_compactor.rannih_soobscheniy_ne_pokazano_oni' => "(ещё сообщений здесь не показано: %d; они сохранены в истории)\n",
     'context.context_compactor.rezultat' => '[результат %s] %s',
     'context.context_compactor.summary_size' => 'Объём резюме — примерно до %d токенов. Не хватает места — сокращай описания, а не точные значения; допиши все разделы до конца.',
     'context.context_compactor.skipped_middle' => "\n[… здесь пропущено %d знаков этого сообщения, только для пересказа: само сообщение целое …]\n",

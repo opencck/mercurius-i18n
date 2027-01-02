@@ -547,7 +547,7 @@ return [
     'context.context_compactor.polnyy_v' => ' 完整内容在 %s。',
     'context.context_compactor.prezhnee_rezyume' => "之前的摘要：\n",
     'context.context_compactor.prezhnee_rezyume_obnovi_ego' => "之前的摘要（请更新）：\n",
-    'context.context_compactor.rannih_soobscheniy_ne_pokazano_oni' => "（较早的消息未显示：%d 条；它们保存在历史记录中）\n",
+    'context.context_compactor.rannih_soobscheniy_ne_pokazano_oni' => "（此处另有 %d 条消息未显示；它们保存在历史记录中）\n",
     'context.context_compactor.rezultat' => '[%s 的结果] %s',
     'context.context_compactor.summary_size' => '摘要篇幅约不超过 %d 个令牌。篇幅不够时压缩措辞，不要删减精确的数值；每一节都要写完。',
     'context.context_compactor.skipped_middle' => "\n[… 此处省略了该消息的 %d 个字符，仅用于生成摘要：消息本身是完整的 …]\n",
