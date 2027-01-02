@@ -3950,6 +3950,7 @@ return [
     'tool.machine_file.bad_action' => 'action — list, get или put.',
     'tool.machine_file.bad_sandbox_path' => 'Путь в песочнице должен быть относительным и без «.» и «..».',
     'tool.machine_file.need_sandbox_path' => 'Для put укажи sandbox_path — файл из песочницы.',
+    'tool.machine_file.old_client' => 'Кнопки «файлы в папке проекта» нет: клиент этой машины старый. Обновите его до v0.15.0 или новее — и папку можно будет разрешить один раз.',
     'tool.machine_file.secret_warning' => '⚠️ Это место секретов (ключи, токены, сохранённые пароли): файл попадёт в папку контекста, которую видит агент.',
     'tool.skill_save.machine' => 'машина для where machine и machine_project: её имя или номер (#3)',
     'tool.skill_save.no_machines' => 'Машины здесь недоступны.',

@@ -3946,6 +3946,7 @@ return [
     'tool.machine_file.bad_action' => 'action 为 list、get 或 put。',
     'tool.machine_file.bad_sandbox_path' => '沙箱路径必须是相对路径，且不含“.”和“..”。',
     'tool.machine_file.need_sandbox_path' => 'put 需要提供 sandbox_path — 沙箱中的文件。',
+    'tool.machine_file.old_client' => '没有“项目文件夹中的文件”按钮：该机器的客户端版本过旧。请更新到 v0.15.0 或更高版本，之后即可一次性授权该文件夹。',
     'tool.machine_file.secret_warning' => '⚠️ 这是存放机密的位置（密钥、令牌、已保存的密码）：文件将进入智能体可见的上下文文件夹。',
     'tool.skill_save.machine' => 'where 为 machine 和 machine_project 时的机器：其名称或编号（#3）',
     'tool.skill_save.no_machines' => '此处无法使用机器。',

@@ -3948,6 +3948,7 @@ return [
     'tool.machine_file.bad_action' => 'action is list, get or put.',
     'tool.machine_file.bad_sandbox_path' => 'The sandbox path must be relative, without "." and ".." parts.',
     'tool.machine_file.need_sandbox_path' => 'For put give sandbox_path — the file of the sandbox.',
+    'tool.machine_file.old_client' => 'There is no button for the files of the project folder: the client of this machine is old. Update it to v0.15.0 or newer, and the folder can be allowed once.',
     'tool.machine_file.secret_warning' => '⚠️ This is a place of secrets (keys, tokens, saved passwords): the file will land in the context folder the agent sees.',
     'tool.skill_save.machine' => 'the machine for where machine and machine_project: its name or number (#3)',
     'tool.skill_save.no_machines' => 'Machines are not available here.',
