@@ -3171,7 +3171,7 @@ return [
     'tool.background_command.seconds' => '等待多少秒，默认 120',
     'tool.background_command.bytes' => '输出末尾的字节数，默认 8000',
     'tool.background_command.goes_on' => '命令 №%d 仍在后台运行（已过 %s，最长运行 %s）。不要再次启动它。等待、查看输出或停止——用此 id 调用 background_command。',
-    'tool.background_command.turn' => '它结束时你会得到带结果的新一轮：现在可以先回复对方。目前的输出见下。',
+    'tool.background_command.turn' => '它结束时你会得到带结果的新一轮。因此不要用 wait 等它：先做其余的事，或告诉对方工作正在进行并结束回答。目前的输出见下。',
     'tool.background_command.no_turn' => '此处在它结束时不会有新的一轮：用 wait 等它——本次运行结束时它会停止。目前的输出见下。',
     'tool.background_command.chain' => '此处命令不能转入后台：已连续 %d 轮由命令结束触发，没有人发言。',
     'tool.background_command.too_many' => '命令未转入后台：本上下文已有 %d 条后台命令，或总数已达 %d 条。请等待或停止其中一条（background_command）。',

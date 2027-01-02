@@ -3171,7 +3171,7 @@ return [
     'tool.background_command.seconds' => 'How long to wait, 120 by default',
     'tool.background_command.bytes' => 'How many bytes of the end of the output, 8000 by default',
     'tool.background_command.goes_on' => 'Command No. %d still runs in the background (%s so far, it lives no longer than %s). Do not start it again. To wait, see the output or stop it — background_command with this id.',
-    'tool.background_command.turn' => 'When it ends, you get a new turn with the result: you may answer the person now. The output so far is below.',
+    'tool.background_command.turn' => 'When it ends, you get a new turn with the result. So do not wait for it with the action wait: do the rest, or tell the person the work goes on and finish your answer. The output so far is below.',
     'tool.background_command.no_turn' => 'There will be no turn at its end here: wait for it with the action wait — it stops when this run ends. The output so far is below.',
     'tool.background_command.chain' => 'A command does not go to the background here: %d turns in a row were begun by the ends of commands, without a word of a person.',
     'tool.background_command.too_many' => 'The command did not go to the background: there are %d background commands in the context already, or %d in all. Wait for one or stop it (background_command).',
