@@ -8,7 +8,18 @@ declare(strict_types=1);
  */
 return [
     // agent
-    'agent.agent_loop.actions_note' => '[System note, not the user\'s words: in the answer above the agent really did — %s]',
+    'agent.actions_note.started' => 'started and brought to an outcome: %s',
+    'agent.actions_note.line' => '%1$s — «%2$s»: %3$s',
+    'agent.actions_note.done' => 'done',
+    'agent.actions_note.failed' => 'failed',
+    'agent.actions_note.interrupted' => 'interrupted, outcome unknown',
+    'agent.actions_note.running' => 'not finished',
+    'agent.actions_note.not_done' => 'did not do (refused, banned or stopped): %s',
+    'agent.actions_note.files' => 'file edits: %s',
+    'agent.actions_note.commands' => 'commands: %d',
+    'agent.actions_note.more' => 'and %d more',
+    'agent.actions_note.earlier' => '%d earlier ones are not named',
+    'agent.agent_loop.actions_note' => '[System note, not the user\'s words. In the answer above the agent %s]',
     'agent.agent_loop.closing_no_tools' => 'Tools are not run now: answer in words.',
     'agent.agent_loop.cut_note' => '[The answer was cut by the length limit: its end is missing. Ask to go on or to split it.]',
     'agent.agent_loop.split_note' => 'Your call of %s did not fit into the response limit and was not run. Do not repeat it whole: split the content into several smaller calls.',

@@ -9,7 +9,18 @@ declare(strict_types=1);
 
 return [
     // agent
-    'agent.agent_loop.actions_note' => '[系统备注，并非用户的话：在上面的回答中，智能体确实执行了：%s]',
+    'agent.actions_note.started' => '已开始并得到结果的操作：%s',
+    'agent.actions_note.line' => '%1$s —“%2$s”：%3$s',
+    'agent.actions_note.done' => '已完成',
+    'agent.actions_note.failed' => '失败',
+    'agent.actions_note.interrupted' => '已中断，结果未知',
+    'agent.actions_note.running' => '未完成',
+    'agent.actions_note.not_done' => '未执行的操作（被拒绝、被禁止或已停止）：%s',
+    'agent.actions_note.files' => '文件修改：%s',
+    'agent.actions_note.commands' => '命令：%d 条',
+    'agent.actions_note.more' => '另有 %d 项',
+    'agent.actions_note.earlier' => '另有 %d 项更早的操作未列出',
+    'agent.agent_loop.actions_note' => '[系统备注，并非用户的话。在上面的回答中，智能体%s]',
     'agent.agent_loop.closing_no_tools' => '现在不执行工具：请用文字回答。',
     'agent.agent_loop.cut_note' => '[回答因长度限制被截断，结尾缺失。可以要求继续或分段输出。]',
     'agent.agent_loop.split_note' => '你对 %s 的调用超出了回答长度限制，未被执行。不要整体重试：请把内容拆成几个较小的调用。',

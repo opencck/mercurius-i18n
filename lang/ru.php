@@ -9,7 +9,18 @@ declare(strict_types=1);
  */
 return [
     // agent
-    'agent.agent_loop.actions_note' => '[Служебная заметка системы, не реплика пользователя: в ответе выше агент действительно выполнил — %s]',
+    'agent.actions_note.started' => 'начал и довёл до исхода: %s',
+    'agent.actions_note.line' => '%1$s — «%2$s»: %3$s',
+    'agent.actions_note.done' => 'выполнено',
+    'agent.actions_note.failed' => 'не удалось',
+    'agent.actions_note.interrupted' => 'прервано, исход неизвестен',
+    'agent.actions_note.running' => 'не завершено',
+    'agent.actions_note.not_done' => 'не выполнил (отказ, запрет или остановка): %s',
+    'agent.actions_note.files' => 'правки файлов: %s',
+    'agent.actions_note.commands' => 'команд: %d',
+    'agent.actions_note.more' => 'и ещё %d',
+    'agent.actions_note.earlier' => 'ещё %d более ранних не названо',
+    'agent.agent_loop.actions_note' => '[Служебная заметка системы, не реплика пользователя. В ответе выше агент %s]',
     'agent.agent_loop.closing_no_tools' => 'Инструменты сейчас не исполняются: ответь текстом.',
     'agent.agent_loop.cut_note' => '[Ответ оборван по пределу длины: конец не дописан. Попроси продолжить или разбить на части.]',
     'agent.agent_loop.split_note' => 'Твой вызов %s не поместился в предел ответа и не был выполнен. Не повторяй его целиком: раздели содержимое на несколько вызовов поменьше.',
